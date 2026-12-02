@@ -110,6 +110,7 @@ Mục đích: đủ để tạo ảnh tham chiếu và giọng mà không phải
 * **PL3 · Đạo cụ** (bảng): mã · hình dạng khóa (kích thước, chất liệu, chi tiết nhận dạng) · từng trạng thái trước/sau và cảnh dùng. Chữ trên đạo cụ ghi "ghép hậu kỳ". Đạo cụ vỡ/biến đổi ghi "không có bản nguyên thứ hai trong khung".
 * **PL4 · Âm hậu kỳ**: nhạc trong truyện, chuông, giọng ngoài khung, tiếng vọng → cảnh dùng (video vẫn khóa không nhạc).
 * **Kiểm thoại:** cảnh ~35s cần khoảng 3–6 câu (thoại + VO); kết 30–45s cần ≥ 3 câu. Cảnh dưới mức này thì viết dày thêm (vẫn giữ trung tính ở cảnh giao tuyến).
+* **Nối cảnh liên tục (bắt buộc):** viết cả phim như một chuỗi cảnh quay liên tục, không viết cảnh độc lập. Mỗi cảnh (node/HK) **mở đúng từ trạng thái cuối của cảnh trước** và **kết ở trạng thái chuẩn bị cho cảnh sau**. Trạng thái = địa điểm, giờ, trang phục, ai có mặt và đứng ở đâu, đạo cụ ai cầm/đặt ở đâu, hệ thống/UI đang hiện gì. Cảnh có nhiều đường vào thì mở trung tính với mọi đường vào. Lựa chọn → cảnh hệ quả: shot đầu là ngay hành động vừa chọn, ở đúng chỗ vừa chọn; nhảy thời gian/địa điểm chỉ sau đó, bằng một nhịp chuyển có hình (caption + hành động nối: buộc tóc, mặc tạp dề, bước vào cửa). Nhân vật vào/ra phải có shot vào/ra; nhân vật lần đầu xuất hiện phải được giới thiệu trước khi được nhắc tên.
 * Đã có tài liệu nguồn (docx/bản phát triển) thì **chuyển lại mọi thông số của nguồn** (số đo, màu, giọng, ánh sáng), chỉ đổi những gì đã sửa (tên, màu vì bản quyền…).
 
 ## 6. Kiểm tra trước khi nộp
@@ -118,7 +119,7 @@ Mục đích: đủ để tạo ảnh tham chiếu và giọng mà không phải
 cd D:/Projects/Tiktok-Videos
 PYTHONIOENCODING=utf-8 python skills/pov-fmv-video-pipeline/scripts/check_branch_graphs.py y-tuong-kich-ban-notebook
 ```
-Sạch lỗi cấu trúc → tự đọc lại: thẻ tập đủ chưa, cờ nào cũng được đặt và đọc, mỗi kết có đường tới và có điểm chơi lại, **Phụ lục sản xuất §5b đủ PL1–PL4 và mọi biến thể nhắc trong cảnh/kết đều có dòng mô tả**, không còn cảnh mỏng thoại.
+Sạch lỗi cấu trúc → tự đọc lại: thẻ tập đủ chưa, cờ nào cũng được đặt và đọc, mỗi kết có đường tới và có điểm chơi lại, **Phụ lục sản xuất §5b đủ PL1–PL4 và mọi biến thể nhắc trong cảnh/kết đều có dòng mô tả**, không còn cảnh mỏng thoại, và **mọi cạnh A→B nối liền**: trạng thái cuối A = trạng thái đầu B (địa điểm, giờ, trang phục, ai có mặt, đạo cụ).
 
 ## 7. Câu lệnh mẫu giao cho Hermes
 

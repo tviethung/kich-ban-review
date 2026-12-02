@@ -1,4 +1,6 @@
-# KỊCH BẢN PHÂN NHÁNH — GEN Z ĐI LÀM: VÀ MUỐN NGHỈ VIỆC NGAY
+# KỊCH BẢN PHÂN NHÁNH — GENZ THAM GIA THỊ TRƯỜNG LAO ĐỘNG - KHÔNG NGẠI CHI
+
+> Tên cũ: Gen Z đi làm: và muốn nghỉ việc ngay.
 
 > Bản hậu kỳ nhịp nhanh đã duyệt (13 hậu kỳ, 145 shot). Nguồn: `C:/Users/dan-ryu/kich_ban_ai_ma/Toi_Gen_Z_Va_Toi_Di_Lam/toi gen z và toi di lam.docx` + bản mở rộng `_md/02_cot_truyen.src.md`. Bản đầy đủ: `Gen_Z_Di_Lam_1_Video_13_Hau_Ky_Nhip_Nhanh.docx`. Mỗi cảnh trên sơ đồ = 1 hậu kỳ (HK); trang này giữ shot list vì kịch bản đã ở mức sản xuất.
 
