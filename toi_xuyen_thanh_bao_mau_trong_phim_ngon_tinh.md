@@ -304,42 +304,42 @@ flowchart TD
 
 *Hậu kỳ:* Nhạc ấm.
 
-**HK13.S05 · Chơi cả chiều** (7s · B03 · MS · N01:A1, N03:B1) — Caption “Buổi chiều”. Trên thảm phòng bé, Nhiên (tạp dề, đuôi ngựa) xếp khối với bé.
+**HK13.S05 · Chơi đến tối** (7s · B03 · MS · N01:A1, N03:B0) — Caption “19:00”. Sau bữa tối, trên thảm phòng bé, Nhiên (tạp dề, đuôi ngựa) xếp khối với bé (đã mặc đồ ngủ).
 
-*Nhịp nối:* B01 → B03 (caption); Nhiên A0 → A1; bé B0 → B1.
+*Nhịp nối:* B01 → B03, nhảy tới tối bằng caption; Nhiên A0 → A1 (vào ca).
 
 *Hậu kỳ:* Tiếng khối gỗ.
 
-**HK13.S06 · Tổng tài ở cửa** (5s · B03 · MS · N02:D1) — Dạ Thần (vest, về sớm) dừng ở cửa phòng nhìn vào.
+**HK13.S06 · Tổng tài ở cửa** (5s · B03 · MS · N02:D1) — Dạ Thần (vest, vừa đi làm về) dừng ở cửa phòng nhìn vào.
 
-*Nhịp nối:* Người vào: Dạ Thần đi làm về sớm, D1.
+*Nhịp nối:* Người vào: Dạ Thần vừa đi làm về, D1.
 
 **DẠ THẦN:** Nó hiếm khi thân với người mới.
 
 *Hậu kỳ:* —
 
-→ `S04_C`. **Kết ở:** B03 · Ngày 1 – chiều · N01:A1, N02:D1, N03:B1
+→ `S04_C`. **Kết ở:** B03 · Ngày 1 – 19:00 · N01:A1, N02:D1, N03:B0
 
 ### S04_C · HK14 · Bạch nguyệt quang đến thăm (0:31)
-**Mục tiêu:** Giữ giờ ngủ của bé khi Thanh Thanh tới. · **Mở từ:** B03 · Ngày 1 – chiều · N01:A1, N02:D1, N03:B1
+**Mục tiêu:** Giữ giờ ngủ của bé khi Thanh Thanh tới. · **Mở từ:** B03 · Ngày 1 – 19:00 · N01:A1, N02:D1, N03:B0
 
-**HK14.S01 · Chuông cửa** (5s · B03 · MS · N01:A1, N03:B1) — Nhiên cất khối vào hộp; tiếng chuông cửa dưới nhà; bé ngẩng lên.
+**HK14.S01 · Chuông cửa** (5s · B03 · MS · N01:A1, N03:B0) — Caption “19:30”. Nhiên cất khối vào hộp; tiếng chuông cửa dưới nhà; bé (đồ ngủ) ngẩng lên.
 
 **TINH THẦN:** Ai đến thế?
 
 *Hậu kỳ:* Chuông cửa.
 
-**HK14.S02 · Nữ phụ vào** (6s · B05 · MS · N04:T0) — Caption “19:30”. Thanh Thanh bước vào cửa chính, đặt hộp quà lên bàn trà, cười dịu.
+**HK14.S02 · Nữ phụ vào** (6s · B05 · MS · N04:T0) — Thanh Thanh bước vào cửa chính, đặt hộp quà lên bàn trà, cười dịu.
 
-*Nhịp nối:* B03 → B05 (caption); người vào: Thanh Thanh.
+*Nhịp nối:* B03 → B05; người vào: Thanh Thanh.
 
 **THANH THANH:** Tinh Thần ơi, cô Thanh Thanh mang quà cho con này.
 
 *Hậu kỳ:* Tiếng hộp đặt xuống.
 
-**HK14.S03 · Bé chọn cô** (5s · B05 · MCU · N01:A1, N03:B0) — Bé (đã mặc đồ ngủ sau bữa tối) ôm gấu chạy vượt qua hộp quà, nép vào Nhiên; cô đỡ vai bé.
+**HK14.S03 · Bé chọn cô** (5s · B05 · MCU · N01:A1, N03:B0) — Nhiên và bé vừa xuống cầu thang; bé ôm gấu chạy vượt qua hộp quà, nép vào Nhiên; cô đỡ vai bé.
 
-*Nhịp nối:* Bé B1 → B0 (sau bữa tối, theo caption 19:30).
+*Nhịp nối:* Người vào: Nhiên và bé từ cầu thang xuống phòng khách.
 
 **TINH THẦN:** Con muốn cô An Nhiên đọc truyện.
 
@@ -625,7 +625,7 @@ HK15 · 0:28 · Mở từ: B05 · Ngày 1 – 19:30 · N01:A1, N03:B0, N04:T0 ·
 
 **HK15.S01 · Lịch sự** (6s · B05 · MCU · N01:A1, N04:T0) — Nhiên mỉm cười với Thanh Thanh, chỉ lịch ngủ.
 
-**NHIÊN:** Cảm ơn chị. Bé đến giờ ngủ, mai chị ghé chơi tiếp nhé.
+**NHIÊN:** Cảm ơn chị. Bé tới giờ ngủ. Lần sau chị hẹn trước nhé.
 
 *Hậu kỳ:* Nhạc nhẹ.
 
@@ -770,6 +770,7 @@ HK17 · 0:45 · Mở từ: B05 · Ngày 1 – 19:30 · N01:A1, N03:B0, N04:T0 ·
 * HK09: bỏ “người giám sát” không tên; bé ăn sáng trong khung. Thêm 99+ / “Kế hoạch cưới” của bản gốc (không đọc trộm: điện thoại tự sáng) và trả lời ngay (thư ký sắp cưới). Gài điểm yếu “chưa đọc truyện cho con” để HK10 trả.
 * 3C giữ nhãn gốc “Xin lỗi vì nói liều”; sửa nhân quả: hệ thống đòi “xin lỗi rồi tỏ tình”, cô xin lỗi về cách nói nhưng từ chối tỏ tình → hệ thống sụp.
 * 4C giữ nhãn gốc “đá đểu” của bản nguồn; thêm nhịp bé gọi cô là “mẹ” (HK17.S03) làm lý do nghỉ.
+* Sửa sau review bản game (GM92): HK13 chơi khối chuyển sang 19:00 sau bữa tối (bé đã mặc đồ ngủ, Dạ Thần vừa đi làm về) để chuông cửa 19:30 – Thanh Thanh vào – bé mặc đồ ngủ nối liền, không đổi đồ giữa chừng; HK14 có nhịp Nhiên và bé xuống cầu thang; HK15 Nhiên không tự mời Thanh Thanh (trái luật nhà HK02) mà bảo hẹn trước với Dạ Thần.
 * HK14: Dạ Thần nghe điện thoại rời phòng trước khi Thanh Thanh ra tay; bé mặc đồ ngủ sau bữa tối và giữ B0 ở đầu HK15/16/17.
 * HK16: bằng chứng là camera khu chung có thu âm (có biển báo), Thanh Thanh thì thầm lúc Nhiên đi lấy sữa; bỏ “tin nhắn” không rõ nguồn.
 * HK07: tách phụ lục ranh giới (P04b, ghim đỏ) và hợp đồng gia hạn (P04c, bìa be) khỏi hợp đồng gốc P04.
