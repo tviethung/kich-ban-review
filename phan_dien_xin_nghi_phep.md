@@ -2,6 +2,7 @@
 
 > Seri **Tập làm phản diện** · Tập 01. Nguồn: `C:\Users\dan-ryu\kich_ban_ai_ma\seri Tập làm phản diện\phản diện xin nghỉ phép.docx` (bản 01: 7 nút, 8 kết, cây nhị phân thuần = 15 hậu kỳ).
 > **Giới hạn người dùng: tối đa 20 video hậu kỳ (HK = 1 node, tính cả kết).** Bản này dùng **18 HK** (9 cảnh + 9 kết). Dự toán và cách xử lý khi vượt 20 ở mục "Dự toán hậu kỳ".
+> **Bản sửa 2 (theo góp ý):** (1) lựa chọn 5A được làm nặng hơn — Lương chìa **giấy bảo lãnh có dấu mẹ Vân Chi**, ký là cứu mẹ, không ký là mẹ bị hỏi tội trước; dấu là giả, lộ ở S05 (5B) và ở kết Karma (5A); (2) bỏ bối cảnh F (thư phòng): Tam điện hạ gặp nàng ở phòng trà phụ (C), còn 8 bộ bối cảnh.
 > Giữ: tiền đề, 6 luật chống "phản diện tự hủy", giọng VO, 7 nhân vật chính của nguồn, toàn bộ thông số tạo hình/bối cảnh/đạo cụ, đủ 8 kết của nguồn. Sửa: chốt cơ chế bẫy chén rượu, hội tụ 3 tuyến vào 2 cảnh chung (S04, S05), thêm trục lựa chọn "gia tộc hay sự thật", thêm kết Karma, cờ được đọc thật, tối đa 3 người thoại/cảnh. Chi tiết ở "Ghi chú lệch chuẩn".
 
 | Thẻ tập | |
@@ -10,12 +11,12 @@
 | Thể loại · cơ chế | Xuyên không · cổ trang hư cấu · hài đấu trí · bí ẩn. Linh (27, kiểm soát nội bộ) tỉnh dậy trong thân ác nữ Tô Vân Chi đúng đêm bị vu cáo. Nàng sống sót bằng **lễ nghi và sổ sách** chứ không bằng hào quang; cái giá là chữ ký thật của thân xác cũ trên lô bạc bị rút ruột |
 | Chế độ trạng thái | `free` (truyện là chọn đồng minh và chọn cách gánh trách nhiệm, không phải 2 manh mối dạng `house`) |
 | `narrative_camera_mode` | `cinematic_storyteller` · VO nội tâm hiện đại của Vân Chi (miệng khép), thoại ngoài cổ phong |
-| Bối cảnh chính | A: **Điện Trường Minh** (yến tiệc đêm) · B: **Hành lang phía tây** · C: **Phòng trà phụ** · D: **Phòng nghị sự Ngự sử đài** · *Theo tuyến*: E **Kho lễ vật phía tây** (chỉ S03_KHO + 2 kết), F **Thư phòng Tam điện hạ** (chỉ S03_THU_PHONG) · *Ngoại lệ kết*: G1 quán trà, G2 sân phát bạc, G3 phòng làm việc mới |
+| Bối cảnh chính | A: **Điện Trường Minh** (yến tiệc đêm) · B: **Hành lang phía tây** · C: **Phòng trà phụ** · D: **Phòng nghị sự Ngự sử đài** · *Theo tuyến*: E **Kho lễ vật phía tây** (chỉ S03_KHO + 2 kết) · *Ngoại lệ kết*: G1 quán trà, G2 sân phát bạc, G3 phòng làm việc mới |
 | Nhân vật | `to_van_chi` **Tô Vân Chi** (23, người chơi; áo giao lĩnh đỏ rượu vang, trâm ngọc đỏ bên phải, vòng ngọc trắng tay trái, nốt ruồi dưới đuôi mắt trái) · `tham_minh_nguyet` **Thẩm Minh Nguyệt** (22, nữ chính nguyên tác; áo trắng ngà, váy xanh ngọc nhạt, túi vải xanh hông phải) · `tieu_canh_hanh` **Tiêu Cảnh Hành** (28, Tam điện hạ; áo xanh than viền sóng vàng đồng, nhẫn ngọc ngón cái phải) · `phuc_cong_cong` **Phúc công công** (49, nội thị; áo xanh xám, bưng khay) · `luong_thua` **Lương Thừa** (52, cậu ruột, chủ mưu; áo quan tím nâu, nhẫn vàng tay trái) · `a_lac` **A Lạc** (20, thị nữ; áo nâu nhạt, tạp dề kem, đĩa bánh hoa quế) · `ngu_su_han` **Ngự sử Hàn** (45, quan giám sát; áo xanh đen, tập hồ sơ vải nâu) · *Vai phụ không tên*: thái y (không thoại), thư lại, 2 lính, nội thị trực, 6–10 khách yến |
 | Cờ là gì? | Cờ là **chứng cứ người chơi thực sự đang giữ** khi tới Ngự sử đài. Game tự nhớ, không hiện thanh điểm. Mỗi tuyến tới S05 mang đúng 1 cờ. **NHÂN CHỨNG** (`co_phuc`): Phúc đã được bảo hộ và khai, kèm bản sao phiếu chuyển khay · **SỔ CỨU TẾ** (`co_so`): Minh Nguyệt đã giao bản sao sổ cứu tế · **LỆNH TRẮNG** (`co_lenh`): Tam điện hạ đã giao lệnh cấp phát chưa điền |
 | Cờ | `co_phuc=true`: đặt ở **2A**, đọc ở **S05** (chứng cứ trên bàn) và kiểm tra sau **6A/6B**. Gợi ý khi kết bị khóa: "Bạn chưa bảo vệ người duy nhất dám nói thật." / "You never protected the one man willing to talk." · `co_so=true`: đặt ở **3A**, đọc ở S05 và kiểm tra sau 6A/6B. Gợi ý: "Bạn chưa nghe con gái của người bị kết tội." / "You never heard out the convicted man's daughter." · `co_lenh=true`: đặt ở **3B**, đọc ở S05 và kiểm tra sau 6A/6B. Gợi ý: "Bạn chưa đòi người có quyền đưa ra văn bản của chính hắn." / "You never made the man in power hand over his own order." |
 | Kết cục | `END_KIEM_TOAN` (**TRUE** · Phản diện chuyển nghề kiểm toán; cần `co_so`, chọn 6B) · `END_NU_CHINH_LAM_NU_CHINH` (Bittersweet · Nữ chính làm nữ chính, ác nữ đi ăn bánh; cần `co_so`, chọn 6A) · `END_TU_NOP_DON` (Redeem · Ác nữ tự nộp đơn tố mình; cần `co_phuc`, 6A) · `END_GIA_TOC_CON` (Bittersweet · Gia tộc còn, tiếng oan chưa hết; cần `co_phuc`, 6B) · `END_DIEN_HA_KY_BIEN_BAN` (Redeem · Điện hạ cũng phải ký biên bản; cần `co_lenh`, 6A) · `END_CO_CHUC_KHONG_NGHI` (Bittersweet tối · Ác nữ có chức, không có ngày nghỉ; cần `co_lenh`, 6B) · `END_NOI_NHU_CON` (Thắng có giá · Vụ án nổi như cồn; 4A) · `END_MOT_MANG_NGUOI` (Ấm · Một mạng người đáng hơn một màn thắng; 4B) · `END_KARMA_NGUYEN_TAC` (**KARMA** · Đúng như nguyên tác; 5A, chơi lại từ S04) |
-| Nhịp (ước lượng) | Hook 3s (chén trên khay + VO "còn một chén nữa là đi tù") · lựa chọn đầu ~giây 35 · lượt chơi 185–270s, trung vị ~270s · 4 lựa chọn trên tuyến chính, 3 trên tuyến kho |
+| Nhịp (ước lượng) | Hook 3s (chén trên khay + VO "còn một chén nữa là đi tù") · lựa chọn đầu ~giây 35 · lượt chơi 185–280s, trung vị ~280s · 4 lựa chọn trên tuyến chính, 3 trên tuyến kho |
 
 ### Sự thật phía sau (cho biên kịch — mỗi kết hé một lớp, không kết nào mâu thuẫn kết khác)
 * **Lô Tây–07:** Lương Thừa chuyển bạc cứu tế qua kho lễ vật, cho đúc một phần thành **đồ bạc lễ** (có chén ngọc viền vàng) rồi ghi khống khoản chi. Số bạc còn lại thất thoát.
@@ -25,6 +26,7 @@
 * **Cơ chế cái bẫy (chốt):** cái bẫy không phải độc. Chén ngự ban là **một món của lô Tây–07**. Kế hoạch của Lương: Vân Chi nhận và uống trước cả điện, **không ai ghi người giao**; sau đó người của Lương "phát hiện" chén là tang vật của vụ bạc cứu tế, đối chiếu phiếu nhận có chữ ký nàng → nàng thành kẻ giữ tang vật, Lương vô can. Trong nguyên tác, Minh Nguyệt nhận ra ký hiệu của vụ án cha mình và đứng lên chất vấn; Vân Chi cũ hắt rượu vào nàng → thêm tội "hại Thẩm cô nương" → bị giam (chương 12). Vì vậy **có biên nhận ghi người giao (1A)** hoặc **niêm phong không chạm (1B)** đều phá được cái bẫy ngay đêm đó. Nhưng chữ ký cũ vẫn còn.
 * **Phúc công công** đã thấy ký hiệu dưới đáy chén, giữ **bản sao phiếu chuyển khay** ghi tên thuộc hạ Lương là người giao. Ông chỉ dám khai khi được bảo hộ hoặc có biên nhận.
 * **Thái y** kiểm chén: chưa thấy dấu hiệu độc chất trong phạm vi kiểm tra. Không ai kết luận có độc chỉ từ màu rượu.
+* **Giấy bảo lãnh giả:** Lương đã chuẩn bị sẵn một giấy bảo lãnh lô Tây–07 đóng **dấu riêng của Tô phu nhân** (mẹ Vân Chi, em gái Lương). Dấu được khắc lại từ bản in cũ; dấu thật của bà có **một vết sứt ở góc trên phải** mà bản khắc lại không có. Ban đêm, dưới đèn lồng, không ai phân biệt được. Lương dùng tờ này để ép cháu ký nhận lỗi. Mẹ Vân Chi không biết gì về lô Tây–07.
 * **Ở mọi kết (trừ Karma) Lương bị đưa ra xét xử**; các kết khác nhau ở ai được minh oan, bạc về nhanh hay chậm, Vân Chi trả giá gì và còn ngày nghỉ hay không.
 
 ### Luật chống "phản diện tự hủy" (giữ nguyên từ nguồn)
@@ -54,16 +56,16 @@ flowchart TD
     C2 -->|"2B · Kiểm kho Tây–07 ngay, trước khi hồ sơ biến mất"| S03_KHO["S03_KHO · E · Kiểm kho · ác nữ tự mở hồ sơ của mình · Phúc run tay"]
     S02_B --> C3{"LỰA CHỌN 3: Một người có thông tin, một người có quyền. Tìm ai?"}
     C3 -->|"3A · Mời Thẩm Minh Nguyệt nói chuyện ở phòng trà (đặt cờ SỔ CỨU TẾ)"| S03_MINH_NGUYET["S03_MINH_NGUYET · C · Nữ chính cũng không tin cốt truyện"]
-    C3 -->|"3B · Theo lời truyền vào thư phòng Tam điện hạ (đặt cờ LỆNH TRẮNG)"| S03_THU_PHONG["S03_THU_PHONG · F · Nam chính không hề vô can · lệnh đóng ấn chưa điền"]
+    C3 -->|"3B · Theo lời truyền đến gặp Tam điện hạ (đặt cờ LỆNH TRẮNG)"| S03_THU_PHONG["S03_THU_PHONG · C · Nam chính không hề vô can · lệnh đóng ấn chưa điền"]
     S03_KHO --> C4{"LỰA CHỌN 4: Lương đứng cạnh, Phúc run tay. Lấy lời khai ở đâu?"}
     C4 -->|"4A · Đối chất ngay tại kho, ghi từng câu"| END_NOI_NHU_CON(["ENDING · Vụ Án Nổi Như Cồn"])
     C4 -->|"4B · Niêm kho, đưa Phúc về đài khai riêng"| END_MOT_MANG_NGUOI(["ENDING · Một Mạng Người Đáng Hơn Một Màn Thắng"])
-    S03_LOI_KHAI --> S04["S04_CAU_RA_GIA · B · Cậu ruột chặn đường · tờ trình nhận lỗi viết sẵn, chỉ thiếu chữ ký"]
+    S03_LOI_KHAI --> S04["S04_CAU_RA_GIA · B · Cậu ruột chặn đường · giấy bảo lãnh có dấu của mẹ · tờ trình nhận lỗi chỉ thiếu chữ ký"]
     S03_MINH_NGUYET --> S04
     S03_THU_PHONG --> S04
-    S04 --> C5{"LỰA CHỌN 5: Ký tờ trình để giữ nhà họ Tô?"}
-    C5 -->|"5A · Ký, đổi lấy lời hứa cậu hoàn bạc trong ba ngày"| END_KARMA_NGUYEN_TAC(["KARMA ENDING · Đúng Như Nguyên Tác"])
-    C5 -->|"5B · Không ký. Mời cậu cùng đến Ngự sử đài"| S05["S05_DOI_CHAT · D · Đối chất ở Ngự sử đài · chứng cứ trên bàn đổi theo cờ"]
+    S04 --> C5{"LỰA CHỌN 5: Ký nhận lỗi để mẹ không bị hỏi tội?"}
+    C5 -->|"5A · Ký để cứu mẹ, đổi lấy lời hứa cậu hoàn bạc trong ba ngày"| END_KARMA_NGUYEN_TAC(["KARMA ENDING · Đúng Như Nguyên Tác"])
+    C5 -->|"5B · Không ký. Mang cả giấy bảo lãnh đến Ngự sử đài đối chiếu"| S05["S05_DOI_CHAT · D · Đối chất ở Ngự sử đài · chứng cứ trên bàn đổi theo cờ"]
     S05 --> C6{"LỰA CHỌN 6: Hồ sơ đã đủ. Xin nghỉ phép hay ở lại gánh việc?"}
     C6 -->|"6A · Công khai hết, kể cả lỗi của mình, rồi xin lui khỏi cung"| CHK_A{"Kiểm tra: chứng cứ nào trên bàn?"}
     C6 -->|"6B · Chưa công bố, nhận việc truy thu bạc dưới giám sát"| CHK_B{"Kiểm tra: chứng cứ nào trên bàn?"}
@@ -147,7 +149,7 @@ Hàn đưa thêm một tờ cho nàng ký làm người nhận.
 
 ### S02_B · Bối cảnh B · NỘI · HÀNH LANG PHÍA TÂY · ĐÊM
 **Nhân vật có thoại:** Vân Chi, Phúc, A Lạc · **Không thoại:** nội thị trực; Minh Nguyệt xuất hiện cuối cảnh · **Đạo cụ neo:** P04 hộp niêm phong (trạng thái: niêm nguyên)
-**Mở:** ngay hành động vừa chọn — đầu hành lang sát cửa điện, Phúc đặt chén vào hộp trước mặt Vân Chi và nội thị trực. **Kết:** Vân Chi đứng giữa hành lang, nhìn hai hướng: Minh Nguyệt ở cuối hành lang, Phúc chờ dẫn đường về phía thư phòng.
+**Mở:** ngay hành động vừa chọn — đầu hành lang sát cửa điện, Phúc đặt chén vào hộp trước mặt Vân Chi và nội thị trực. **Kết:** Vân Chi đứng giữa hành lang, nhìn hai hướng: Minh Nguyệt ở cuối hành lang, Phúc chờ dẫn đường về phía phòng trà phụ.
 
 Phúc đặt chén vào hộp, kéo nắp, dán giấy niêm, ký tên.
 
@@ -169,7 +171,7 @@ A Lạc chạy tới với đĩa bánh hoa quế (4 bánh).
 
 A Lạc chớp mắt hai lần. Phúc ghé sát, nói nhỏ:
 
-**PHÚC:** Chén là từ kho Tây. Nô tài có phiếu chuyển, nhưng không dám tự ý giao. Điện hạ cho người truyền: mời cô nương vào thư phòng.
+**PHÚC:** Chén là từ kho Tây. Nô tài có phiếu chuyển, nhưng không dám tự ý giao. Điện hạ cho người truyền: điện hạ đợi cô nương ở phòng trà phụ.
 
 Cuối hành lang, Minh Nguyệt đứng dưới đèn lồng, hai tay giữ túi vải xanh, nhìn thẳng về phía nàng.
 
@@ -177,7 +179,7 @@ Cuối hành lang, Minh Nguyệt đứng dưới đèn lồng, hai tay giữ tú
 
 **[LỰA CHỌN 3 — Tìm ai?]**
 * **3A (mời Minh Nguyệt: "Thẩm cô nương, ta muốn hỏi chuyện kho Tây. Chúng ta nói ở phòng trà được chứ?")** → `S03_MINH_NGUYET` · đặt `co_so`: phải chia sẻ thông tin bất lợi cho mình.
-* **3B (theo lời truyền vào thư phòng: "Xin công công dẫn đường. Thần nữ muốn điện hạ cho phép tra xét chén rượu.")** → `S03_THU_PHONG` · đặt `co_lenh`: có quyền tiếp cận hồ sơ cao cấp, dễ thành quân cờ.
+* **3B (theo lời truyền đến gặp điện hạ: "Xin công công dẫn đường. Thần nữ muốn điện hạ cho phép tra xét chén rượu.")** → `S03_THU_PHONG` · đặt `co_lenh`: có quyền tiếp cận hồ sơ cao cấp, dễ thành quân cờ.
 
 ---
 
@@ -271,9 +273,9 @@ Minh Nguyệt buộc dây sổ, cầm đi. Ra tới cửa, nàng dừng một nh
 
 ---
 
-### S03_THU_PHONG · Bối cảnh F · NỘI · THƯ PHÒNG TAM ĐIỆN HẠ · ĐÊM
+### S03_THU_PHONG · Bối cảnh C · NỘI · PHÒNG TRÀ PHỤ (TAM ĐIỆN HẠ MƯỢN) · ĐÊM
 **Nhân vật có thoại:** Vân Chi, Cảnh Hành, Phúc · **Không thoại:** thái y · **Đạo cụ neo:** P07 lệnh cấp phát chưa điền (dấu đỏ, mục số lượng trống)
-**Mở:** ngay hành động vừa chọn — Phúc dẫn Vân Chi qua cửa, đặt hộp niêm lên bàn; Cảnh Hành ngồi bên phải, xoay nhẫn. **Kết:** Cảnh Hành cầm lệnh đứng dậy; Vân Chi lui ra hành lang phía tây.
+**Mở:** ngay hành động vừa chọn — Phúc kéo cửa trượt, dẫn Vân Chi vào, đặt hộp niêm lên bàn trà; Cảnh Hành đã ngồi bên phải, xoay nhẫn, cạnh hắn là **hộp hồ sơ sơn đen** hắn mang theo. **Kết:** Cảnh Hành cầm lệnh đứng dậy; Vân Chi lui ra hành lang phía tây.
 
 Thái y kiểm chén theo lệnh hoàng tử, giấy niêm rách có chủ ý (P04 mở, P01c). Phúc lật đáy chén: Tây–07. Ông giao bản sao phiếu chuyển dưới lệnh.
 
@@ -281,7 +283,7 @@ Thái y kiểm chén theo lệnh hoàng tử, giấy niêm rách có chủ ý (P
 
 **VÂN CHI:** Một lời giải thích có chứng từ.
 
-Hắn mở hộp hồ sơ, đặt ra hai tờ: lệnh đã đóng ấn chưa điền số lượng, và phiếu nhận cũ Lương trình trước yến.
+Hắn mở hộp hồ sơ sơn đen, đặt ra hai tờ: lệnh đã đóng ấn chưa điền số lượng, và phiếu nhận cũ Lương trình trước yến.
 
 **CẢNH HÀNH:** Ta muốn cứu tế nhanh. Hắn lợi dụng lệnh ấy. Còn chữ ký này là của nàng.
 
@@ -305,8 +307,8 @@ Khóe miệng hắn nhếch một bên. Hắn gấp lệnh, đứng dậy.
 
 ### S04_CAU_RA_GIA · Bối cảnh B · NỘI · HÀNH LANG PHÍA TÂY · ĐÊM KHUYA
 *Cảnh hội tụ: 3 đường vào (S03_LOI_KHAI, S03_MINH_NGUYET, S03_THU_PHONG). Mở trung tính, không nhắc chứng cứ của tuyến nào.*
-**Nhân vật có thoại:** Vân Chi, Lương (2) · **Đạo cụ neo:** P15 tờ trình nhận lỗi viết sẵn (trạng thái: chưa ký)
-**Mở:** Vân Chi một mình bước dọc hành lang về phía cửa đi Ngự sử đài, bóng trăng kéo dài, trúc đung đưa. **Kết (5B):** Vân Chi đi trước, Lương theo sau nửa bước, cả hai qua cửa cuối hành lang. **Kết (5A):** Lương gấp tờ trình đã ký cho vào tay áo.
+**Nhân vật có thoại:** Vân Chi, Lương (2) · **Đạo cụ neo:** P15 tờ trình nhận lỗi viết sẵn (trạng thái: chưa ký) · P16 giấy bảo lãnh có dấu Tô phu nhân (tối đa 2 vật có chữ trong một shot)
+**Mở:** Vân Chi một mình bước dọc hành lang về phía cửa đi Ngự sử đài, bóng trăng kéo dài, trúc đung đưa. **Kết (5B):** Vân Chi đi trước, tay cầm tờ bảo lãnh; Lương theo sau nửa bước, cả hai qua cửa cuối hành lang. **Kết (5A):** Lương gấp tờ trình đã ký cho vào tay áo, đốt tờ bảo lãnh trên đèn lồng.
 
 Lương bước ra từ bóng cột, chặn giữa lối. Nụ cười không tới mắt; ngón tay vuốt nhẫn vàng.
 
@@ -320,21 +322,29 @@ Lương bước ra từ bóng cột, chặn giữa lối. Nụ cười không t�
 
 **VÂN CHI (VO):** Câu đầu tiên người ta học trong nghề: không ký thứ mình không viết.
 
-**LƯƠNG** *(hạ giọng)*: Cháu không ký, người đầu tiên bị hỏi tội là mẹ cháu, em gái ta. Danh dự họ Tô, cháu muốn chôn ở đâu?
+Nàng không đưa tay. Lương rút tờ thứ hai, giơ sát đèn: **giấy bảo lãnh lô Tây–07, cuối tờ là dấu son của Tô phu nhân** (cận dấu, ghép hậu kỳ).
 
-Ngón cái nàng chạm vòng ngọc trái. Nàng nhìn tờ trình, rồi nhìn cửa cuối hành lang.
+**LƯƠNG** *(hạ giọng)*: Mẹ cháu đứng tên bảo lãnh. Sáng mai đài mở hồ sơ, người đầu tiên bị giải đi là bà ấy. Cháu ký nhận sơ suất, tờ này cậu đốt ngay trước mặt cháu.
 
-**VÂN CHI (VO):** Ký thì giữ được mẹ đêm nay. Không ký thì mất cậu, có khi mất cả nhà.
+Ngón cái nàng chạm vòng ngọc trái. Nàng nhìn con dấu, rồi nhìn cửa cuối hành lang.
+
+**VÂN CHI (VO):** Dấu của mẹ. Đêm tối, không có bản đối chiếu. Đúng loại giấy mình từng dạy người khác đừng tin. Nhưng nếu nó là thật…
+
+**VÂN CHI:** Cậu cho cháu xem kỹ con dấu.
+
+**LƯƠNG** *(rút tờ bảo lãnh về một nhịp)*: Xem kỹ thì sáng mai mẹ cháu xem ở công đường.
+
+**VÂN CHI (VO):** Ký thì có thể cứu mẹ đêm nay. Không ký thì đặt cược mẹ vào một con dấu mình chưa kiểm.
 
 **[LỰA CHỌN 5 — Ký tờ trình để giữ nhà họ Tô?]**
-* **5A (ký, đổi lấy lời hứa: "Cháu ký. Ba ngày, cậu phải hoàn đủ.")** → `END_KARMA_NGUYEN_TAC`: rủi ro có tính toán để bảo vệ mẹ; không có chứng cứ nào cứu được người tự nhận tội.
-* **5B (không ký: "Cháu không ký thay ai nữa. Mời cậu cùng đến Ngự sử đài.")** → `S05_DOI_CHAT`: mất chỗ dựa gia tộc.
+* **5A (ký để cứu mẹ: "Cháu ký. Cậu đốt tờ kia trước mặt cháu. Ba ngày, cậu phải hoàn đủ.")** → `END_KARMA_NGUYEN_TAC`: rủi ro có tính toán để bảo vệ mẹ; không có chứng cứ nào cứu được người tự nhận tội.
+* **5B (không ký, giữ tờ bảo lãnh: "Nếu mẹ có tội, đài sẽ xét. Nếu dấu là giả, cậu sẽ phải giải thích. Mời cậu cùng đến Ngự sử đài, mang theo tờ này.")** → `S05_DOI_CHAT`: đặt cược an nguy của mẹ vào việc đối chiếu; mất chỗ dựa gia tộc.
 
 ---
 
 ### S05_DOI_CHAT · Bối cảnh D · NỘI · PHÒNG NGHỊ SỰ NGỰ SỬ ĐÀI · ĐÊM KHUYA
 *Cảnh hội tụ: 3 tuyến cùng một cảnh. Chỉ khác **1 insert chứng cứ trên bàn + 1 câu Hàn đọc** theo cờ (không tính HK mới).*
-**Nhân vật có thoại:** Vân Chi, Hàn, Lương (3) · **Không thoại:** thư lại, 2 lính ngoài cửa · **Đạo cụ neo:** P08 phiếu nhận lô cũ + chứng cứ theo cờ
+**Nhân vật có thoại:** Vân Chi, Hàn, Lương (3) · **Không thoại:** thư lại, 2 lính ngoài cửa · **Đạo cụ neo:** P08 phiếu nhận lô cũ + chứng cứ theo cờ + P16 giấy bảo lãnh (đối chiếu dấu)
 **Mở:** Vân Chi bước qua cửa, Lương theo sau nửa bước; Hàn ngồi giữa bàn dài, thư lại bên phải. **Kết:** Hàn đặt bút xuống, chờ; Vân Chi nhìn bút trên bàn.
 
 Hàn đặt phiếu nhận lô cũ ra giữa bàn. Bên cạnh là chứng cứ đã tới đài trước nàng:
@@ -348,6 +358,12 @@ Hàn đặt phiếu nhận lô cũ ra giữa bàn. Bên cạnh là chứng cứ 
 **LƯƠNG:** Ta đã giao hàng đủ cho cháu. Giấy trắng mực đen.
 
 **HÀN:** Nhận lô đồ lễ không chứng minh đã nhận đủ bạc. Còn chứng cứ này thì chỉ về một hướng.
+
+Vân Chi đặt tờ bảo lãnh lên bàn. Thư lại lấy từ kệ hồ sơ một bản khai gia sản có dấu thật của Tô phu nhân, đặt cạnh. Cận hai con dấu: bản thật **sứt góc trên phải**, bản bảo lãnh nguyên vẹn.
+
+**HÀN:** Dấu khắc lại. Ai làm giả giấy bảo lãnh, ta ghi thêm một tội.
+
+**VÂN CHI (VO):** Mẹ an toàn. Kiểm tra trước, cảm động sau.
 
 Lương nhìn chứng cứ, giọng nhỏ đi, rồi đổi sang đe dọa:
 
@@ -382,20 +398,20 @@ Lương bị dẫn ra. Hàn quay về phía Vân Chi, đẩy một tờ giấy t
 * **`END_CO_CHUC_KHONG_NGHI` · BITTERSWEET TỐI · ÁC NỮ CÓ CHỨC, KHÔNG CÓ NGÀY NGHỈ** *(cần `co_lenh`, chọn 6B)* · D → G3: Hàn cất lệnh và phiếu vào hộp niêm của đài. Chữ: "Một tháng sau." Lương bị xét xử kín; bạc truy thu nhanh nhờ lệnh điều phối; kết luận về sai sót của Cảnh Hành bị trì hoãn công bố. Vân Chi bồi hoàn, nhận chức giám sát kho một năm, không có quyền tự sửa sổ; Minh Nguyệt dè dặt. Phòng làm việc, Vân Chi áo tím sẫm viền vàng, bàn chất hồ sơ. **CẢNH HÀNH:** "Nàng muốn phần thưởng gì?" **VÂN CHI:** "Một tháng không nhận công văn." **CẢNH HÀNH:** "Ba ngày." **VÂN CHI:** "Thần nữ tạ ân." A Lạc đặt một đĩa bánh và một chồng sổ; nàng kéo bánh về phía mình. **VO:** "Từ phản diện thành quản lý. Từ quản lý thành người bị quản lý." · chơi lại từ `S05_DOI_CHAT`
 * **`END_NOI_NHU_CON` · THẮNG CÓ GIÁ · VỤ ÁN NỔI NHƯ CỒN** *(chọn 4A)* · E → G2: biên bản đối chất đóng tại kho, Lương không sửa lời được. Chữ: "Hai tuần sau." Lương bị xét xử; bạc về sớm nhờ lô kho bị giữ; Vân Chi bị phạt vì ký nhận thiếu kiểm tra. Phúc được minh oan nhưng nội thị tránh mặt, xin đổi nơi trực. Sân phát bạc, áo xanh xám. **PHÚC:** "Nô tài được minh oan, nhưng xin đổi chỗ." **VÂN CHI:** "Công công có quyền chọn. Ta sẽ không giữ người." Dân xếp hàng gọi "Tô cô nương kiểm sổ". **VO:** "Danh hiệu mới nghe không oai, nhưng ít nhất không kèm chữ tử hình." · chơi lại từ `S03_KHO`
 * **`END_MOT_MANG_NGUOI` · ẤM · MỘT MẠNG NGƯỜI ĐÁNG HƠN MỘT MÀN THẮNG** *(chọn 4B)* · E → G1: lính dán niêm cửa kho, Phúc đi giữa hai lính. Chữ: "Hai tháng sau." Lương kéo dài thủ tục nhưng không chạm được chứng cứ gốc; rồi vẫn bị xét xử; bạc về chậm, một khoản chưa tìm thấy; Vân Chi chịu phạt và phải trình diện định kỳ. Quán trà, áo đỏ nâu. Phúc ghé trao bản sao quyết định bảo hộ. **PHÚC:** "Cô nương có thể thắng ngay ở kho." **VÂN CHI:** "Công công sống yên thì lần sau mới còn người dám nói thật." A Lạc đặt bánh; nàng vừa cười vừa mở giấy triệu tiếp theo. **VO:** "Chế độ nghỉ phép này khá nhiều thủ tục." · chơi lại từ `S03_KHO`
-* **`END_KARMA_NGUYEN_TAC` · KARMA · ĐÚNG NHƯ NGUYÊN TÁC** *(chọn 5A)* · B: Lương gấp tờ trình, cất vào tay áo, vỗ vai nàng. **LƯƠNG:** "Ngoan. Ba ngày." Chữ: "Rạng sáng." Cùng hành lang, ánh xanh sớm; hai lính đứng hai bên Vân Chi (vẫn áo đỏ rượu vang của đêm qua). Hàn cầm tờ trình có chữ ký nàng. **HÀN:** "Tô cô nương tự nhận làm thất lạc đồ lễ thuộc bạc cứu tế. Chứng cứ khác, đài không cần xét nữa." **VÂN CHI:** "Người hứa hoàn bạc đâu, đại nhân?" **HÀN:** "Lương đại nhân cáo bệnh từ canh tư." Cuối hành lang, A Lạc ôm đĩa bánh đứng sững. **VO:** "Nguyên tác chương mười hai: Tô Vân Chi bị giam. Lần này mình không hắt rượu vào ai. Mình chỉ ký đúng chỗ người ta chỉ." Thẻ gợi ý: "Người làm sổ sách không ký thứ mình không viết." · chơi lại từ `S04_CAU_RA_GIA`
+* **`END_KARMA_NGUYEN_TAC` · KARMA · ĐÚNG NHƯ NGUYÊN TÁC** *(chọn 5A)* · B: Lương gấp tờ trình, cất vào tay áo, hơ tờ bảo lãnh lên đèn lồng; tro rơi lên tay áo Vân Chi. Ông vỗ vai nàng. **LƯƠNG:** "Ngoan. Ba ngày." Chữ: "Rạng sáng." Cùng hành lang, ánh xanh sớm; hai lính đứng hai bên Vân Chi (vẫn áo đỏ rượu vang của đêm qua). Hàn cầm tờ trình có chữ ký nàng. **HÀN:** "Tô cô nương tự nhận làm thất lạc đồ lễ thuộc bạc cứu tế. Chứng cứ khác, đài không cần xét nữa." **VÂN CHI:** "Người hứa hoàn bạc đâu, đại nhân?" **HÀN:** "Lương đại nhân cáo bệnh từ canh tư." **VÂN CHI:** "Mẹ ta có bị hỏi tội không?" **HÀN** *(nhíu mày)*: "Tô phu nhân? Đài chưa từng có hồ sơ nào đứng tên bà." Một nhịp im. Cận tay áo Vân Chi: vệt tro giấy của đêm qua. Cuối hành lang, A Lạc ôm đĩa bánh đứng sững. **VO:** "Nguyên tác chương mười hai: Tô Vân Chi bị giam. Lần này mình không hắt rượu vào ai. Mình chỉ ký để chuộc một con dấu chưa từng kiểm." Thẻ gợi ý: "Người làm sổ sách không ký thứ mình không viết, và không tin con dấu chưa đối chiếu." · chơi lại từ `S04_CAU_RA_GIA`
 
 ---
 
 ### Đường chơi (ước lượng: cảnh 40–55s, kết 40–45s, chưa cộng thời gian UI)
 | Đường | Cảnh đi qua | Kết | Ước lượng |
 |---|---|---|---|
-| 1A → 2A → 5B → 6A/6B | S01 · S02_A · S03_LOI_KHAI · S04 · S05 | TU_NOP_DON / GIA_TOC_CON | ~270s |
-| 1B → 3A → 5B → 6A/6B | S01 · S02_B · S03_MINH_NGUYET · S04 · S05 | NU_CHINH… / KIEM_TOAN | ~270s |
-| 1B → 3B → 5B → 6A/6B | S01 · S02_B · S03_THU_PHONG · S04 · S05 | DIEN_HA… / CO_CHUC… | ~270s |
+| 1A → 2A → 5B → 6A/6B | S01 · S02_A · S03_LOI_KHAI · S04 · S05 | TU_NOP_DON / GIA_TOC_CON | ~280s |
+| 1B → 3A → 5B → 6A/6B | S01 · S02_B · S03_MINH_NGUYET · S04 · S05 | NU_CHINH… / KIEM_TOAN | ~280s |
+| 1B → 3B → 5B → 6A/6B | S01 · S02_B · S03_THU_PHONG · S04 · S05 | DIEN_HA… / CO_CHUC… | ~280s |
 | 1A → 2B → 4A/4B | S01 · S02_A · S03_KHO | NOI_NHU_CON / MOT_MANG_NGUOI | ~185s |
-| … → 5A | S01 · S02_x · S03_x · S04 | KARMA_NGUYEN_TAC | ~215s |
+| … → 5A | S01 · S02_x · S03_x · S04 | KARMA_NGUYEN_TAC | ~225s |
 
-11 đường, 9 kết, kết nào cũng tới được từ S01. Ngắn nhất ~185s (≥ 180s), trung vị ~270s, dài nhất ~270s.
+11 đường, 9 kết, kết nào cũng tới được từ S01. Ngắn nhất ~185s (≥ 180s), trung vị ~280s, dài nhất ~280s (S04 dài thêm ~10s ở bản sửa 2).
 
 ---
 
@@ -406,7 +422,7 @@ Lương bị dẫn ra. Hàn quay về phía Vân Chi, đẩy một tờ giấy t
 | Sửa đủ lỗi nhưng giữ cây nhị phân thuần (4 lựa chọn/đường + Karma) | 15 | 16–17 | **31–32** | **Vượt 20** — mỗi tầng lựa chọn mới nhân đôi số node |
 | **Bản này (hội tụ)** | **9** | **9** | **18** | ≤ 20, dư 2 HK; 4 lựa chọn/đường chính |
 
-Footage độc nhất ước lượng: 9 cảnh ~430s + 9 kết ~390s ≈ **820s**, khoảng 3,0× trung vị lượt chơi (gợi ý thị trường 1,7–2,7×).
+Footage độc nhất ước lượng: 9 cảnh ~430s + 9 kết ~390s ≈ **820s**, khoảng 3,0× trung vị lượt chơi (~830s / ~280s) (gợi ý thị trường 1,7–2,7×).
 
 **Cách xử lý khi HK vượt 20 (đã áp dụng 1–3; 4–6 để dành nếu bản sau phình ra):**
 1. **Hội tụ qua nút thắt cổ chai:** nhiều tuyến dồn về một cảnh chung (S04, S05). Mỗi tầng hội tụ thay vì nhân đôi thì chỉ cộng 1 HK.
@@ -426,7 +442,8 @@ Footage độc nhất ước lượng: 9 cảnh ~430s + 9 kết ~390s ≈ **820s
 * **Tối đa 3 người có thoại/cảnh:** S01 Cảnh Hành không thoại (truyền lời qua Phúc); S03_KHO Vân Chi chỉ VO; S03_MINH_NGUYET bỏ đoạn nội thị báo kết quả kiểm chén. Thái y thành vai phụ không tên, không thoại (nguồn là C07 "Thái y Tần").
 * **S03_LOI_KHAI dời từ phòng nghị sự (B06) sang phòng trà phụ (B03)** để Ngự sử đài để dành cho cao trào S05 và các tuyến đều đi qua hành lang tây ở S04.
 * **7 nhân vật có tên** (gợi ý 4–5): giữ đủ vì seri dùng chung dàn nhân vật. Mỗi khung ≤ 2 người có tên; S01/S02_A cần chia shot kỹ ở Mức 3.
-* **9 bộ bối cảnh** (gợi ý ≤ 4 chính): A–D chính; E, F chỉ 1 tuyến mỗi bộ; G1–G3 là bối cảnh kết. Nếu cần giảm: dời S03_THU_PHONG về phòng trà phụ (C) thì bớt F; dồn các kết G2 về G3 thì bớt G2.
+* **8 bộ bối cảnh** (gợi ý ≤ 4 chính): A–D chính; E chỉ tuyến kho; G1–G3 là bối cảnh kết. Bản sửa 2 đã bỏ thư phòng (F): Tam điện hạ mượn phòng trà phụ (C), nên C dùng cho 3 cảnh S03. Nếu cần giảm thêm: dồn 2 kết G2 về G3 thì bớt G2 (mất hình ảnh dân nhận bạc).
+* **Bản sửa 2 — lựa chọn 5A:** bản 1 chỉ có lời đe dọa miệng nên ký là quá dễ thấy sai. Nay Lương có vật chứng (giấy bảo lãnh dấu mẹ) và không cho kiểm kỹ, nên 5A là cứu mẹ ngay, 5B là đặt cược mẹ vào việc đối chiếu. Cả hai đều có lý; sự thật (dấu giả) chỉ lộ sau khi chọn. Thêm P16; S04 và S05 mỗi shot giữ ≤ 2 vật có chữ.
 * Đường kho ngắn hơn (~185s, 3 lựa chọn) vì giữ nguyên tuyến AB của nguồn có 2 kết riêng.
 * Footage ~3,0× trung vị (trên gợi ý 2,7×) do giữ đủ 8 kết nguồn + Karma.
 * Cảnh dài 40–55s, kết 40–45s (gợi ý 28–40s / 15–30s): giữ theo nhịp thoại của nguồn.
@@ -452,10 +469,9 @@ Footage độc nhất ước lượng: 9 cảnh ~430s + 9 kết ~390s ≈ **820s
 |---|---|---|---|
 | A · Điện Trường Minh (B01) | Sảnh chữ nhật ~18 × 10 m, nền đá xanh xám bóng nhẹ, cột gỗ đỏ sẫm chân đá, xà chạm mây, rèm lụa kem, cửa sổ nan nhìn ra đêm lam; bàn gỗ thấp hai bên, lối giữa 2,5 m, bục chủ tọa đầu bắc | Đèn lồng 2800–3200K + trăng xanh nhẹ qua cửa; mặt đủ sáng, nền tối hơn 1 stop | Master nam → bắc: Vân Chi bàn tây (trái khung), Minh Nguyệt đông (phải), Cảnh Hành giữa bục, Lương gần bục phía đông; Phúc từ lối giữa tới bên phải Vân Chi; A Lạc sau vai trái nàng. Shot đối thoại: Vân Chi trái, Phúc phải. Không thêm bàn ghế giữa các shot |
 | B · Hành lang phía tây (B02) | Dài 12 m, rộng 2,2 m, sàn gỗ cũ, lan can đỏ nâu bên trái nhìn ra sân, cửa phòng trà bên phải, đèn lồng cách 3 m, cuối hành lang có cửa đi sân kho / Ngự sử đài; trúc đung đưa | Đêm: đèn lồng + bóng trăng kéo dài · *Biến thể rạng sáng* (Karma): ánh xanh sớm, đèn lồng đã tắt | Hai người cách một cánh tay, không che mặt. S04: Vân Chi trái, Lương phải. Khay vật chứng không đặt chung đĩa bánh |
-| C · Phòng trà phụ (B03) | 4 × 5 m, cửa trượt nan gỗ phía nam, bàn trà vuông thấp giữa phòng, 2 ghế đệm, tủ trà sau lưng, bình phong vải xám xanh bên phải, đèn dầu góc bàn trái | Hổ phách + viền xanh đêm từ cửa | Vân Chi trái; Minh Nguyệt (hoặc Phúc ở S03_LOI_KHAI) phải; A Lạc/lính gần cửa. Sổ giữa bàn; túi vải phía Minh Nguyệt |
+| C · Phòng trà phụ (B03) | 4 × 5 m, cửa trượt nan gỗ phía nam, bàn trà vuông thấp giữa phòng, 2 ghế đệm, tủ trà sau lưng, bình phong vải xám xanh bên phải, đèn dầu góc bàn trái | Hổ phách + viền xanh đêm từ cửa | Dùng cho 3 cảnh: S03_LOI_KHAI, S03_MINH_NGUYET, S03_THU_PHONG. Vân Chi luôn trái; người đối diện (Phúc / Minh Nguyệt / Cảnh Hành) phải; Hàn, A Lạc, Phúc hoặc lính đứng gần cửa. Sổ/hồ sơ giữa bàn; túi vải phía Minh Nguyệt; hộp hồ sơ sơn đen phía Cảnh Hành. Không áp sát thân mật |
 | D · Phòng nghị sự Ngự sử đài (B06) | 7 × 5 m, bàn dài gỗ trầm, 3 ghế phía sau, kệ hồ sơ xám nâu, cửa sổ cao, nền gạch xám | Đêm: đèn bàn | Hàn giữa bàn, thư lại bên phải Hàn; Vân Chi đứng trái khung, Lương phải; 2 lính ngoài cửa. Hồ sơ đều trên bàn, không rải sàn |
 | E · Kho lễ vật phía tây (B04) | 8 × 6 m, cửa gỗ 2 cánh có khóa và thẻ kho, 2 dãy kệ dọc, lối giữa 1,5 m, hòm gỗ nâu dây niêm vải, bàn kiểm kê cạnh cửa có sổ kho; lô "Tây–07" ở dãy kệ trái | Đèn lồng + bụi nhẹ, đủ sáng đọc vật chứng | Hàn phía cửa, thư lại ở bàn, Lương bên kệ phải, Vân Chi ngoài vùng hòm mở; Phúc ở khu an toàn cạnh cửa |
-| F · Thư phòng Tam điện hạ (B05) | 5 × 6 m, bàn viết gỗ đen hướng cửa, giá sách tường bắc, cửa sổ nan phía đông, bình phong màu mực, nghiên mực và hộp ấn trên bàn | Đèn dầu tập trung trên bàn, nền xanh đen | Vân Chi trái, Cảnh Hành phải; không áp sát thân mật; Phúc đứng gần cửa |
 | G1 · Quán trà (B07a) | Mặt tiền gỗ nâu, **bảng gỗ trơn** để ghép chữ hậu kỳ, 2 bàn, mái vải kem, chậu trúc, ngõ lát đá | Sáng sớm, ấm | Kết TU_NOP_DON, NU_CHINH…, MOT_MANG_NGUOI |
 | G2 · Sân phát bạc (B07b) | Sân gạch rộng, mái hiên, bàn cấp phát, hàng dân sau dây vải phân luồng | Ban ngày, dịu | Kết NOI_NHU_CON, DIEN_HA…. Không cận số tiền hay tên dân |
 | G3 · Phòng làm việc mới (B07c) | Bàn gỗ dài, giá hồ sơ, cửa sổ sáng, chồng đơn thư, đĩa bánh hoa quế | Ngày, trung tính | Kết GIA_TOC_CON, KIEM_TOAN, CO_CHUC… |
@@ -471,7 +487,7 @@ Mọi không gian: không logo hiện đại, không điện, không kính cửa
 | P04 Hộp niêm phong | Gỗ lê 18 × 16 × 14 cm, lót vải kem, nắp trượt, dây vải đỏ, giấy niêm có chữ ký trên đường mở | Niêm nguyên (S02_B) → giấy niêm rách có chủ ý khi mở (S03_THU_PHONG); không tự phục hồi, không có bản nguyên thứ hai trong khung |
 | P05 Sổ kho lễ vật | 22 × 30 cm, bìa vải xanh xám, đóng chỉ trắng, giấy ngả vàng, hàng Tây–07 mực đen, một trang kẹp thẻ tre số kho | S03_KHO (mở trên bàn kiểm kê) |
 | P06 Sổ cứu tế Minh Nguyệt | 16 × 23 cm, bìa chàm bạc, góc dưới phải sờn, dây buộc vải nâu; bản sao ghi chuyến bạc, dấu kho Tây–07, khoản thiếu | Trong túi vải (S02_B) → trên bàn (S03_MINH_NGUYET) → bàn Hàn (S05 `co_so`) |
-| P07 Lệnh cấp phát chưa điền | Giấy gấp 20 × 28 cm màu kem, dấu đỏ của Tam điện hạ ở cuối, mục số lượng và chữ ký để trống | Hộp hồ sơ thư phòng (S03_THU_PHONG) → bàn Hàn (S05 `co_lenh`) |
+| P07 Lệnh cấp phát chưa điền | Giấy gấp 20 × 28 cm màu kem, dấu đỏ của Tam điện hạ ở cuối, mục số lượng và chữ ký để trống | Hộp hồ sơ sơn đen của Cảnh Hành (S03_THU_PHONG) → bàn Hàn (S05 `co_lenh`) |
 | P08 Phiếu nhận lô cũ | 15 × 22 cm, mực ngả nâu, góc trên gấp chéo, chữ ký Tô Vân Chi thật, mã Tây–07 | Bản Lương nộp: S03_LOI_KHAI, S03_KHO, S03_THU_PHONG, S05 · bản sao thư cũ do A Lạc lấy: S03_MINH_NGUYET. Chứng minh nàng nhận lô, không tự chứng minh nàng biết tham ô |
 | P09 Hòm lễ vật & thẻ tre | Hòm gỗ 60 × 40 × 35 cm, đai sắt đen, nắp bản lề, dây vải kem có thẻ tre 4 × 10 cm | Đóng niêm → mở sau lệnh và đối chiếu thẻ (S03_KHO); không đổ hòm ra sàn |
 | P10 Bút, nghiên, dấu thư lại | Bút lông cán tre 20 cm, nghiên đá đen 12 × 8 cm, dấu gỗ vuông 3 cm, hộp son nhỏ | Luôn bên phải thư lại (S02_A, S03_LOI_KHAI, S03_KHO, S05); giữ nguyên số lượng |
@@ -479,12 +495,14 @@ Mọi không gian: không logo hiện đại, không điện, không kính cửa
 | P12 Trâm đỏ & vòng ngọc Vân Chi | Trâm vàng cổ 12 cm, hạt ngọc đỏ giọt nước, cài bên phải; vòng ngọc trắng đục ĐK trong ~5,7 cm cổ tay trái | Khóa nhận diện mọi cảnh; không phải vật chứng; không lấp lánh quá mức |
 | P13 Nhẫn ngọc Tam điện hạ | Bản trơn ngọc xanh đen, rộng 1 cm, ngón cái phải | Xoay = căng thẳng; không dùng làm ấn, không đổi tay |
 | P14 Tập hồ sơ vải nâu của Hàn | Bìa vải nâu, dây buộc, khổ ~24 × 32 cm | Luôn trong tay/bàn Hàn (S02_A, S03_LOI_KHAI, S03_KHO, S05, kết) |
+| P16 Giấy bảo lãnh lô Tây–07 (mới) | Giấy ngà 16 × 22 cm, gấp đôi, mực đen, **dấu son vuông 2,5 cm của Tô phu nhân** cuối tờ, dấu **nguyên vẹn** (dấu thật trên bản khai gia sản của đài **sứt góc trên phải**); chữ ghép hậu kỳ | Trong tay Lương (S04) → 5A: bị đốt trên đèn lồng, chỉ còn tro (Karma), không có bản nguyên thứ hai trong khung · 5B: Vân Chi cầm → đặt cạnh bản khai có dấu thật trên bàn Hàn (S05) |
 | P15 Tờ trình nhận lỗi (mới) | Giấy ngà 18 × 24 cm, mực đen chữ đã viết sẵn, ô ký trống ở cuối (chữ ghép hậu kỳ) | Chưa ký (S04) → có chữ ký Vân Chi (S04 nhánh 5A, Karma). Không có bản chưa ký thứ hai trong khung khi đã ký |
 
 ### PL4 · Âm hậu kỳ (video vẫn khóa không nhạc)
 * **S01, S02_A:** tiếng đàn dây xa, chén bát nhỏ, khách rì rầm; **nhạc dừng một nhịp** khi Vân Chi xin biên nhận (1A) / xin niêm phong (1B).
 * **S02_B, S04:** gió qua trúc, gỗ sàn kêu, đèn lồng lắc nhẹ; S04 có tiếng bước chân Lương từ bóng cột.
 * **S03_KHO:** tiếng then cửa, dây niêm cắt, bụi; tiếng giấy lật sổ.
+* **S04:** tiếng giấy cháy xèo trên đèn lồng (nhánh 5A).
 * **S05:** tiếng bút lông trên giấy, dấu son đóng.
 * **Các kết:** nhạc dây và sáo nhẹ, hạ nền khi thoại; nhịp im lặng trước thẻ tên kết. G1 tiếng người bán hàng xa; G2 tiếng dân xếp hàng; Karma: tiếng khóa xích vải, gà gáy xa.
 * **Giọng ngoài khung:** Hàn "Không." (KIEM_TOAN).
