@@ -21,13 +21,13 @@ flowchart TD
     S05 --> S06
     S06 --> S07["S07 · C07 · Đếm lát bánh mì"]
     S07 --> CH2{"LỰA CHỌN 2: Giỏ bánh mì?"}
-    CH2 -->|"2A · Hỏi bánh có được tiếp thêm miễn phí · Kỹ tính +1"| S08["S08 · C08 · Bánh tiếp thêm miễn phí"]
+    CH2 -->|"2A · Hỏi bánh tiếp thêm có miễn phí không · Kỹ tính +1"| S08["S08 · C08 · Bánh tiếp thêm miễn phí"]
     S08 --> S11["S11 · C11 · Thành hỏi về món chính"]
     CH2 -->|"2B · Gọi một ly vang cho đúng điệu · Phóng khoáng +1"| S09["S09 · C09 · Gọi ly vang đỏ"]
     S09 --> S11
     CH2 -->|"2C · Nhắn Thành gửi xe xong vào ăn cùng · Gần gũi +1"| S10["S10 · C10 · Mời Thành ăn cùng"]
     S10 --> S11
-    S11 --> S12["S12 · C12 · Ngon thì chắc"]
+    S11 --> S12["S12 · C12 · No thì chưa chắc"]
     S12 --> END_TAP03(["KẾT TẬP 03 · Đừng bỏ phí bánh"])
 ```
 
@@ -54,7 +54,7 @@ flowchart TD
 * **Shot 1 · Hook · 5s · WS → CU** · Trong khung: NG + MN. Góc 1 (WS, 0–3s): BG04, NG ngồi ghế nhung bên trái, túi vải P20 móc lưng ghế, hai tay đặt trên khăn bàn; ghế đối diện trống, ly nước P12 ở góc bàn phía NG. MN bưng đĩa khai vị P09 bằng hai tay, menu P10 kẹp dưới nách trái, tiến vào từ phải khung rồi đặt đĩa giữa bàn trước mặt NG. Góc 2 (CU, 3–5s): đĩa Ø28 cm rộng mênh mông, giữa đĩa chỉ một miếng bé bằng hai ngón tay, một nét sốt đỏ, một lá xanh; NG khựng lại.
   **Thoại/VO:** (không thoại) · **Âm:** Đĩa sứ chạm khăn bàn, một nhịp lặng.
 * **Shot 2 · Hội thoại · 8s · MCU** · Trong khung: NG. NG nghiêng đầu sang trái, nhìn quanh mép đĩa rồi nhìn ra phía sau đĩa như chờ phần còn lại được bưng ra; tay phải với lấy nĩa nằm bên phải đĩa. Miệng NG khép, diễn bằng ánh mắt (lời dẫn).
-  **Thoại/VO:** NG VO: “Đĩa này chắc còn món ở phía sau.” · **Âm:** Khăn bàn sột soạt.
+  **Thoại/VO:** NG VO: “Đĩa này chắc có món ở phía sau.” · **Âm:** Khăn bàn sột soạt.
 * **Shot 3 · Phản ứng · 6s · MS** · Trong khung: NG + MN. MN cúi chào nhẹ, lùi nửa bước và đứng bên phải bàn, menu P10 kẹp trong tay; NG cúi sát đĩa như soi, nĩa cầm tay phải, ly nước P12 bên cạnh.
   **Thoại/VO:** (không thoại) · **Âm:** Bước chân lùi, vải tạp dề sột soạt.
 
@@ -68,8 +68,8 @@ flowchart TD
   **Thoại/VO:** (không thoại) · **Âm:** Móng tay chạm sứ khẽ; sting hài.
 * **Shot 2 · Hội thoại · 9s · CU → MS** · Trong khung: NG + MN. Góc 1 (CU, 0–5s): NG ngước lên, vẻ mặt nghiêm túc như hỏi một thủ tục. Góc 2 (MS, 5–9s): MN đứng bên phải bàn, menu P10 trong tay, giữ nụ cười lịch sự, không đáp, hơi cúi đầu; NG chờ.
   **Thoại/VO:** NG: “Đây là món chính hay ảnh đại diện?” · **Âm:** Một nhịp im lịch sự.
-* **Shot 3 · Hội thoại · 8s · MS** · Trong khung: NG + MN. NG nhìn đĩa, miệng khép, tính nhẩm bằng mắt (lời dẫn); nĩa lơ lửng trên miếng khai vị. MN đứng bên phải bàn, menu trên tay, mỉm cười chờ.
-  **Thoại/VO:** NG VO: “Một giọt sốt này ngang nửa bữa cơm văn phòng.” · **Âm:** Ly nước leng keng khẽ.
+* **Shot 3 · Hội thoại · 8s · MS** · Trong khung: NG + MN. NG nhìn đĩa, miệng khép, lướt mắt từ miếng ăn ra khoảng sứ trắng trống xung quanh (lời dẫn); nĩa lơ lửng trên miếng khai vị. MN đứng bên phải bàn, menu trên tay, mỉm cười chờ.
+  **Thoại/VO:** NG VO: “Một giọt sốt này chắc có hóa đơn riêng.” · **Âm:** Ly nước leng keng khẽ.
 
 **Cuối cảnh:** Khung chờ chọn 1: nĩa NG lơ lửng trên miếng khai vị; MN đứng phải bàn, menu trên tay, mỉm cười chờ.
 
@@ -85,7 +85,7 @@ flowchart TD
 
 * **Shot 1 · Hội thoại · 9s · MS → MCU** · Trong khung: NG + MN. Góc 1 (MS, 0–4s): giữ nguyên khung chờ chọn: nĩa NG lơ lửng, MN bước nửa bước tới, mở menu P10 chìa về phía NG. Góc 2 (MCU, 4–9s): NG tay phải vẫn cầm nĩa, tay trái (đồng hồ dây nâu) chỉ một dòng trong menu; mặt quyết đoán nhưng hơi lo. Giá trên menu là overlay hậu kỳ.
   **Thoại/VO:** NG: “Cho tôi thêm món này nhé.” · **Âm:** Giấy menu lật nhẹ.
-* **Shot 2 · Phản ứng · 6s · MCU** · Trong khung: MN. MN gập menu kẹp dưới nách trái, rút bút từ túi tạp dề, ghi vào sổ order nhỏ không logo; nét mặt chuyên nghiệp, gật nhẹ. Overlay hậu kỳ ở góc khung: “Chi dự kiến +1 món” (correct spelling).
+* **Shot 2 · Phản ứng · 6s · MCU** · Trong khung: MN. MN gập menu kẹp dưới nách trái, rút sổ order nhỏ không logo và bút từ túi tạp dề, ghi; nét mặt chuyên nghiệp, gật nhẹ. Overlay hậu kỳ ở góc khung: “Chi dự kiến +1 món” (correct spelling).
   **Thoại/VO:** (không thoại) · **Âm:** Bút ghi sột soạt.
 * **Shot 3 · Hành động · 7s · CU → MCU → CU** · Trong khung: NG. Góc 1 (CU, 0–2s): nĩa xắn trọn miếng khai vị. Góc 2 (MCU, 2–5s): NG đưa miếng vào miệng, nhai nghiêm túc rồi gật đầu như duyệt hồ sơ. Góc 3 (CU, 5–7s): nĩa chạm đĩa trống, chỉ còn một nét sốt đỏ.
   **Thoại/VO:** (không thoại) · **Âm:** Nĩa chạm sứ, nhạc nhẹ.
@@ -120,9 +120,9 @@ flowchart TD
 * **Shot 1 · Phản ứng · 8s · CU** · Trong khung: NG. NG đưa miếng khai vị vào miệng, nhắm mắt nhai chậm như đang nếm rượu, khẽ gật đầu; MN đứng ngoài khung bên phải.
   **Thoại/VO:** (không thoại) · **Âm:** Nhạc nhẹ.
 * **Shot 2 · Hội thoại · 11s · MCU → MCU** · Trong khung: NG + MN. Góc 1 (MCU, 0–6s): NG mở mắt, mỉm cười ấm áp, nói với MN. Góc 2 (MCU, 6–11s): MN cúi đầu cảm ơn, mắt sáng lên vì được khen.
-  **Thoại/VO:** NG: “Nhờ em gửi lời khen bếp nhé.” MN: “Bếp sẽ rất vui ạ.” · **Âm:** Nhạc nhẹ.
+  **Thoại/VO:** NG: “Tôi thử đúng thực đơn hôm nay. Nhờ em gửi lời khen bếp nhé.” MN: “Bếp sẽ rất vui ạ.” · **Âm:** Nhạc nhẹ.
 * **Shot 3 · Hội thoại · 12s · CU → MS** · Trong khung: NG + MN. Góc 1 (CU, 0–5s): NG lau miệng bằng khăn, khép miệng khi lời dẫn vang lên. Góc 2 (MS, 5–12s): NG đặt nĩa cạnh đĩa đã trống; MN kẹp menu P10, gật đầu cười rồi xoay người về phía bếp.
-  **Thoại/VO:** NG VO: “Ngon thật. Tiếc là hết nhanh hơn cả lời khen của tôi.” · **Âm:** Khăn vải lau nhẹ.
+  **Thoại/VO:** NG VO: “Ngon thật. Chỉ tiếc món hết trước khi lời khen kịp dứt.” · **Âm:** Khăn vải lau nhẹ.
 
 **Cuối cảnh:** Đĩa khai vị P09 đã trống, chỉ còn nét sốt đỏ; NG đặt nĩa xuống cạnh đĩa, lau miệng bằng khăn; MN đứng bên phải bàn, kẹp menu, xoay người về phía bếp.
 
@@ -151,9 +151,9 @@ flowchart TD
 
 * **Shot 1 · Phản ứng · 6s · MCU** · Trong khung: NG. NG nghiêng sát giỏ, tay trái vén một góc khăn kem, tay phải đặt cạnh đĩa; mắt đảo qua từng lát bánh, môi mấp máy đếm thầm: một, hai, ba.
   **Thoại/VO:** (không thoại) · **Âm:** Khăn kem sột soạt.
-* **Shot 2 · Hội thoại · 9s · MCU → CU** · Trong khung: NG. Góc 1 (MCU, 0–6s): NG nhìn giỏ như phát hiện kho báu, miệng khép (lời dẫn). Góc 2 (CU, 6–9s): ngón trỏ NG chạm nhẹ rìa từng lát để đếm nhịp, không nhấc lát nào; ba lát nguyên vẹn.
-  **Thoại/VO:** NG VO: “Cuối cùng cũng có thứ đếm được số lượng.” · **Âm:** Nhạc chờ.
-* **Shot 3 · Hội thoại · 10s · MS → MCU** · Trong khung: NG + MN. Góc 1 (MS, 0–5s): MN ở mép phải bàn, hai tay chắp trước, nói lịch sự. Góc 2 (MCU, 5–10s): NG ngẩng lên mỉm cười, trả lời; MN lùi ra mép phải khung.
+* **Shot 2 · Hội thoại · 9s · MCU → CU** · Trong khung: NG. Góc 1 (MCU, 0–6s): NG nhìn giỏ như phát hiện kho báu, miệng khép (lời dẫn). Góc 2 (CU, 6–9s): ngón trỏ NG lơ lửng chỉ lần lượt từng lát để đếm nhịp, không chạm, không nhấc lát nào; ba lát nguyên vẹn.
+  **Thoại/VO:** NG VO: “Cuối cùng cũng có thứ nhìn ra số lượng.” · **Âm:** Nhạc chờ.
+* **Shot 3 · Hội thoại · 10s · MS → MCU** · Trong khung: NG + MN. Góc 1 (MS, 0–5s): MN ở mép phải bàn, menu P10 vẫn kẹp nách trái, tay phải đặt lên tay trái, nói lịch sự. Góc 2 (MCU, 5–10s): NG ngẩng lên mỉm cười, trả lời; MN lùi ra mép phải khung.
   **Thoại/VO:** MN: “Cô cần gì thêm cứ gọi em ạ.” NG: “Cảm ơn em, tôi cần suy nghĩ một chút.” · **Âm:** Nhạc chờ.
 * **Shot 4 · Phản ứng · 8s · MCU** · Trong khung: NG. NG quay lại nhìn giỏ bánh 3 lát giữa bàn, hai tay đặt hai bên đĩa cá; MN đứng ngoài mép phải khung chờ (chỉ thấy vai áo). Máy push-in rất chậm; giữ khung này làm khung chờ chọn.
   **Thoại/VO:** (không thoại) · **Âm:** Nhạc chờ.
@@ -162,7 +162,7 @@ flowchart TD
 
 **[LỰA CHỌN 2: Giỏ bánh mì?]**
 
-* **2A · Hỏi bánh có được tiếp thêm miễn phí** → S08 (Kỹ tính +1)
+* **2A · Hỏi bánh tiếp thêm có miễn phí không** → S08 (Kỹ tính +1)
 * **2B · Gọi một ly vang cho đúng điệu** → S09 (Phóng khoáng +1)
 * **2C · Nhắn Thành gửi xe xong vào ăn cùng** → S10 (Gần gũi +1)
 
@@ -188,7 +188,7 @@ flowchart TD
 **Đầu cảnh** (= cuối C07): Khung chờ chọn 2: NG nhìn giỏ bánh 3 lát giữa bàn, hai tay đặt hai bên đĩa; MN đứng ngoài mép phải khung chờ.
 
 * **Shot 1 · Hội thoại · 8s · MCU → MS** · Trong khung: NG + MN. Góc 1 (MCU, 0–5s): NG ngẩng lên, giơ tay trái (đồng hồ dây nâu) gọi nhẹ, tự tin. Góc 2 (MS, 5–8s): MN từ mép phải bước vào, gật đầu, rút bút và sổ order nhỏ không logo từ túi tạp dề.
-  **Thoại/VO:** NG: “Cho chị một ly vang đỏ cho đúng điệu.” · **Âm:** Nhạc nhẹ.
+  **Thoại/VO:** NG: “Cho tôi một ly vang đỏ cho đúng điệu.” · **Âm:** Nhạc nhẹ.
 * **Shot 2 · Phản ứng · 6s · MS** · Trong khung: NG + MN. MN ghi vào sổ, cúi chào, quay lui về phía bếp rồi ra khỏi khung bên phải; NG ngả nhẹ lưng ghế, vẻ hài lòng với chính mình.
   **Thoại/VO:** (không thoại) · **Âm:** Bút ghi, bước chân xa dần.
 * **Shot 3 · Hội thoại · 10s · CU → MCU** · Trong khung: NG. Góc 1 (CU, 0–5s): NG lấy điện thoại P01 từ túi áo khoác, mở ứng dụng mã giảm giá; overlay hậu kỳ: “Mã giảm đồ uống: hết hạn hôm qua” (correct spelling). Góc 2 (MCU, 5–10s): NG thở ra, miệng khép (lời dẫn), úp điện thoại xuống cạnh ly nước P12; giỏ bánh đủ 3 lát giữa bàn.
@@ -206,7 +206,7 @@ flowchart TD
 
 * **Shot 1 · Hội thoại · 10s · MCU → MS** · Trong khung: NG + MN. Góc 1 (MCU, 0–5s): NG liếc ghế đối diện đang trống rồi nói với MN (ngoài khung phải). Góc 2 (MS, 5–10s): MN bối rối nhưng lịch sự, mỉm cười nhìn chiếc ghế trống; NG tay phải lấy điện thoại P01 từ túi áo khoác.
   **Thoại/VO:** NG: “Ăn một mình sang quá, phí cả cái bàn.” · **Âm:** Nhạc nhẹ.
-* **Shot 2 · Hành động · 7s · CU → MCU → CU** · Trong khung: NG. Góc 1 (CU, 0–2s): ngón cái gõ, overlay hậu kỳ “Mời anh vào ăn” rồi xóa. Góc 2 (MCU, 2–4s): NG mím môi nghĩ, rồi gật. Góc 3 (CU, 4–7s): overlay “Gửi xe xong vào ăn với tôi” (correct spelling), ngón cái bấm gửi.
+* **Shot 2 · Hành động · 7s · CU → MCU → CU** · Trong khung: NG. Góc 1 (CU, 0–2s): ngón cái gõ, overlay hậu kỳ “Mời anh vào ăn” (correct spelling) rồi xóa. Góc 2 (MCU, 2–4s): NG mím môi nghĩ, rồi gật. Góc 3 (CU, 4–7s): overlay “Gửi xe xong vào ăn với tôi” (correct spelling), ngón cái bấm gửi.
   **Thoại/VO:** (không thoại) · **Âm:** Gõ phím, ting gửi tin.
 * **Shot 3 · Phản ứng · 6s · MS** · Trong khung: NG + MN. NG úp điện thoại xuống cạnh ly nước P12; MN cúi chào, quay lui về phía bếp rồi ra khỏi khung bên phải.
   **Thoại/VO:** (không thoại) · **Âm:** Điện thoại úp xuống bàn, bước chân xa dần.
@@ -226,7 +226,7 @@ flowchart TD
 * **Shot 2 · Phản ứng · 5s · CU** · Trong khung: TH. TH: mắt đi từ miếng cá 4 cm giữa đĩa sang giỏ bánh rồi sang NG; khóe miệng giữ nghiêm, một nhịp dừng.
   **Thoại/VO:** (không thoại) · **Âm:** Nhạc tạm ngắt.
 * **Shot 3 · Hội thoại · 12s · MCU → MCU** · Trong khung: TH + NG. Góc 1 (MCU, 0–5s): TH hỏi thận trọng, giọng lịch sự. Góc 2 (MCU, 5–12s): NG ngắm đĩa với vẻ chuyên gia, nghiêm túc đáp.
-  **Thoại/VO:** TH: “Cô chủ thấy món chính thế nào?” NG: “Thanh lịch. Là cách nói lịch sự của từ ‘nhỏ’.” · **Âm:** Nhạc tạm ngắt.
+  **Thoại/VO:** TH: “Cô chủ thấy món ăn thế nào?” NG: “Thanh lịch. Là cách nói lịch sự của từ ‘nhỏ’.” · **Âm:** Nhạc tạm ngắt.
 * **Shot 4 · Phản ứng · 7s · MCU** · Trong khung: TH. TH cố nín cười: ngoảnh nhìn đèn thả, rồi liếc giỏ bánh, nuốt khan khi tưởng không ai thấy. Giỏ vẫn đủ 3 lát.
   **Thoại/VO:** (không thoại) · **Âm:** Hơi thở nén, nhạc nhà hàng xa.
 * **Shot 5 · Hành động · 8s · MS → CU** · Trong khung: NG + TH. Góc 1 (MS, 0–4s): NG cầm nĩa lên, TH nhìn theo. Góc 2 (CU, 4–8s): nĩa xắn một góc miếng cá, lơ lửng trên đĩa; NG khép miệng (lời dẫn).
@@ -234,15 +234,15 @@ flowchart TD
 
 **Cuối cảnh:** NG cầm nĩa lên, xắn một góc miếng cá.
 
-### S12 · C12 — Ngon thì chắc
+### S12 · C12 — No thì chưa chắc
 
 **Đầu cảnh** (= cuối C11): NG cầm nĩa lên, xắn một góc miếng cá.
 
-* **Shot 1 · Phản ứng · 6s · CU** · Trong khung: NG. NG đưa nĩa cá vào miệng, nhắm mắt nhai chậm, gật gù, khóe môi cười tự tin. Trên đĩa còn khoảng một nửa miếng cá.
+* **Shot 1 · Phản ứng · 6s · CU** · Trong khung: NG. NG đưa nĩa cá vào miệng, nhắm mắt nhai chậm, gật gù, khóe môi cười tự tin. Trên đĩa còn khoảng ba phần tư miếng cá.
   **Thoại/VO:** (không thoại) · **Âm:** Nhai khẽ.
 * **Shot 2 · Hội thoại · 10s · MCU → MCU** · Trong khung: NG + TH. Góc 1 (MCU, 0–6s): NG mở mắt, cười tự tin, nói như một nhà phê bình. Góc 2 (MCU, 6–10s): TH cố giữ mặt nghiêm, gật đầu.
-  **Thoại/VO:** NG: “Ngon thì chắc. No thì chưa chắc.” TH: “Tôi cũng nghĩ vậy, cô chủ.” · **Âm:** Sting.
-* **Shot 3 · Phản ứng · 7s · CU** · Trong khung: NG. NG dùng nĩa dịch nửa miếng cá còn lại ra chính giữa đĩa cho cân đối, rồi ngắm thành quả như đĩa vẫn còn đầy.
+  **Thoại/VO:** NG: “Ngon hay không phải thử. No thì chưa chắc.” TH: “Tôi cũng nghĩ vậy, cô chủ.” · **Âm:** Sting.
+* **Shot 3 · Phản ứng · 7s · CU** · Trong khung: NG. NG dùng nĩa dịch phần cá còn lại ra chính giữa đĩa cho cân đối, rồi ngắm thành quả như đĩa vẫn còn đầy.
   **Thoại/VO:** (không thoại) · **Âm:** Nĩa gõ nhẹ vào sứ.
 * **Shot 4 · Hội thoại · 9s · MCU** · Trong khung: NG. NG ngả nhẹ lưng ghế, mắt lướt quanh những bàn mờ hậu cảnh, miệng khép (lời dẫn).
   **Thoại/VO:** NG VO: “Ở đây người ta bán không gian. Món ăn chỉ là tiền thuê chỗ.” · **Âm:** Nhạc nhà hàng xa.
@@ -274,12 +274,12 @@ flowchart TD
 
 ### Đạo cụ
 
-* **P09 • Đĩa sứ Ø28 cm** — Ba trạng thái, mỗi trạng thái một ảnh tham chiếu: (1) khai vị — một miếng nhỏ, sốt đỏ một nét, lá xanh (C01–C02); (2) trống, còn nét sốt (H1); (3) món chính — miếng cá 4 cm giữa đĩa (từ C06; C12 NG ăn một nĩa, cá còn một nửa).
+* **P09 • Đĩa sứ Ø28 cm** — Ba trạng thái, mỗi trạng thái một ảnh tham chiếu: (1) khai vị — một miếng nhỏ, sốt đỏ một nét, lá xanh (C01–C02); (2) trống, còn nét sốt (H1); (3) món chính — miếng cá 4 cm giữa đĩa (từ C06; C12 NG ăn một nĩa, cá còn ba phần tư).
 * **P10 • Menu** — Bìa xanh rêu 20 × 30 cm, chữ không đọc được, giá chèn overlay; MN cầm.
 * **P11 • Giỏ bánh mì** — Mây đan Ø20 cm, khăn kem, 3 lát bánh; đặt giữa bàn ở C06, đủ 3 lát đến C13 thì TH lấy 1 lát.
 * **P12 • Ly nước** — Thủy tinh trong 250 ml, nước ngang 2/3, không đổi mức suốt tập.
 * **P01 • Điện thoại** — Vỏ xanh bạc hà 15 × 7,2 cm, xước nhẹ; mọi chữ trên màn hình là overlay hậu kỳ, không tạo shot riêng. Dùng lại toàn mùa.
-* **P20 • Túi vải canvas** — Màu kem 38 × 40 cm, quai dài, hơi sờn; NG mang suốt mùa, khoác vai trái.
+* **P20 • Túi vải canvas** — Màu kem 38 × 40 cm, quai dài, hơi sờn; NG mang suốt mùa; khoác vai trái khi đi, móc lưng ghế hoặc đặt trên ghế khi ngồi.
 
 ### Ghi chú lệch chuẩn
 

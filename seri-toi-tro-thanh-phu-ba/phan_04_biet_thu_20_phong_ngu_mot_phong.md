@@ -4,7 +4,7 @@
 
 **Thể loại:** Sitcom tương tác đời thường · live-action 9:16 · cinematic storyteller
 
-**Cơ chế:** 2 điểm chọn × 3 lựa chọn (mỗi lựa chọn +1 vào một trục Kỹ tính / Phóng khoáng / Gần gũi), các nhánh hội tụ ở H1/H2 · 13 cảnh (hậu kỳ) / 52 shot / 2 điểm chọn / 6 nhánh / 9 tổ hợp / 410s footage. Một lượt chơi: ngắn nhất 281s, trung vị 283s, dài nhất 284s (chưa tính thời gian chờ chọn); lựa chọn đầu tiên ở giây 42.
+**Cơ chế:** 2 điểm chọn × 3 lựa chọn (mỗi lựa chọn +1 vào một trục Kỹ tính / Phóng khoáng / Gần gũi), các nhánh hội tụ ở H1/H2 · 13 cảnh (hậu kỳ) / 55 shot / 2 điểm chọn / 6 nhánh / 9 tổ hợp / 421s footage. Một lượt chơi: ngắn nhất 284s, trung vị 286s, dài nhất 289s (chưa tính thời gian chờ chọn); lựa chọn đầu tiên ở giây 42.
 
 **Nối từ tập trước:** Chữ “Ngày 1 tháng sau”. NG (đồ mặc nhà) ngồi sofa kem BG05, hai tay vừa rút hóa đơn điện P13 khỏi phong bì, khớp tư thế hai tay đan trước người ở khung cuối E03-C13.
 
@@ -55,7 +55,7 @@ flowchart TD
 
 * **Shot 1 · Hook · 5s · CU** · Trong khung: NG. NG nhấc hóa đơn P13 sát mặt, overlay hậu kỳ “18.400.000 đ”, mắt mở to, hai tay hơi run làm giấy rung.
   **Thoại/VO:** NG: “Mười tám triệu… tiền điện hay tiền thuê nhà?” · **Âm:** Giấy rung.
-* **Shot 2 · Phản ứng · 6s · MCU** · Trong khung: NG. NG hạ hóa đơn xuống ngang mặt, ngón tay chạy dọc các dòng, môi mấp máy tính nhẩm; overlay hậu kỳ nhỏ “≈ 300 bữa cơm” hiện cạnh con số; NG ngừng tay, chớp mắt một nhịp.
+* **Shot 2 · Phản ứng · 6s · MCU** · Trong khung: NG. NG hạ hóa đơn xuống ngang mặt, ngón tay chạy dọc các dòng, môi mấp máy tính nhẩm; overlay hậu kỳ nhỏ “≈ 600 bữa cơm” hiện cạnh con số; NG ngừng tay, chớp mắt một nhịp.
   **Thoại/VO:** (không thoại) · **Âm:** Ngón tay gõ giấy.
 * **Shot 3 · Thiết lập · 8s · MS** · Trong khung: NG + HA. Máy lùi chậm từ NG ra khung BG05: NG ngồi sofa kem bên trái, hạ hóa đơn xuống ngang ngực, quay đầu sang phải; điều khiển đèn P14 vẫn nằm trên bàn. HA (máy đo P16 cầm tay, sổ P24 kẹp nách) bước vào khung từ phải, dừng cạnh bàn.
   **Thoại/VO:** (không thoại) · **Âm:** Bước chân.
@@ -68,7 +68,7 @@ flowchart TD
 
 * **Shot 1 · Hội thoại · 9s · MS → CU** · Trong khung: NG + HA. Góc 1 (MS, 0–5s): NG ngồi sofa chìa hóa đơn về phía HA, ngón tay gõ lên con số. Góc 2 (CU, 5–9s): HA nhìn con số, giữ máy đo ngang ngực, giải thích từ tốn.
   **Thoại/VO:** NG: “In nhầm số không rồi hả?” HA: “Hồ bơi, điều hòa, đèn trang trí chạy cùng lúc ạ.” · **Âm:** Ambience.
-* **Shot 2 · Phản ứng · 6s · MCU** · Trong khung: NG. NG ngước lên đèn trần, rồi nhìn sang cửa kính hậu cảnh, nhẩm đếm từng thứ trên đầu ngón tay; đếm xong cô nhìn lại bàn tay mình như nhìn một bản hóa đơn khác.
+* **Shot 2 · Phản ứng · 6s · MCU** · Trong khung: NG. NG tay trái vẫn giữ hóa đơn; cô ngước lên đèn trần, rồi nhìn sang cửa kính hậu cảnh, nhẩm đếm từng thứ trên đầu ngón tay phải; đếm xong cô nhìn lại bàn tay mình như nhìn một bản hóa đơn khác.
   **Thoại/VO:** (không thoại) · **Âm:** Chuông gió xa.
 * **Shot 3 · Hội thoại · 8s · MS** · Trong khung: NG + HA. NG khép miệng, diễn bằng mắt; cô giơ hóa đơn chỉ con số lần nữa. HA đứng phải cạnh bàn, máy đo cầm ngang ngực; điều khiển P14 vẫn trên bàn. Khung giữ nhẹ chờ lựa chọn.
   **Thoại/VO:** NG VO: “Hai mươi phòng, mình ngủ đúng một phòng.” · **Âm:** Ambience.
@@ -153,14 +153,14 @@ flowchart TD
 
 **Đầu cảnh** (= cuối C06): NG dừng trước bảng, nhìn điều khiển trong tay rồi nhìn bảng.
 
-* **Shot 1 · Hội thoại · 9s · MCU** · Trong khung: NG. NG nhìn điều khiển rồi nhìn bảng; ánh mắt liếc xuống dép nâu, mũi dép khẽ nhấc lên theo thói quen. NG khép miệng khi VO, diễn bằng mắt.
+* **Shot 1 · Hội thoại · 9s · MCU** · Trong khung: NG. NG nhìn điều khiển rồi nhìn bảng; ánh mắt liếc xuống đôi dép nâu như nhớ lại từng lượt đi bộ tắt đèn các phòng. NG khép miệng khi VO, diễn bằng mắt.
   **Thoại/VO:** NG VO: “Mình đã đi tắt đèn bằng chân suốt cả tháng.” · **Âm:** Nhạc chờ.
 * **Shot 2 · Hội thoại · 10s · MS → CU** · Trong khung: HA + NG. Góc 1 (MS, 0–6s): HA ở mép phải khung, giải thích. Góc 2 (CU, 6–10s): NG ngước lên, nghiêng đầu.
   **Thoại/VO:** HA: “Cô cài giờ một lần, đèn tự lo phần còn lại ạ.” NG: “Đèn tự lo? Vậy tôi lo gì?” · **Âm:** Hum nhẹ của bảng.
 * **Shot 3 · Phản ứng · 6s · MS** · Trong khung: NG + HA. NG nghiêng người nhìn công tắc đèn trang trí trên tường cạnh bảng, đưa ngón tay chạm rồi rụt lại; HA gài máy đo P16 vào thắt lưng, đặt tay cạnh bảng.
   **Thoại/VO:** (không thoại) · **Âm:** Nhịp thở.
 * **Shot 4 · Hội thoại · 8s · MS** · Trong khung: NG + HA. NG giơ điều khiển ngang ngực, ngón cái treo trên nút, nhìn HA; HA đứng phải, tay đặt cạnh bảng điều khiển, sổ P24 kẹp nách; khung giữ nhẹ chờ lựa chọn. NG khép miệng khi VO.
-  **Thoại/VO:** NG VO: “Bấm nút nào cũng có cái giá của nó.” · **Âm:** Nhạc chờ.
+  **Thoại/VO:** NG VO: “Mỗi nút bấm xuống đều thêm một dòng vào hóa đơn.” · **Âm:** Nhạc chờ.
 
 **Cuối cảnh:** Khung chờ chọn 2: NG giơ điều khiển ngang ngực, ngón cái treo trên nút; HA đứng phải, tay đặt cạnh bảng điều khiển, sổ P24 kẹp nách.
 
@@ -178,10 +178,12 @@ flowchart TD
   **Thoại/VO:** NG: “Bật tự động toàn nhà giúp tôi.” HA: “Có sẵn rồi, không tốn lắp đặt ạ.” · **Âm:** Bíp.
 * **Shot 2 · Hành động · 7s · CU → MS → WS** · Trong khung: HA. Góc 1 (CU, 0–2s): ngón tay HA bấm cài đặt trên bảng P15. Góc 2 (MS, 2–5s): HA bấm tiếp, màn hình sáng biểu tượng “AUTO” (overlay hậu kỳ). Góc 3 (WS, 5–7s): hành lang, đèn trang trí ở các khu trống tắt dần từng cửa.
   **Thoại/VO:** (không thoại) · **Âm:** Bíp bíp.
-* **Shot 3 · Phản ứng · 6s · MCU** · Trong khung: NG. NG nhìn đèn tắt dần, bàn chân vô thức nhấc lên đạp công tắc rồi khựng lại, đặt xuống; cô bặm môi giấu cười.
+* **Shot 3 · Phản ứng · 6s · MCU** · Trong khung: NG. NG nhìn đèn tắt dần, tay không cầm điều khiển vô thức đưa lên định bấm công tắc tường rồi khựng lại, hạ xuống; cô bặm môi giấu cười.
   **Thoại/VO:** (không thoại) · **Âm:** Tách tách xa.
-* **Shot 4 · Hội thoại · 10s · MS → WS** · Trong khung: NG + HA. Góc 1 (MS, 0–4s): HA gật đầu chào NG. Góc 2 (WS, 4–10s): HA đi về phía cầu thang cuối hành lang bên trái, ra khỏi khung; NG bước tới cạnh công tắc đèn trang trí; TH xuất hiện ở đầu hành lang bên phải khung.
-  **Thoại/VO:** HA: “Cô cần thì gọi tôi nhé.” · **Âm:** Bước chân xa.
+* **Shot 4 · Hội thoại · 8s · MS → WS** · Trong khung: NG + HA. Góc 1 (MS, 0–3s): HA gật đầu chào NG. Góc 2 (WS, 3–8s): HA đi về phía cầu thang cuối hành lang bên trái, ra khỏi khung; NG một mình bước tới cạnh công tắc đèn trang trí, điều khiển P14 trong tay.
+  **Thoại/VO:** HA: “Cô cần thì cứ gọi tôi ạ.” · **Âm:** Bước chân xa.
+* **Shot 5 · Phản ứng · 5s · WS** · Trong khung: NG + TH. Hành lang BG06: NG đứng một mình cạnh công tắc đèn trang trí, điều khiển P14 trong tay; TH bước vào từ đầu hành lang bên phải khung; HA đã khuất ở cầu thang cuối hành lang bên trái.
+  **Thoại/VO:** (không thoại) · **Âm:** Bước chân xa.
 
 **Cuối cảnh:** HA đã rời khung, đi về phía cầu thang cuối hành lang bên trái; NG đứng một mình cạnh công tắc đèn trang trí trên tường hành lang, điều khiển P14 trong tay; TH bước vào từ đầu hành lang bên phải khung.
 
@@ -191,14 +193,16 @@ flowchart TD
 
 **Đầu cảnh** (= cuối C07): Khung chờ chọn 2: NG giơ điều khiển ngang ngực, ngón cái treo trên nút; HA đứng phải, tay đặt cạnh bảng điều khiển, sổ P24 kẹp nách.
 
-* **Shot 1 · Phản ứng · 6s · MCU** · Trong khung: NG. NG rút tờ giấy kem gấp tư từ túi áo mặc nhà, mở ra, vuốt phẳng bằng cạnh bàn tay; chữ viết tay “RA KHỎI PHÒNG NHỚ TẮT ĐÈN” (correct spelling, no gibberish text).
+* **Shot 1 · Phản ứng · 6s · MCU** · Trong khung: NG. NG tay trái vẫn cầm điều khiển P14, tay phải rút tờ giấy kem gấp tư từ túi áo mặc nhà, mở ra, vuốt phẳng bằng cạnh bàn tay; chữ viết tay “RA KHỎI PHÒNG NHỚ TẮT ĐÈN” (correct spelling, no gibberish text).
   **Thoại/VO:** (không thoại) · **Âm:** Giấy sột soạt.
 * **Shot 2 · Hội thoại · 10s · MS → CU** · Trong khung: NG + HA. Góc 1 (MS, 0–6s): NG đưa tờ giấy cho HA. Góc 2 (CU, 6–10s): HA cầm tờ giấy đọc dòng chữ “RA KHỎI PHÒNG NHỚ TẮT ĐÈN” (correct spelling, no gibberish text), gật đầu.
   **Thoại/VO:** NG: “Nhắc nhẹ thôi, không phạt ai nhé.” HA: “Dán ở đâu cũng được ạ?” · **Âm:** Giấy.
 * **Shot 3 · Phản ứng · 5s · MS** · Trong khung: HA + NG. HA liếc dọc hành lang đếm cửa phòng hai bên, rồi nhìn lại tờ giấy duy nhất trong tay; NG tỉnh bơ nhìn đi chỗ khác.
   **Thoại/VO:** (không thoại) · **Âm:** Giấy sột soạt.
-* **Shot 4 · Hội thoại · 10s · MS → WS** · Trong khung: NG + HA. Góc 1 (MS, 0–4s): HA cầm tờ giấy, chào NG. Góc 2 (WS, 4–10s): HA đi về phía cầu thang cuối hành lang bên trái, ra khỏi khung; NG bước tới cạnh công tắc đèn trang trí; TH xuất hiện ở đầu hành lang bên phải khung.
+* **Shot 4 · Hội thoại · 8s · MS → WS** · Trong khung: NG + HA. Góc 1 (MS, 0–3s): HA cầm tờ giấy, chào NG. Góc 2 (WS, 3–8s): HA đi về phía cầu thang cuối hành lang bên trái, ra khỏi khung; NG một mình bước tới cạnh công tắc đèn trang trí, điều khiển P14 trong tay.
   **Thoại/VO:** HA: “Tôi xin phép xuống tầng dưới ạ.” · **Âm:** Bước chân xa.
+* **Shot 5 · Phản ứng · 5s · WS** · Trong khung: NG + TH. Hành lang BG06: NG đứng một mình cạnh công tắc đèn trang trí, điều khiển P14 trong tay; TH bước vào từ đầu hành lang bên phải khung; HA đã khuất ở cầu thang cuối hành lang bên trái.
+  **Thoại/VO:** (không thoại) · **Âm:** Bước chân xa.
 
 **Cuối cảnh:** HA đã rời khung, đi về phía cầu thang cuối hành lang bên trái; NG đứng một mình cạnh công tắc đèn trang trí trên tường hành lang, điều khiển P14 trong tay; TH bước vào từ đầu hành lang bên phải khung.
 
@@ -214,8 +218,10 @@ flowchart TD
   **Thoại/VO:** (không thoại) · **Âm:** Giấy sột soạt.
 * **Shot 3 · Hành động · 8s · CU → MS → MCU** · Trong khung: NG + HA. Góc 1 (CU, 0–2s): HA lật trang. Góc 2 (MS, 2–5s): HA chỉ ba dòng ghi lỗi, NG gật. Góc 3 (MCU, 5–8s): HA gập sổ, kẹp lại nách; NG gật như giao xong việc.
   **Thoại/VO:** (không thoại) · **Âm:** Lật sổ.
-* **Shot 4 · Hội thoại · 9s · MS → WS** · Trong khung: NG + HA. Góc 1 (MS, 0–3s): HA gật đầu chào NG. Góc 2 (WS, 3–9s): HA đi về phía cầu thang cuối hành lang bên trái, ra khỏi khung; NG bước tới cạnh công tắc đèn trang trí; TH xuất hiện ở đầu hành lang bên phải khung.
+* **Shot 4 · Hội thoại · 9s · MS → WS** · Trong khung: NG + HA. Góc 1 (MS, 0–3s): HA gật đầu chào NG. Góc 2 (WS, 3–9s): HA đi về phía cầu thang cuối hành lang bên trái, ra khỏi khung; NG một mình bước tới cạnh công tắc đèn trang trí, điều khiển P14 trong tay.
   **Thoại/VO:** HA: “Tôi sẽ báo cô sau ạ.” · **Âm:** Bước chân xa.
+* **Shot 5 · Phản ứng · 5s · WS** · Trong khung: NG + TH. Hành lang BG06: NG đứng một mình cạnh công tắc đèn trang trí, điều khiển P14 trong tay; TH bước vào từ đầu hành lang bên phải khung; HA đã khuất ở cầu thang cuối hành lang bên trái.
+  **Thoại/VO:** (không thoại) · **Âm:** Bước chân xa.
 
 **Cuối cảnh:** HA đã rời khung, đi về phía cầu thang cuối hành lang bên trái; NG đứng một mình cạnh công tắc đèn trang trí trên tường hành lang, điều khiển P14 trong tay; TH bước vào từ đầu hành lang bên phải khung.
 
@@ -233,22 +239,22 @@ flowchart TD
   **Thoại/VO:** (không thoại) · **Âm:** Nhịp thở.
 * **Shot 4 · Hội thoại · 10s · MS → CU** · Trong khung: TH + NG. Góc 1 (MS, 0–5s): TH đứng nghiêm, tay đưa ra phía sau lưng. Góc 2 (CU, 5–10s): NG nhìn theo hướng TH nhìn, tay vẫn đặt trên công tắc.
   **Thoại/VO:** TH: “Cánh cửa cuối hành lang ạ, nhãn KHO.” NG: “Thì ra phòng thứ hai mươi là cái kho.” · **Âm:** Vang hành lang.
-* **Shot 5 · Phản ứng · 6s · MS** · Trong khung: NG + TH. TH chỉ tay về cánh cửa “KHO” (correct spelling) cuối hành lang; NG nhìn theo, tay đặt hờ lên công tắc.
+* **Shot 5 · Phản ứng · 6s · MS** · Trong khung: NG + TH. TH chỉ tay về cánh cửa “KHO” (correct spelling) cách NG vài bước, đang hé một khe; NG nhìn theo, tay đặt hờ lên công tắc.
   **Thoại/VO:** (không thoại) · **Âm:** Ro ro rất khẽ.
 
-**Cuối cảnh:** TH chỉ tay về cánh cửa “KHO” cuối hành lang; NG nhìn theo, tay đặt hờ lên công tắc.
+**Cuối cảnh:** TH chỉ tay về cánh cửa “KHO” cách NG vài bước, đang hé một khe; NG nhìn theo, tay đặt hờ lên công tắc.
 
 ### S12 · C12 — Tủ đông chạy cả tháng
 
-**Đầu cảnh** (= cuối C11): TH chỉ tay về cánh cửa “KHO” cuối hành lang; NG nhìn theo, tay đặt hờ lên công tắc.
+**Đầu cảnh** (= cuối C11): TH chỉ tay về cánh cửa “KHO” cách NG vài bước, đang hé một khe; NG nhìn theo, tay đặt hờ lên công tắc.
 
-* **Shot 1 · Phản ứng · 6s · MS** · Trong khung: NG + TH. Dưới khe cánh cửa “KHO” hắt ánh sáng lạnh xanh, có tiếng ro ro đều; NG nghiêng đầu nghe, tay vẫn đặt hờ trên công tắc; TH nhìn trần nhà.
+* **Shot 1 · Phản ứng · 6s · MS** · Trong khung: NG + TH. Qua khe cánh cửa “KHO” hé mở hắt ra ánh sáng lạnh xanh: thấy mép tủ đông trắng và một kệ mì gói xếp thẳng hàng, có tiếng ro ro đều; NG nghiêng đầu nghe, tay vẫn đặt hờ trên công tắc; TH nhìn trần nhà.
   **Thoại/VO:** (không thoại) · **Âm:** Ro ro đều.
 * **Shot 2 · Hội thoại · 10s · MS → CU** · Trong khung: TH + NG. Góc 1 (MS, 0–6s): TH nói, mắt vẫn nhìn trần. Góc 2 (CU, 6–10s): NG nhướn mày nhìn TH.
-  **Thoại/VO:** TH: “Kho đồ sale của cô. Tủ đông chạy cả tháng.” NG: “Tủ đông… chạy… cả tháng?” · **Âm:** Nhạc ngắt.
+  **Thoại/VO:** TH: “Phòng chứa đồ săn sale của cô. Tủ đông chạy cả tháng.” NG: “Tủ đông… chạy… cả tháng?” · **Âm:** Nhạc ngắt.
 * **Shot 3 · Hội thoại · 8s · MCU** · Trong khung: NG. NG nhìn TH rồi nhìn cánh cửa, như vừa tìm ra thủ phạm hóa đơn. NG khép miệng khi VO.
   **Thoại/VO:** NG VO: “Thủ phạm không nằm trong bảng điều khiển.” · **Âm:** Ro ro đều.
-* **Shot 4 · Hội thoại · 9s · MS → CU** · Trong khung: TH + NG. Góc 1 (MS, 0–5s): TH nghiêng người hỏi, tay chỉ về phía ổ cắm. Góc 2 (CU, 5–9s): NG giữ tay trên công tắc, mím môi cân nhắc.
+* **Shot 4 · Hội thoại · 9s · MS → CU** · Trong khung: TH + NG. Góc 1 (MS, 0–5s): TH nghiêng người hỏi, tay chỉ vào khe cửa kho. Góc 2 (CU, 5–9s): NG giữ tay trên công tắc, mím môi cân nhắc.
   **Thoại/VO:** TH: “Cô muốn tôi rút phích cắm không ạ?” · **Âm:** Ro ro đều.
 * **Shot 5 · Phản ứng · 5s · MCU** · Trong khung: NG. NG giữ tay trên công tắc, từ từ quay mặt về phía camera.
   **Thoại/VO:** (không thoại) · **Âm:** Ro ro khẽ.
@@ -262,7 +268,7 @@ flowchart TD
 **Đầu cảnh** (= cuối C12): NG giữ tay trên công tắc, từ từ quay mặt về phía camera.
 
 * **Shot 1 · Hội thoại · 9s · MS → CU** · Trong khung: NG + TH. Góc 1 (MS, 0–6s): NG nhìn thẳng camera, mặt nghiêm túc, tay giữ công tắc; nói xong liếc TH. Góc 2 (CU, 6–9s): TH khựng, ho nhẹ.
-  **Thoại/VO:** NG: “Kho chiến lược, ngoại lệ! Kệ mì của anh cũng thế.” · **Âm:** Sting hài.
+  **Thoại/VO:** NG: “Phòng đó là kho chiến lược, ngoại lệ! Kệ mì của anh cũng thế.” · **Âm:** Sting hài.
 * **Shot 2 · Phản ứng · 6s · CU** · Trong khung: TH. TH quay mặt đi, tai ửng đỏ dần.
   **Thoại/VO:** (không thoại) · **Âm:** Ho nhẹ.
 * **Shot 3 · Kết · 12s · MS** · Trong khung: NG + TH. Khung kết tập, máy đẩy vào rất nhẹ: NG vẫn giữ tay trên công tắc, nhìn camera, khép miệng khi VO; TH quay mặt đi, tai đỏ. Đèn an toàn sáng.

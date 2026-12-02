@@ -4,7 +4,7 @@
 
 **Thể loại:** Sitcom tương tác đời thường · live-action 9:16 · cinematic storyteller
 
-**Cơ chế:** 2 điểm chọn × 3 lựa chọn (mỗi lựa chọn +1 vào một trục Kỹ tính / Phóng khoáng / Gần gũi), các nhánh hội tụ ở H1/H2 · 13 cảnh (hậu kỳ) / 52 shot / 2 điểm chọn / 6 nhánh / 9 tổ hợp / 414s footage. Một lượt chơi: ngắn nhất 286s, trung vị 286s, dài nhất 286s (chưa tính thời gian chờ chọn); lựa chọn đầu tiên ở giây 42.
+**Cơ chế:** 2 điểm chọn × 3 lựa chọn (mỗi lựa chọn +1 vào một trục Kỹ tính / Phóng khoáng / Gần gũi), các nhánh hội tụ ở H1/H2 · 13 cảnh (hậu kỳ) / 52 shot / 2 điểm chọn / 6 nhánh / 9 tổ hợp / 415s footage. Một lượt chơi: ngắn nhất 287s, trung vị 287s, dài nhất 287s (chưa tính thời gian chờ chọn); lựa chọn đầu tiên ở giây 42.
 
 **Nối từ tập trước:** Chữ “Sáng thứ Hai”. NG (vest pastel) ngồi đầu bàn họp BG07, nhìn thẳng camera nửa giây, khớp ánh nhìn camera ở khung cuối E04-C13.
 
@@ -53,20 +53,20 @@ flowchart TD
 
 * **Shot 1 · Hook · 5s · MS → CU** · Trong khung: NG + QU. Góc 1 (MS, 0–2s): BG07, NG ngồi đầu bàn phía trái khung, nhìn thẳng camera nửa giây rồi quay sang QU ngồi phải. Góc 2 (CU, 2–5s): bàn tay QU đặt hồ sơ P17 bìa xanh navy lên mặt bàn và bắt đầu đẩy; QU nói không đổi nét mặt.
   **Thoại/VO:** QU: “Chín mươi triệu, cô duyệt giúp em.” · **Âm:** Tiếng giấy trượt, điều hòa.
-* **Shot 2 · Thiết lập · 8s · WS** · Trong khung: NG + QU. Một góc WS, máy đẩy vào rất chậm: hồ sơ P17 trượt hết mặt bàn gỗ rồi dừng trước mặt NG; QU rụt tay về đặt lên laptop P18; cốc giấy P19 và điện thoại P01 úp ở bên phải NG. NG khép miệng (VO), diễn bằng ánh mắt, đồng hồ dây nâu tay trái đặt cạnh hồ sơ.
+* **Shot 2 · Thiết lập · 8s · WS** · Trong khung: NG + QU. Một góc WS, máy đẩy vào rất chậm: hồ sơ P17 trượt hết mặt bàn gỗ rồi dừng trước mặt NG; QU rụt tay về đặt lên laptop P18; cốc giấy P19 và điện thoại P01 úp ở bên phải NG. NG khép miệng (VO), diễn bằng ánh mắt, đồng hồ dây nâu tay trái đặt cạnh hồ sơ; bút bi đen nằm cạnh hồ sơ.
   **Thoại/VO:** NG VO: “Hôm nay mình là người duyệt chi.” · **Âm:** Giấy trượt rồi dừng, tiếng quạt điều hòa.
 * **Shot 3 · Phản ứng · 6s · MS** · Trong khung: NG + QU. Một góc MS giữ nguyên trục: NG lật bìa hồ sơ sang trang giá, overlay “90.000.000 đ” (correct spelling); mắt NG mở to nửa phần. QU ngồi phải, tay vẫn đặt trên laptop P18, mặt nghiêm túc đợi. Cốc giấy P19 và điện thoại úp ở bên phải NG.
   **Thoại/VO:** (không thoại) · **Âm:** Giấy lật, nhịp dừng.
 
-**Cuối cảnh:** Hồ sơ dừng trước mặt NG, mở ở trang giá; QU ngồi phải, tay đặt trên laptop P18; cốc giấy P19 và điện thoại úp ở bên phải NG.
+**Cuối cảnh:** Hồ sơ dừng trước mặt NG, mở ở trang giá, bút bi đen nằm cạnh hồ sơ; QU ngồi phải, tay đặt trên laptop P18; cốc giấy P19 và điện thoại úp ở bên phải NG.
 
 ### S02 · C02 — Máy pha có ra lợi nhuận?
 
-**Đầu cảnh** (= cuối C01): Hồ sơ dừng trước mặt NG, mở ở trang giá; QU ngồi phải, tay đặt trên laptop P18; cốc giấy P19 và điện thoại úp ở bên phải NG.
+**Đầu cảnh** (= cuối C01): Hồ sơ dừng trước mặt NG, mở ở trang giá, bút bi đen nằm cạnh hồ sơ; QU ngồi phải, tay đặt trên laptop P18; cốc giấy P19 và điện thoại úp ở bên phải NG.
 
 * **Shot 1 · Hội thoại · 9s · MS → CU** · Trong khung: NG + QU. Góc 1 (MS, 0–5s): QU chồm nhẹ chỉ vào dòng giá trong hồ sơ P17, giảng giải. Góc 2 (CU, 5–9s): NG nhìn dòng giá, ngón trỏ tay trái gõ lên mép bàn như đang đếm; NG khép miệng (VO), diễn bằng ánh mắt.
   **Thoại/VO:** QU: “Máy nhập khẩu, bảo hành năm năm.” NG VO: “Chín mươi triệu. Hơn hai nghìn bữa cơm trưa.” · **Âm:** Ngón tay gõ gỗ theo nhịp đếm.
-* **Shot 2 · Phản ứng · 6s · MCU** · Trong khung: NG. Một góc MCU: tay trái NG trượt về phía điện thoại úp bên phải theo thói quen, chạm mép điện thoại rồi khựng, rút về; tay phải cầm bút lên. Mặt NG vẫn tỉnh bơ.
+* **Shot 2 · Phản ứng · 6s · MCU** · Trong khung: NG. Một góc MCU: tay phải NG trượt về phía điện thoại úp bên phải theo thói quen, chạm mép điện thoại rồi khựng, rút về; tay phải cầm bút bi đen cạnh hồ sơ lên. Mặt NG vẫn tỉnh bơ.
   **Thoại/VO:** (không thoại) · **Âm:** Nhựa chạm gỗ, một nhịp dừng.
 * **Shot 3 · Hội thoại · 8s · MS → CU** · Trong khung: NG + QU. Góc 1 (MS, 0–4s): NG hỏi; QU chớp mắt, mở miệng định trả lời rồi thôi, đẩy kính. Góc 2 (CU, 4–8s): ngòi bút NG dừng ngay trên dòng ký, chưa chạm giấy; QU mờ hậu cảnh bên phải.
   **Thoại/VO:** NG: “Máy pha cà phê có pha ra lợi nhuận không?” · **Âm:** Sting hài.
@@ -136,8 +136,8 @@ flowchart TD
 
 * **Shot 1 · Thiết lập · 8s · WS** · Trong khung: NG + QU. Một góc WS, máy đẩy chậm từ NG sang màn hình sau lưng QU: slide “Khảo sát: 12/80 người đã trả lời” (correct spelling) với hai cột kết quả; hồ sơ P17 gập, bút nằm ngang trên bìa; cốc giấy P19 và điện thoại úp bên phải NG.
   **Thoại/VO:** (không thoại) · **Âm:** Điều hòa, click nhẹ.
-* **Shot 2 · Hội thoại · 10s · MS → CU** · Trong khung: QU + NG. Góc 1 (MS, 0–6s): QU quay ghế nửa vòng, chỉ vào hai cột kết quả trên slide. Góc 2 (CU, 6–10s): NG nhìn con số, môi nhẩm tính.
-  **Thoại/VO:** QU: “Mới mười hai người trả lời: cần ngon, cần nhanh.” NG: “Mười hai trên tám mươi. Mới mười lăm phần trăm.” · **Âm:** Click.
+* **Shot 2 · Hội thoại · 11s · MS → CU** · Trong khung: QU + NG. Góc 1 (MS, 0–6s): QU quay ghế nửa vòng, chỉ vào hai cột “Cần ngon” và “Cần nhanh” (correct spelling) trên slide. Góc 2 (CU, 6–11s): NG nhìn con số, môi nhẩm tính.
+  **Thoại/VO:** QU: “Em khảo sát nhanh trong phòng, mới mười hai người trả lời.” NG: “Mười hai trên tám mươi. Mới mười lăm phần trăm.” · **Âm:** Click.
 * **Shot 3 · Phản ứng · 6s · CU** · Trong khung: NG. Một góc CU: mắt NG chạy qua hai cột; ngón tay chạm lên bìa hồ sơ gập, nhíu mày nhẹ rồi giãn ra.
   **Thoại/VO:** (không thoại) · **Âm:** Ngón tay gõ bìa giấy.
 * **Shot 4 · Hội thoại · 9s · MS → CU** · Trong khung: QU + NG. Góc 1 (MS, 0–5s): QU đọc một dòng ý kiến trên slide, giữ mặt nghiêm. Góc 2 (CU, 5–9s): NG khép miệng (VO), môi cong một bên.
@@ -157,7 +157,7 @@ flowchart TD
   **Thoại/VO:** QU: “Máy cũ hỏng ba lần, mỗi lần sửa bốn trăm nghìn.” NG VO: “Một triệu hai. Ba mươi bốn bữa trưa.” · **Âm:** Điều hòa.
 * **Shot 3 · Phản ứng · 7s · MCU** · Trong khung: NG. Một góc MCU: NG im, ngón cái xoay vòng quanh miệng cốc, nụ cười nửa miệng nhưng mắt vẫn tính toán.
   **Thoại/VO:** (không thoại) · **Âm:** Tiếng ngón tay lướt trên giấy kraft.
-* **Shot 4 · Hội thoại · 11s · MCU → MCU** · Trong khung: NG. Góc 1 (MCU, 0–6s): NG xoay cốc giấy trong tay, cười nhẹ, nhìn sang QU (ngoài khung phải). Góc 2 (MCU, 6–11s): NG hai tay ôm cốc giấy, mắt nhìn sang QU (ngoài khung phải), chờ.
+* **Shot 4 · Hội thoại · 11s · MCU → CU** · Trong khung: NG. Góc 1 (MCU, 0–6s): NG xoay cốc giấy trong tay, cười nhẹ, nhìn sang QU (ngoài khung phải). Góc 2 (CU, 6–11s): NG hai tay ôm cốc giấy, mắt nhìn sang QU (ngoài khung phải), chờ.
   **Thoại/VO:** NG: “Vậy mua máy, hay mua niềm vui đây?” · **Âm:** Nhạc chờ.
 
 **Cuối cảnh:** Khung chờ chọn 2: NG hai tay ôm cốc giấy, mắt nhìn sang QU (ngoài khung phải).
@@ -178,7 +178,7 @@ flowchart TD
   **Thoại/VO:** (không thoại) · **Âm:** Gõ nhẹ lên giấy kraft.
 * **Shot 3 · Hội thoại · 9s · MS → CU** · Trong khung: QU + NG. Góc 1 (MS, 0–5s): QU nói, tay vẫn trên bàn phím. Góc 2 (CU, 5–9s): NG gật, cười tỉnh bơ.
   **Thoại/VO:** QU: “Loại ngon thường đắt hơn, cô nhớ cho.” NG: “Nhớ. Uống hằng ngày, đắt một lần thôi.” · **Âm:** Điều hòa.
-* **Shot 4 · Hành động · 8s · CU → MS → MS** · Trong khung: NG + QU. Góc 1 (CU, 0–2s): QU gập laptop P18. Góc 2 (MS, 2–5s): QU kéo hồ sơ P17 gập khỏi mặt bàn trước NG; NG đặt cốc P19 xuống ngay trước mặt, bút nằm cạnh cốc. Góc 3 (MS, 5–8s): QU ôm hồ sơ đứng dậy; laptop gập còn trên bàn, điện thoại úp bên phải NG.
+* **Shot 4 · Hành động · 8s · CU → MS → MS** · Trong khung: NG + QU. Góc 1 (CU, 0–2s): QU gập laptop P18. Góc 2 (MS, 2–5s): QU kéo hồ sơ P17 gập khỏi mặt bàn trước NG; NG kéo cốc P19 về ngay trước mặt, bút nằm cạnh cốc. Góc 3 (MS, 5–8s): QU ôm hồ sơ đứng dậy; laptop gập còn trên bàn, điện thoại úp bên phải NG.
   **Thoại/VO:** (không thoại) · **Âm:** Ghế kéo, giấy ma sát.
 
 **Cuối cảnh:** QU gập laptop, ôm hồ sơ đứng dậy; NG vẫn ngồi đầu bàn, cốc giấy P19 trước mặt, điện thoại úp bên phải.
@@ -191,11 +191,11 @@ flowchart TD
 
 * **Shot 1 · Hội thoại · 9s · MS → CU** · Trong khung: NG + QU. Góc 1 (MS, 0–5s): NG đặt cốc xuống, hướng bàn tay về con số 12/80 trên slide sau QU. Góc 2 (CU, 5–9s): QU gật đầu, ghi chú vào laptop P18.
   **Thoại/VO:** NG: “Đợi đủ tám mươi người rồi mình quyết.” QU: “Dạ, em gia hạn khảo sát thêm một tuần.” · **Âm:** Bàn phím.
-* **Shot 2 · Phản ứng · 6s · CU** · Trong khung: QU. Một góc CU QU: QU nhẹ nhõm, gật chậm, ghi chú; lần đầu mắt anh dịu lại vì được nghe ý kiến nhân viên.
+* **Shot 2 · Phản ứng · 6s · CU** · Trong khung: QU. Một góc CU QU: QU nhẹ nhõm, gật chậm, ghi chú; lần đầu mắt QU dịu lại vì được nghe ý kiến nhân viên.
   **Thoại/VO:** (không thoại) · **Âm:** Bàn phím.
 * **Shot 3 · Hội thoại · 9s · MS → CU** · Trong khung: NG + QU. Góc 1 (MS, 0–5s): NG nhặt bút trên bìa hồ sơ, vẫy nhẹ như dặn dò. Góc 2 (CU, 5–9s): QU ghi lời dặn.
   **Thoại/VO:** NG: “Nhắc nhẹ thôi nhé, đừng kiểu hạn chót.” QU: “Dạ. Em nhắc bằng một tin nhắn thân thiện.” · **Âm:** Bút ghi.
-* **Shot 4 · Hành động · 8s · CU → MS → MS** · Trong khung: NG + QU. Góc 1 (CU, 0–2s): QU gập laptop P18. Góc 2 (MS, 2–5s): QU kéo hồ sơ P17 gập khỏi mặt bàn trước NG; NG đặt cốc P19 xuống ngay trước mặt, bút nằm cạnh cốc. Góc 3 (MS, 5–8s): QU ôm hồ sơ đứng dậy; laptop gập còn trên bàn, điện thoại úp bên phải NG.
+* **Shot 4 · Hành động · 8s · CU → MS → MS** · Trong khung: NG + QU. Góc 1 (CU, 0–2s): QU gập laptop P18. Góc 2 (MS, 2–5s): QU kéo hồ sơ P17 gập khỏi mặt bàn trước NG; NG kéo cốc P19 về ngay trước mặt, bút nằm cạnh cốc. Góc 3 (MS, 5–8s): QU ôm hồ sơ đứng dậy; laptop gập còn trên bàn, điện thoại úp bên phải NG.
   **Thoại/VO:** (không thoại) · **Âm:** Ghế kéo, giấy ma sát.
 
 **Cuối cảnh:** QU gập laptop, ôm hồ sơ đứng dậy; NG vẫn ngồi đầu bàn, cốc giấy P19 trước mặt, điện thoại úp bên phải.
@@ -212,7 +212,7 @@ flowchart TD
   **Thoại/VO:** (không thoại) · **Âm:** Tiếng bút.
 * **Shot 3 · Hội thoại · 10s · MS → CU** · Trong khung: QU + NG. Góc 1 (MS, 0–6s): QU nhận giấy, đọc, gật. Góc 2 (CU, 6–10s): NG khép miệng (VO), bút xoay nhẹ giữa các ngón.
   **Thoại/VO:** QU: “Tầng ba hai mươi người, đủ để thử.” NG VO: “Thử sai một tầng, rẻ hơn sai cả tòa nhà.” · **Âm:** Giấy sột soạt.
-* **Shot 4 · Hành động · 8s · CU → MS → MS** · Trong khung: NG + QU. Góc 1 (CU, 0–2s): QU kẹp giấy nháp vào hồ sơ, gập laptop P18. Góc 2 (MS, 2–5s): QU kéo hồ sơ P17 gập khỏi mặt bàn trước NG; NG đặt cốc P19 xuống ngay trước mặt, bút nằm cạnh cốc. Góc 3 (MS, 5–8s): QU ôm hồ sơ đứng dậy; laptop gập còn trên bàn, điện thoại úp bên phải NG.
+* **Shot 4 · Hành động · 8s · CU → MS → MS** · Trong khung: NG + QU. Góc 1 (CU, 0–2s): QU gập laptop P18, tay kia giữ giấy nháp. Góc 2 (MS, 2–5s): QU kéo hồ sơ P17 gập khỏi mặt bàn trước NG, kẹp giấy nháp vào trong; NG kéo cốc P19 về ngay trước mặt, bút nằm cạnh cốc. Góc 3 (MS, 5–8s): QU ôm hồ sơ đứng dậy; laptop gập còn trên bàn, điện thoại úp bên phải NG.
   **Thoại/VO:** (không thoại) · **Âm:** Ghế kéo, giấy ma sát.
 
 **Cuối cảnh:** QU gập laptop, ôm hồ sơ đứng dậy; NG vẫn ngồi đầu bàn, cốc giấy P19 trước mặt, điện thoại úp bên phải.
@@ -225,7 +225,7 @@ flowchart TD
 
 * **Shot 1 · Hội thoại · 10s · MS → CU** · Trong khung: QU + NG. Góc 1 (MS, 0–6s): QU đứng cạnh bàn, ôm hồ sơ, cúi nhẹ chào. Góc 2 (CU, 6–10s): NG ngồi đầu bàn, nhìn lên trả lời.
   **Thoại/VO:** QU: “Em cập nhật phương án để cô duyệt.” NG: “Cảm ơn anh. Không cần gấp, cần đúng.” · **Âm:** Điều hòa.
-* **Shot 2 · Hành động · 6s · MS → CU → MS** · Trong khung: QU + NG. Góc 1 (MS, 0–2s): QU với nốt laptop gập ở mép bàn, kẹp cùng hồ sơ. Góc 2 (CU, 2–4s): NG gật. Góc 3 (MS, 4–6s): QU quay người về phía cửa phải.
+* **Shot 2 · Hành động · 6s · MS → CU → MS** · Trong khung: QU + NG. Góc 1 (MS, 0–2s): QU với lấy nốt laptop gập ở mép bàn, kẹp cùng hồ sơ. Góc 2 (CU, 2–4s): NG gật. Góc 3 (MS, 4–6s): QU quay người về phía cửa phải.
   **Thoại/VO:** (không thoại) · **Âm:** Laptop nhấc khỏi bàn.
 * **Shot 3 · Thiết lập · 8s · WS** · Trong khung: QU + NG. Một góc WS, máy đẩy chậm: QU đi về cửa phải, ra khỏi khung, cửa khép; NG còn lại một mình ở đầu bàn dài trong phòng họp vắng.
   **Thoại/VO:** (không thoại) · **Âm:** Bước chân, cửa khép.
@@ -240,15 +240,15 @@ flowchart TD
 
 **Đầu cảnh** (= cuối C11): NG một mình ở đầu bàn, điện thoại sáng trên tay.
 
-* **Shot 1 · Thiết lập · 8s · MCU** · Trong khung: NG. Một góc MCU, máy đẩy chậm từ mặt NG xuống màn hình điện thoại: mã “-12.000đ” đang đếm 00:10 (overlay hậu kỳ), giống mã đã lỡ ở tập 01.
+* **Shot 1 · Thiết lập · 8s · MCU** · Trong khung: NG. Một góc MCU, máy đẩy chậm từ mặt NG xuống màn hình điện thoại: mã “-12.000đ” đếm ngược 00:40 → 00:33 (overlay hậu kỳ), giống mã đã lỡ ở tập 01, lần này còn nhiều thời gian.
   **Thoại/VO:** (không thoại) · **Âm:** Ting, tiếng đếm ngược nhỏ.
-* **Shot 2 · Phản ứng · 6s · CU** · Trong khung: NG. Một góc CU: NG nhìn chăm chú, đồng hồ đếm xuống 00:07, ngón cái lơ lửng trên nút “Lưu mã”.
+* **Shot 2 · Phản ứng · 6s · CU** · Trong khung: NG. Một góc CU: NG nhìn chăm chú, đồng hồ overlay 00:32 → 00:27, ngón cái lơ lửng trên nút “Lưu mã” (overlay hậu kỳ).
   **Thoại/VO:** (không thoại) · **Âm:** Nín thở.
-* **Shot 3 · Hội thoại · 10s · CU → MCU** · Trong khung: NG. Góc 1 (CU, 0–5s): màn hình điện thoại, đồng hồ 00:05; NG khép miệng (VO). Góc 2 (MCU, 5–10s): NG hơi nghiêng đầu, mắt dõi màn hình.
+* **Shot 3 · Hội thoại · 10s · CU → MCU** · Trong khung: NG. Góc 1 (CU, 0–5s): màn hình điện thoại, đồng hồ overlay 00:26 → 00:21; NG khép miệng (VO). Góc 2 (MCU, 5–10s): NG hơi nghiêng đầu, mắt dõi màn hình.
   **Thoại/VO:** NG VO: “Mười hai nghìn không đổi được thế giới. Nhưng đổi được một bữa sáng.” · **Âm:** Tiếng đếm ngược.
-* **Shot 4 · Hội thoại · 9s · CU → CU** · Trong khung: NG. Góc 1 (CU, 0–4s): màn hình điện thoại đồng hồ 00:02; NG vẫn nhìn màn hình, TH nói ngoài hình từ phía cửa. Góc 2 (CU, 4–9s): NG không ngẩng lên, chỉ giơ một ngón tay ra hiệu chờ.
+* **Shot 4 · Hội thoại · 9s · CU → CU** · Trong khung: NG. Góc 1 (CU, 0–4s): màn hình điện thoại đồng hồ overlay 00:15 → 00:11; NG vẫn nhìn màn hình, TH nói ngoài hình từ phía cửa. Góc 2 (CU, 4–9s): NG không ngẩng lên, chỉ giơ một ngón tay ra hiệu chờ.
   **Thoại/VO:** TH (ngoài hình): “Cô chủ đang duyệt gì vậy?” NG: “Chờ tôi một giây.” · **Âm:** Ting.
-* **Shot 5 · Phản ứng · 5s · CU** · Trong khung: NG. Một góc CU: ngón cái NG bấm nút “Lưu mã”; overlay “Đã lưu” (correct spelling).
+* **Shot 5 · Phản ứng · 5s · CU** · Trong khung: NG. Một góc CU: ngón cái NG bấm nút “Lưu mã” khi đồng hồ overlay còn 00:06; overlay “Đã lưu” (correct spelling).
   **Thoại/VO:** (không thoại) · **Âm:** Ting xác nhận.
 
 **Cuối cảnh:** Ngón cái NG bấm nút “Lưu mã”; overlay “Đã lưu”.
@@ -278,7 +278,7 @@ flowchart TD
 
 * **P17 • Hồ sơ đề xuất** — Bìa xanh navy A4, 3 trang, trang giá “90.000.000 đ” overlay; mở ở C01–C02, gập từ H1.
 * **P18 • Laptop** — 14 inch bạc; màn hình bảng so sánh giá giả lập.
-* **P19 • Cốc cà phê giấy** — 350 ml, màu kraft, nắp đen; luôn ở bên phải NG, NG uống ở khung cuối C13.
+* **P19 • Cốc cà phê giấy** — 350 ml, màu kraft, nắp đen; ở bên phải NG từ C01 đến C07, kéo về trước mặt NG từ H2; NG uống ở khung cuối C13.
 * **Slide khảo sát** — Chiếu trên màn hình sau QU từ H1: “Khảo sát: 12/80 người đã trả lời” (correct spelling).
 * **P01 • Điện thoại** — Vỏ xanh bạc hà 15 × 7,2 cm, xước nhẹ; mọi chữ trên màn hình là overlay hậu kỳ, không tạo shot riêng. Dùng lại toàn mùa.
 

@@ -58,7 +58,7 @@ flowchart TD
 
 * **Shot 1 · Hook · 4s · WS** · Trong khung: NG + TR. WS, quán họp lớp BG08: NG đứng cạnh ghế bên trái, vừa đặt túi vải P20 xuống ghế; TR bật dậy khỏi ghế bên phải, giơ cao điện thoại có ảnh sảnh biệt thự (overlay hậu kỳ), hú to. Đầu bàn xa vài bạn cũ (quần chúng không tên, mờ, không thoại) quay lại cười.
   **Thoại/VO:** (không thoại) · **Âm:** Ghế rít, đám bạn xa rộ cười.
-* **Shot 2 · Hội thoại · 9s · MS → CU** · Trong khung: NG + TR. Góc 1 (MS, 0–6s): TR cười lớn, đẩy phiếu set P21 về phía NG và nói. Góc 2 (CU, 6–9s): NG cười gượng, mắt liếc xuống con số trên phiếu.
+* **Shot 2 · Hội thoại · 9s · MS → CU** · Trong khung: NG + TR. Góc 1 (MS, 0–6s): TR vẫn đứng, cười lớn, chồm qua bàn đẩy phiếu set P21 về phía NG và nói. Góc 2 (CU, 6–9s): NG vẫn đứng cạnh ghế, cười gượng, mắt liếc xuống con số trên phiếu.
   **Thoại/VO:** TR: “Ảnh sảnh nhà bà nổ nhóm lớp rồi! Nhà tài trợ đây!” · **Âm:** Cười nhẹ, ambience quán.
 * **Shot 3 · Phản ứng · 5s · MS** · Trong khung: NG + TR. NG nhấc túi vải P20 khỏi ghế, móc lên lưng ghế rồi ngồi xuống bên trái; TR ngồi lại bên phải, vẫn cười toe. Phiếu set nằm giữa bàn trước mặt NG; ghế giữa trống.
   **Thoại/VO:** (không thoại) · **Âm:** Ghế kéo, ly chạm bàn.
@@ -100,18 +100,18 @@ TR: “Nhà tài trợ nói là làm nha!” · **Âm:** Bạn cùng bàn xa v�
 
 **Cuối cảnh:** Phiếu set P21 đã gấp lại, nằm giữa bàn; chuyện ai trả gì đã chốt (thanh toán cuối buổi, ngoài phim); NG ngồi thẳng, hai tay đặt trên bàn; TR kéo ghế sát lại phía NG.
 
-**Hệ quả:** Phóng khoáng +1. Giảm ngân sách; không mặc định bao các buổi sau.
+**Hệ quả:** Phóng khoáng +1. Chi một lần cho cả bàn; không mặc định bao các buổi sau.
 
 ### S04 · C04 — Chia đều như mọi lần
 
 **Đầu cảnh** (= cuối C02): Khung chờ chọn 1: tay NG đặt trên phiếu set, mắt nhìn TR.
 
-* **Shot 1 · Hội thoại · 10s · MS → CU** · Trong khung: NG + TR. Góc 1 (MS, 0–6s): NG nhấc tay khỏi phiếu, mở ứng dụng chia tiền trên điện thoại P01, xoay màn hình về phía TR và nói. Góc 2 (CU, 6–10s): màn hình overlay hậu kỳ “600.000 đ/người” (correct spelling); TR cười trừ, gãi gáy.
+* **Shot 1 · Hội thoại · 10s · MS → CU** · Trong khung: NG + TR. Góc 1 (MS, 0–6s): NG nhấc tay khỏi phiếu, lấy điện thoại P01 ra, mở ứng dụng chia tiền, xoay màn hình về phía TR và nói. Góc 2 (CU, 6–10s): màn hình overlay hậu kỳ “600.000 đ/người” (correct spelling); TR cười trừ, gãi gáy.
   **Thoại/VO:** NG: “Chia như mọi lần nhé. Mình vẫn là Ngọc.”
 TR: “Ờ thì… nhà tài trợ nghỉ việc rồi hả?” · **Âm:** Bíp nhẹ.
-* **Shot 2 · Phản ứng · 6s · CU** · Trong khung: NG. CU điện thoại: NG chạm “Gửi yêu cầu”, sáu dấu tích hiện lần lượt; hậu cảnh các bạn cũ (không tên, mờ) giật mình nhìn điện thoại của mình.
+* **Shot 2 · Phản ứng · 6s · CU** · Trong khung: NG. CU điện thoại: NG chạm “Gửi yêu cầu”, năm dấu tích hiện lần lượt; hậu cảnh các bạn cũ (không tên, mờ) giật mình nhìn điện thoại của mình.
   **Thoại/VO:** (không thoại) · **Âm:** Ping ping ping liên tục.
-* **Shot 3 · Hành động · 7s · CU → MS → MCU** · Trong khung: NG + TR. Góc 1 (CU, 0–2s): tay NG gấp đôi phiếu set. Góc 2 (MS, 2–5s): NG đặt phiếu đã gấp giữa bàn, vuốt nếp; TR gật gù. Góc 3 (MCU, 5–7s): TR bắt đầu kéo ghế về phía NG.
+* **Shot 3 · Hành động · 7s · CU → MS → MCU** · Trong khung: NG + TR. Góc 1 (CU, 0–2s): NG úp điện thoại P01 xuống đùi, tay kia gấp đôi phiếu set. Góc 2 (MS, 2–5s): NG đặt phiếu đã gấp giữa bàn, vuốt nếp; TR gật gù. Góc 3 (MCU, 5–7s): TR bắt đầu kéo ghế về phía NG.
   **Thoại/VO:** (không thoại) · **Âm:** Giấy gấp, ghế rít.
 * **Shot 4 · Hội thoại · 9s · MCU** · Trong khung: NG + TR. TR kéo ghế sát lại phía NG, hơi hụt hẫng; NG ngồi thẳng, hai tay đặt trên bàn, miệng khép (VO). Phiếu set đã gấp nằm giữa bàn.
   **Thoại/VO:** NG VO: “Chia đều thì không ai nợ ai. Nhưng có người sẽ nhớ.” · **Âm:** Ghế kẹt, tiếng ồn quán.
@@ -142,7 +142,7 @@ TR: “Tráng miệng thôi mà nghe sang hẳn!” · **Âm:** Nhạc vui.
 
 **Đầu cảnh** (= cuối C03/C04/C05 = H1): Phiếu set P21 đã gấp lại, nằm giữa bàn; chuyện ai trả gì đã chốt (thanh toán cuối buổi, ngoài phim); NG ngồi thẳng, hai tay đặt trên bàn; TR kéo ghế sát lại phía NG.
 
-* **Shot 1 · Thiết lập · 8s · WS** · Trong khung: NG + TR. Máy trượt chậm từ đầu bàn xa (bạn cũ không tên, mờ, đang rôm rả) về cặp NG–TR dưới đèn dây vàng; phiếu set đã gấp nằm giữa bàn, ghế giữa trống, TR ngồi sát NG.
+* **Shot 1 · Thiết lập · 8s · WS** · Trong khung: NG + TR. Máy trượt chậm từ đầu bàn xa (bạn cũ không tên, mờ, đang rôm rả) về cặp NG–TR dưới đèn dây vàng; phiếu set đã gấp nằm giữa bàn, ghế giữa trống, TR đã kéo ghế gần NG hơn lúc đầu.
   **Thoại/VO:** (không thoại) · **Âm:** Ambience quán, ly muỗng.
 * **Shot 2 · Phản ứng · 6s · MCU** · Trong khung: TR. TR cười phụ họa chậm nửa nhịp theo tiếng cười đầu bàn xa, rồi xoay ly nước P23 trong tay, đá lách cách; nụ cười tắt dần.
   **Thoại/VO:** (không thoại) · **Âm:** Đá lách cách, tiếng cười xa nhỏ dần.
@@ -164,7 +164,7 @@ NG: “Riêng là riêng cỡ nào?” · **Âm:** Nhạc giảm.
   **Thoại/VO:** (không thoại) · **Âm:** Nhạc chờ, đá tan trong ly.
 * **Shot 2 · Hội thoại · 10s · MCU → CU** · Trong khung: NG + TR. Góc 1 (MCU, 0–6s): TR nói nhỏ, không nhìn thẳng NG. Góc 2 (CU, 6–10s): NG chớp mắt một lần, miệng khép (VO), nhìn TR.
   **Thoại/VO:** TR: “Cho mình vay một khoản được không?”
-NG VO: “Ba triệu sáu mình tính được. Câu này thì chưa.” · **Âm:** Nhạc chờ.
+NG VO: “Phiếu set còn có con số. Câu này thì chưa.” · **Âm:** Nhạc chờ.
 * **Shot 3 · Phản ứng · 6s · MCU** · Trong khung: NG + TR. Đầu bàn xa chợt rộ tiếng cười như ở nơi khác; NG và TR đều im, ngón tay NG ngừng gõ.
   **Thoại/VO:** (không thoại) · **Âm:** Tiếng cười xa, im lặng.
 * **Shot 4 · Thiết lập · 10s · MS** · Trong khung: NG + TR. Máy lùi chậm; NG ngồi thẳng, hai tay đặt trên bàn, nhìn TR bình tĩnh; TR ngẩng lên chờ. Ghế giữa trống, phiếu set đã gấp giữa bàn.
@@ -185,7 +185,7 @@ NG VO: “Ba triệu sáu mình tính được. Câu này thì chưa.” · **Â
 * **Shot 1 · Hội thoại · 10s · MCU → CU** · Trong khung: NG + TR. Góc 1 (MCU, 0–6s): NG lắc đầu nhẹ, nhìn thẳng TR và nói. Góc 2 (CU, 6–10s): TR gật đầu, gượng cười.
   **Thoại/VO:** NG: “Mình không cho vay được, thông cảm nhé.”
 TR: “Ừ… hiểu mà. Mình hỏi thử thôi.” · **Âm:** Nhạc chờ.
-* **Shot 2 · Phản ứng · 6s · MCU** · Trong khung: TR. TR giữ nụ cười cứng, mắt liếc xuống ly rồi lại ngẩng nhìn NG; NG vẫn giữ ánh nhìn, không né.
+* **Shot 2 · Phản ứng · 6s · MCU** · Trong khung: TR + NG. TR giữ nụ cười cứng, mắt liếc xuống ly rồi lại ngẩng nhìn NG; NG vẫn giữ ánh nhìn, không né.
   **Thoại/VO:** (không thoại) · **Âm:** Đá lách cách.
 * **Shot 3 · Hành động · 7s · CU → MS → MCU** · Trong khung: NG + TR. Góc 1 (CU, 0–2s): điện thoại trong túi TR rung rồi reo. Góc 2 (MS, 2–5s): TR giật mình, rút điện thoại, ra hiệu xin phép với NG. Góc 3 (MCU, 5–7s): TR đứng dậy, ghế rít, bước ra ngoài khỏi khung bên phải; NG nhìn theo.
   **Thoại/VO:** (không thoại) · **Âm:** Chuông điện thoại.
@@ -203,7 +203,7 @@ TR: “Ừ… hiểu mà. Mình hỏi thử thôi.” · **Âm:** Nhạc chờ.
 * **Shot 1 · Hội thoại · 10s · MCU → CU** · Trong khung: NG + TR. Góc 1 (MCU, 0–6s): NG nghiêng người lắng nghe và hỏi. Góc 2 (CU, 6–10s): TR hít vào định kể, mắt vẫn tránh NG.
   **Thoại/VO:** NG: “Có chuyện gì vậy? Kể mình nghe trước đã.”
 TR: “Thật ra là… chuyện hơi dài, mình—” · **Âm:** Nhạc chờ.
-* **Shot 2 · Phản ứng · 6s · MCU** · Trong khung: TR. TR mở miệng tìm chữ, cắn môi, xoay ngón cái; NG chờ trong im lặng, không thúc.
+* **Shot 2 · Phản ứng · 6s · MCU** · Trong khung: TR + NG. TR mở miệng tìm chữ, cắn môi, xoay ngón cái; NG chờ trong im lặng, không thúc.
   **Thoại/VO:** (không thoại) · **Âm:** Tiếng cười xa, đá tan.
 * **Shot 3 · Hành động · 7s · CU → MS → MCU** · Trong khung: NG + TR. Góc 1 (CU, 0–2s): điện thoại TR reo giữa chừng câu. Góc 2 (MS, 2–5s): TR giơ một ngón tay ra hiệu “lát nói”, mặt đầy tiếc. Góc 3 (MCU, 5–7s): TR đứng dậy, ra ngoài khỏi khung bên phải; NG gật đầu nhìn theo.
   **Thoại/VO:** (không thoại) · **Âm:** Chuông điện thoại.
@@ -242,7 +242,7 @@ TR: “Cảm ơn bà! Mình nhớ ơn cả đời!” · **Âm:** Nhạc chờ.
   **Thoại/VO:** (không thoại) · **Âm:** Chuông gió, đá tan.
 * **Shot 3 · Hành động · 7s · WS → MS → MCU** · Trong khung: NG + MY. Góc 1 (WS, 0–2s): MY ôm túi quà kraft P22 (nơ xanh) chạy vào từ trái khung. Góc 2 (MS, 2–5s): MY lách qua sau ghế NG, thở hổn hển, đặt túi quà lên bàn. Góc 3 (MCU, 5–7s): MY kéo ghế giữa ra.
   **Thoại/VO:** (không thoại) · **Âm:** Bước chân, giấy sột soạt.
-* **Shot 4 · Hội thoại · 11s · MS → CU** · Trong khung: NG + MY. Góc 1 (MS, 0–6s): MY ngồi xuống ghế giữa, thở dốc và nói. Góc 2 (CU, 6–11s): NG nhìn túi quà rồi nhìn MY, ngạc nhiên.
+* **Shot 4 · Hội thoại · 11s · MS → CU** · Trong khung: NG + MY. Góc 1 (MS, 0–6s): MY ngồi xuống ghế giữa, thở dốc và nói. Góc 2 (CU, 6–11s): NG nhìn túi quà rồi nhìn MY, ngạc nhiên và hỏi lại.
   **Thoại/VO:** MY: “Xin lỗi tới muộn! Quà kỷ niệm lớp đây!”
 NG: “Ủa, hôm nay có quà thật hả?” · **Âm:** Giấy sột soạt.
 * **Shot 5 · Phản ứng · 8s · MCU** · Trong khung: NG + MY. MY ngồi cạnh NG, hai tay đẩy túi quà về phía NG, mắt long lanh vẻ bí mật; NG nhìn túi rồi nhìn MY.
@@ -279,7 +279,7 @@ MY: “Biết bà mê đồ không dán tem giá.” · **Âm:** Sting.
 * **Shot 2 · Hội thoại · 8s · MS → CU** · Trong khung: NG + MY. Góc 1 (MS, 0–5s): NG đặt túi quà xuống bàn, mở điện thoại P01 tạo nhóm “QUỸ LỚP” (correct spelling, overlay hậu kỳ) và nói. Góc 2 (CU, 5–8s): NG đưa màn hình cho MY xem; MY bật cười, gật đầu.
   **Thoại/VO:** NG: “Lập quỹ lớp đi. Ai cũng góp, mình giữ sổ.”
 MY: “Bà thủ quỹ trời sinh!” · **Âm:** Ting.
-* **Shot 3 · Kết · 13s · MCU → MS** · Trong khung: NG + MY. Góc 1 (MCU, 0–6s): ngón tay MY thêm thành viên vào nhóm, NG miệng khép (VO), mắt cười. Góc 2 (MS, 6–13s): NG và MY chụm đầu nhìn điện thoại; ghế TR trống phía sau. Overlay hậu kỳ “Phú bà Kỹ tính” + móc mùa 2.
+* **Shot 3 · Kết · 13s · MCU → MS** · Trong khung: NG + MY. Góc 1 (MCU, 0–6s): ngón tay MY chạm màn hình điện thoại NG đang cầm, thêm thành viên vào nhóm; NG miệng khép (VO), mắt cười. Góc 2 (MS, 6–13s): NG và MY chụm đầu nhìn điện thoại; ghế TR trống phía sau. Overlay hậu kỳ “Phú bà Kỹ tính” + móc mùa 2.
   **Thoại/VO:** NG VO: “Sổ sách rõ ràng, để tình bạn khỏi phải đòi nhau.” · **Âm:** Ting, nhạc kết.
 
 **Cuối cảnh:** Khung kết mùa: NG và MY chụm đầu nhìn điện thoại; ghế TR trống phía sau. Overlay “Phú bà Kỹ tính” + móc mùa 2.
@@ -288,12 +288,12 @@ MY: “Bà thủ quỹ trời sinh!” · **Âm:** Ting.
 
 **Đầu cảnh** (= cuối C12): NG ôm túi quà vào lòng, quay sang MY; MY cười.
 
-* **Shot 1 · Phản ứng · 6s · MCU** · Trong khung: NG + MY. NG ôm túi quà, mắt lướt qua bàn: ghế TR trống, ly TR đá đã tan; NG mỉm cười dang rộng, MY nhìn theo.
+* **Shot 1 · Phản ứng · 6s · MCU** · Trong khung: NG + MY. NG ôm túi quà, mắt lướt qua bàn: ghế TR trống, ly TR đá đã tan; NG mỉm cười thoải mái, MY nhìn theo.
   **Thoại/VO:** (không thoại) · **Âm:** Đá tan, ambience quán.
 * **Shot 2 · Hội thoại · 8s · MS → CU** · Trong khung: NG + MY. Góc 1 (MS, 0–5s): NG đặt túi quà xuống, nâng ly nước P23 của mình và nói. Góc 2 (CU, 5–8s): MY nhướng mày bật cười, cầm ly lên.
   **Thoại/VO:** NG: “Họp lớp sau ở nhà mình. Đèn ai nấy tắt!”
 MY: “Tắt đèn nhé, nhớ đó!” · **Âm:** Ly nhấc lên.
-* **Shot 3 · Kết · 13s · MCU → MS** · Trong khung: NG + MY. Góc 1 (MCU, 0–6s): hai ly chạm nhau, nước sóng sánh, NG miệng khép (VO), mắt cười. Góc 2 (MS, 6–13s): hai ly chạm nhau giữa NG và MY; ghế TR trống phía sau. Overlay hậu kỳ “Phú bà Phóng khoáng” + móc mùa 2.
+* **Shot 3 · Kết · 13s · MCU → MS** · Trong khung: NG + MY. Góc 1 (MCU, 0–6s): hai ly chạm nhau, nước sóng sánh, NG miệng khép (VO), mắt cười. Góc 2 (MS, 6–13s): hai ly vẫn chạm nhau giữa NG và MY, nước lắng lại; ghế TR trống phía sau. Overlay hậu kỳ “Phú bà Phóng khoáng” + móc mùa 2.
   **Thoại/VO:** NG VO: “Mời cả nhà thì mời, nhưng công tắc đèn là của tôi.” · **Âm:** Ly chạm, nhạc kết.
 
 **Cuối cảnh:** Khung kết mùa: hai ly chạm nhau giữa NG và MY; ghế TR trống phía sau. Overlay “Phú bà Phóng khoáng” + móc mùa 2.
@@ -320,11 +320,11 @@ MY: “Biết rồi, Ngọc của tụi mình.” · **Âm:** Nhạc ấm.
 
 ### Đạo cụ
 
-* **P21 • Phiếu đặt set** — Giấy kem kẹp bìa gỗ, overlay “SET 6 NGƯỜI — 3.600.000 đ”; giữa bàn từ C01, gấp lại ở H1 và nằm nguyên đến hết tập.
+* **P21 • Phiếu đặt set** — Giấy kem kẹp bìa gỗ, overlay “SET 6 NGƯỜI — 3.600.000 đ”, kèm vài dòng món nhỏ trong đó có dòng “Tráng miệng” (correct spelling); giữa bàn từ C01, gấp lại ở H1 và nằm nguyên đến hết tập.
 * **P22 • Túi quà họp lớp** — Giấy kraft 15 × 20 cm, nơ xanh; MY mang tới ở C11; món đồ bên trong không lộ.
-* **P23 • Ly nước** — 3 ly thủy tinh, nước 2/3, đặt trước chỗ NG, TR và ghế giữa; dùng ở C14.
+* **P23 • Ly nước** — 3 ly thủy tinh, nước 2/3, đặt trước chỗ NG, TR và ghế giữa; dùng ở C06, C11, C14.
 * **P01 • Điện thoại** — Vỏ xanh bạc hà 15 × 7,2 cm, xước nhẹ; mọi chữ trên màn hình là overlay hậu kỳ, không tạo shot riêng. Dùng lại toàn mùa.
-* **P20 • Túi vải canvas** — Màu kem 38 × 40 cm, quai dài, hơi sờn; NG mang suốt mùa, khoác vai trái.
+* **P20 • Túi vải canvas** — Màu kem 38 × 40 cm, quai dài, hơi sờn; NG mang suốt mùa; khoác vai trái khi đi, móc lưng ghế hoặc đặt trên ghế khi ngồi.
 
 ### Ghi chú lệch chuẩn
 

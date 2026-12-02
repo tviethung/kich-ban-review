@@ -41,7 +41,7 @@ flowchart TD
 
 **Trang phục khóa:** NG: blazer kem, áo lụa xanh nhạt, quần đen ống suông, giày bệt, túi vải P20 vai trái. TH: sơ mi trắng, quần xám. LY: vest đen, khăn cổ be, tóc búi.
 
-**BG03** — Boutique 6 × 8 m, tường kem, gỗ óc chó, tủ kính sát tường sau, quầy thấp giữa, cửa kính bên phải khung, sofa chờ cạnh cửa (ngoài khung quầy), rèm phòng sau bên phải quầy. Ánh sáng ấm 3300K, không logo. NG trái quầy, LY phải quầy. C02–C10 chỉ NG + LY; C01, C11–C13 chỉ NG + TH.
+**BG03** — Boutique 6 × 8 m, tường kem, gỗ óc chó, tủ kính sát tường sau, quầy thấp giữa, cửa kính bên phải khung, sofa chờ cạnh cửa (ngoài khung quầy), rèm phòng sau bên phải quầy. Ánh sáng ấm 3300K, không logo. NG trái quầy, LY phải quầy. C02–C10 chỉ NG + LY (shot cuối C08–C10: NG + TH); C01, C11–C13 chỉ NG + TH.
 
 **H1 (cuối C03/C04/C05 = đầu C06):** NG đứng trái quầy, hai tay đặt trên mặt quầy; túi da P05 nằm giữa quầy cạnh thẻ giá P08; trên quầy không có máy thanh toán; LY đứng phải quầy, đang cúi xuống mở ngăn dưới quầy.
 
@@ -64,12 +64,12 @@ flowchart TD
 
 **Đầu cảnh** (= cuối C01): NG đứng trái quầy thấp, hai tay đặt trên mặt quầy; TH đã ngồi ở sofa cạnh cửa, ngoài khung quầy. Trên quầy có túi da P05 và thẻ giá P08 đang úp.
 
-* **Shot 1 · Thiết lập · 6s · MS** · Trong khung: NG + LY. Rèm phòng sau bên phải quầy khẽ lay; LY bước ra, cúi chào nhẹ rồi đứng phải quầy, bàn tay mở ra giới thiệu túi da. NG vẫn hai tay trên mặt quầy.
+* **Shot 1 · Thiết lập · 6s · MS** · Trong khung: NG + LY. Mở đúng khung cuối C01. Rèm phòng sau bên phải quầy khẽ lay; LY bước ra, cúi chào nhẹ rồi đứng phải quầy, bàn tay mở ra giới thiệu túi da. NG vẫn hai tay trên mặt quầy.
   **Thoại/VO:** LY: “Chào chị, mẫu này mới về hôm qua ạ.” · **Âm:** Rèm lay, bước chân nhẹ.
 * **Shot 2 · Hội thoại · 9s · CU → MCU** · Trong khung: NG + LY. Góc 1 (CU, 0–3s): ngón tay LY lật thẻ giá P08 lên; overlay hậu kỳ “180.000.000 đ”. Góc 2 (MCU, 3–9s): LY nói giá, mắt nhìn thẳng NG, nụ cười lịch sự không đổi; vai NG ở rìa khung.
   **Thoại/VO:** LY: “Dạ, một trăm tám mươi triệu ạ.” · **Âm:** Thẻ giá lật khẽ.
 * **Shot 3 · Hội thoại · 8s · CU → MS** · Trong khung: NG + LY. Góc 1 (CU, 0–5s): NG nhìn con số, mím môi; overlay hậu kỳ nhẩm “= 6.000 bữa cơm 30.000đ”, mắt đảo như đang bấm máy tính; NG khép miệng khi VO. Góc 2 (MS, 5–8s): máy lùi ra, NG mắt dán vào thẻ giá, LY đứng phải quầy tay vẫn đặt cạnh thẻ giá, túi da P05 giữa quầy.
-  **Thoại/VO:** NG VO: “Sáu nghìn bữa cơm. Ăn mất năm rưỡi.” · **Âm:** Sting tính nhẩm.
+  **Thoại/VO:** NG VO: “Sáu nghìn bữa cơm. Ba bữa một ngày, ăn mất năm rưỡi.” · **Âm:** Sting tính nhẩm.
 
 **Cuối cảnh:** Khung chờ chọn 1: NG đứng trái quầy, mắt dán vào thẻ giá; LY đứng phải quầy, tay vẫn đặt cạnh thẻ giá; túi da giữa quầy.
 
@@ -134,14 +134,14 @@ flowchart TD
 
 **Đầu cảnh** (= cuối C03/C04/C05 = H1): NG đứng trái quầy, hai tay đặt trên mặt quầy; túi da P05 nằm giữa quầy cạnh thẻ giá P08; trên quầy không có máy thanh toán; LY đứng phải quầy, đang cúi xuống mở ngăn dưới quầy.
 
-* **Shot 1 · Phản ứng · 6s · MCU** · Trong khung: LY. LY tay thò vào ngăn dưới quầy, lấy ra chiếc túi giấy kem P06 rỗng, hai tay nâng nó như báu vật; mắt sáng lên.
+* **Shot 1 · Phản ứng · 6s · MCU** · Trong khung: LY. Mở đúng H1. LY tay thò vào ngăn dưới quầy, lấy ra chiếc túi giấy kem P06 rỗng, hai tay nâng nó như báu vật; mắt sáng lên.
   **Thoại/VO:** (không thoại) · **Âm:** Giấy sột soạt.
 * **Shot 2 · Hội thoại · 10s · MS → CU** · Trong khung: NG + LY. Góc 1 (MS, 0–6s): LY dựng túi giấy P06 lên quầy cạnh túi da, hai tay vuốt nếp; NG đứng trái quầy nghiêng đầu nhìn. Góc 2 (CU, 6–10s): đầu ngón tay LY miết theo nếp gấp của quai dây nâu.
   **Thoại/VO:** LY: “Mẫu túi giấy mới. Em sưu tầm loại này đấy.” · **Âm:** Giấy sột soạt.
 * **Shot 3 · Phản ứng · 7s · MCU** · Trong khung: NG. NG nhìn túi giấy, sang túi da, rồi lại túi giấy; mắt đi qua lại hai lần như so hai bảng báo giá, chớp một lần.
   **Thoại/VO:** (không thoại) · **Âm:** Im lặng, một tiếng chớp mắt khẽ.
 * **Shot 4 · Hội thoại · 9s · MS → MCU** · Trong khung: NG + LY. Góc 1 (MS, 0–4s): NG nghiêng sát túi giấy, hỏi. Góc 2 (MCU, 4–9s): LY trả lời tự hào, tay đặt lên quai túi.
-  **Thoại/VO:** NG: “Giấy gì mà dày vậy em?” LY: “Giấy kem dày, em chọn từng cuộn đấy ạ.” · **Âm:** Ngón tay gõ lên thành túi.
+  **Thoại/VO:** NG: “Giấy gì mà dày vậy em?” LY: “Giấy kem định lượng cao, em chọn từng cuộn đấy ạ.” · **Âm:** Ngón tay gõ lên thành túi.
 * **Shot 5 · Hành động · 7s · MS → CU → MS** · Trong khung: NG + LY. Góc 1 (MS, 0–2s): NG cúi sát hơn. Góc 2 (CU, 2–5s): mắt NG sát nếp giấy kem, hơi thở làm quai dây nâu lay nhẹ. Góc 3 (MS, 5–7s): NG dừng cúi sát túi giấy đứng giữa quầy cạnh túi da; LY đứng phải mỉm cười tự hào.
   **Thoại/VO:** (không thoại) · **Âm:** Hơi thở khẽ, quai lay.
 
@@ -177,7 +177,7 @@ flowchart TD
 * **Shot 2 · Phản ứng · 6s · MCU** · Trong khung: LY. LY cúi rút từ ngăn dưới quầy cuốn sổ chính sách P36 bìa nâu, lật trang; ngón trỏ chạy dọc dòng, môi mấp máy đọc thầm.
   **Thoại/VO:** (không thoại) · **Âm:** Giấy sột soạt, lật trang.
 * **Shot 3 · Hội thoại · 8s · MCU → MS** · Trong khung: LY + NG. Góc 1 (MCU, 0–4s): LY ngẩng lên, gật đầu, nói. Góc 2 (MS, 4–8s): NG gật hài lòng; từ phòng sau vọng tiếng gọi (ngoài hình), LY quay đầu về phía rèm.
-  **Thoại/VO:** LY: “Em gửi kèm ạ.” · **Âm:** Tiếng gọi ngoài hình từ phòng sau.
+  **Thoại/VO:** LY: “Dạ được ạ, sổ ghi mỗi khách một túi. Em gửi chị sau nhé.” · **Âm:** Tiếng gọi ngoài hình từ phòng sau.
 * **Shot 4 · Hành động · 6s · MS → CU** · Trong khung: NG + LY. Góc 1 (MS, 0–3s): LY ôm sổ chính sách, cúi chào NG rồi quay về phía rèm bên phải. Góc 2 (CU, 3–6s): tay LY vén rèm, bóng LY khuất sau rèm, rèm lay rồi khép lại; LY rời khung.
   **Thoại/VO:** (không thoại) · **Âm:** Bước chân, rèm vải sột soạt.
 * **Shot 5 · Phản ứng · 5s · MS** · Trong khung: NG + TH. NG đứng trái quầy một mình, tay phải đặt cạnh túi giấy P06; từ mép phải TH rời sofa bước vào khung, dừng sau vai trái NG; NG chưa quay đầu. Túi da P05 vẫn giữa quầy.
@@ -192,7 +192,7 @@ flowchart TD
 **Đầu cảnh** (= cuối C07): Khung chờ chọn 2: hai ngón tay NG kẹp quai túi giấy đang đứng trên quầy; LY đứng phải mỉm cười chờ.
 
 * **Shot 1 · Hội thoại · 8s · MS → CU** · Trong khung: NG + LY. Góc 1 (MS, 0–5s): NG buông quai, nghiêng đầu hỏi; LY mỉm cười rút điện thoại P37 từ túi vest. Góc 2 (CU, 5–8s): ngón cái LY mở khóa màn hình.
-  **Thoại/VO:** NG: “Bộ sưu tập này em làm từ bao giờ?” · **Âm:** Điện thoại mở khóa.
+  **Thoại/VO:** NG: “Bộ sưu tập này em sưu tầm từ bao giờ?” · **Âm:** Điện thoại mở khóa.
 * **Shot 2 · Phản ứng · 6s · CU** · Trong khung: LY. Màn hình điện thoại P37: lưới ảnh một tủ kính xếp đầy túi giấy đủ màu theo hàng; overlay hậu kỳ “200+”; ngón cái lướt, ảnh nối ảnh.
   **Thoại/VO:** (không thoại) · **Âm:** Ngón cái lướt màn hình.
 * **Shot 3 · Hội thoại · 8s · MCU → MCU** · Trong khung: LY + NG. Góc 1 (MCU, 0–4s): LY tươi cười, mắt sáng, nói. Góc 2 (MCU, 4–8s): NG tròn mắt, rướn người xem màn hình, trầm trồ.
@@ -229,7 +229,7 @@ flowchart TD
 
 **Đầu cảnh** (= cuối C08/C09/C10 = H2): LY đã đi vào phòng sau qua rèm bên phải và rời khung; NG đứng trái quầy một mình, tay phải đặt cạnh túi giấy P06 đang đứng trên quầy; túi da P05 vẫn giữa quầy; TH vừa từ sofa chờ bước tới, dừng sau vai trái NG.
 
-* **Shot 1 · Phản ứng · 7s · MS** · Trong khung: NG + TH. Two-shot: NG đứng trái quầy, tay phải cạnh túi giấy; TH sau vai trái NG, ngó qua vai nhìn xuống quầy: ánh mắt TH đi từ túi giấy sang túi da caramel rồi lại túi giấy, một bên chân mày nhướn từ từ. NG chưa quay đầu.
+* **Shot 1 · Phản ứng · 7s · MS** · Trong khung: NG + TH. Mở đúng H2. Two-shot: NG đứng trái quầy, tay phải cạnh túi giấy; TH sau vai trái NG, ngó qua vai nhìn xuống quầy: ánh mắt TH đi từ túi giấy sang túi da caramel rồi lại túi giấy, một bên chân mày nhướn từ từ. NG chưa quay đầu.
   **Thoại/VO:** (không thoại) · **Âm:** Điều hòa khẽ, một nhịp im.
 * **Shot 2 · Hội thoại · 9s · MCU → MCU** · Trong khung: TH + NG. Góc 1 (MCU, 0–5s): TH nghiêng đầu lịch sự, hỏi. Góc 2 (MCU, 5–9s): NG quay nửa đầu, nhìn túi giấy rồi túi da, mặt nghiêm như cân nhắc hồ sơ.
   **Thoại/VO:** TH: “Cô chủ thích túi giấy hơn túi da à?” · **Âm:** Im một nhịp.
@@ -290,7 +290,7 @@ flowchart TD
 * **P36 • Sổ chính sách** — Bìa nâu trơn 15 × 21 cm, không logo; chỉ có ở C08: LY rút từ ngăn dưới quầy, lật xem, rồi ôm theo vào phòng sau.
 * **P37 • Điện thoại của LY** — Vỏ đen mờ 14 × 7 cm, không logo; chỉ có ở C09: LY rút từ túi vest, mọi chữ trên màn hình là overlay hậu kỳ; cất lại túi vest trước khi vào phòng sau.
 * **P01 • Điện thoại** — Vỏ xanh bạc hà 15 × 7,2 cm, xước nhẹ; mọi chữ trên màn hình là overlay hậu kỳ, không tạo shot riêng. Dùng lại toàn mùa.
-* **P20 • Túi vải canvas** — Màu kem 38 × 40 cm, quai dài, hơi sờn; NG mang suốt mùa, khoác vai trái.
+* **P20 • Túi vải canvas** — Màu kem 38 × 40 cm, quai dài, hơi sờn; NG mang suốt mùa; khoác vai trái khi đi, móc lưng ghế hoặc đặt trên ghế khi ngồi.
 
 ### Ghi chú lệch chuẩn
 

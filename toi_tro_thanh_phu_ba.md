@@ -74,13 +74,13 @@ Tập 02: 55 shot, 410s footage; lượt chơi 281–282s (trung vị 281s); l�
 
 Tập 03: 51 shot, 404s footage; lượt chơi 277–280s (trung vị 279s); lựa chọn đầu ở giây 42.
 
-Tập 04: 52 shot, 410s footage; lượt chơi 281–284s (trung vị 283s); lựa chọn đầu ở giây 42.
+Tập 04: 55 shot, 421s footage; lượt chơi 284–289s (trung vị 286s); lựa chọn đầu ở giây 42.
 
-Tập 05: 52 shot, 414s footage; lượt chơi 286–286s (trung vị 286s); lựa chọn đầu ở giây 42.
+Tập 05: 52 shot, 415s footage; lượt chơi 287–287s (trung vị 287s); lựa chọn đầu ở giây 42.
 
 Tập 06: 58 shot, 466s footage; lượt chơi 284–284s (trung vị 284s); lựa chọn đầu ở giây 42.
 
-Cả mùa: 319 shot, 2507s footage (≈ 42 phút). Mỗi tập là một project riêng, không import master cùng shot list.
+Cả mùa: 322 shot, 2519s footage (≈ 42 phút). Mỗi tập là một project riêng, không import master cùng shot list.
 
 Ảnh giao diện của người dùng cho thấy mục Hậu kỳ / Cảnh 0/30. Chưa có đặc tả về cơ chế đếm của ứng dụng, nên con số 13 (tập 06: 15) là thiết kế đầu vào, không phải số đã kiểm chứng trên app. Kiểm tra thử một tập; tối đa 17 mục để đáp ứng yêu cầu dưới 18.
 

@@ -90,9 +90,9 @@ flowchart TD
 * **Shot 2 · Phản ứng · 6s · MCU** · Trong khung: KH. Mở từ khung KH vừa đẩy gọng kính. KH lật một trang cuối hồ sơ P02, ngón tay lướt theo hàng số; lông mày nhích đúng một chút rồi trở lại điềm tĩnh. Anh đọc xong, khẽ hít vào.
   **Thoại/VO:** (không thoại) · **Âm:** Lật giấy, nhịp dừng.
 * **Shot 3 · Hành động · 7s · MS → CU → MS** · Trong khung: NG + KH. Góc 1 (MS, 0–3s): KH gập hồ sơ P02, ôm trước ngực, bước về phía cửa bên phải khung. Góc 2 (CU, 3–5s): tay NG kéo túi vải P20 khỏi lưng ghế, nhét điện thoại P01 đang úp trên bàn vào túi, quàng túi lên vai trái; gói mì P03 lộ ở miệng túi, chìa khóa P04 vẫn trong tay phải. Góc 3 (MS, 5–7s): NG đứng dậy, ghế kêu; KH đã đứng sát cửa. NG khép miệng khi VO.
-  **Thoại/VO:** NG VO: “Mười hai nghìn một suất cơm. Hóa đơn điện thì mình chưa dám tính.” · **Âm:** Ghế kéo, sột soạt vải.
+  **Thoại/VO:** NG VO: “Mười hai nghìn một suất cơm. Tiền điện nhà này bằng mấy suất?” · **Âm:** Ghế kéo, sột soạt vải.
 * **Shot 4 · Hội thoại · 8s · MS** · Trong khung: NG + KH. Mở khung NG vừa đứng dậy. NG bước về phía cửa, mắt vẫn còn nghĩ tới con số; KH ở cửa nghiêng người nhường lối và nói. Khung cuối: NG đã đứng dậy, chìa khóa P04 trong tay phải, túi vải P20 khoác vai trái (gói mì P03 lộ ở miệng túi), bước về phía cửa bên phải khung; KH đứng sát cửa, hồ sơ P02 đã gập ôm trước ngực, nghiêng người nhường lối.
-  **Thoại/VO:** KH: “Số chính xác tôi sẽ gửi cô sau ạ.” · **Âm:** Dép lê trên sàn.
+  **Thoại/VO:** KH: “Số chính xác, xong thủ tục ba tuần tôi gửi cô ạ.” · **Âm:** Dép lê trên sàn.
 
 **Cuối cảnh:** NG đã đứng dậy, chìa khóa P04 trong tay phải, túi vải P20 khoác vai trái (gói mì P03 lộ ở miệng túi), bước về phía cửa bên phải khung; KH đứng sát cửa, hồ sơ P02 đã gập ôm trước ngực, nghiêng người nhường lối.
 
@@ -106,9 +106,9 @@ flowchart TD
   **Thoại/VO:** NG: “Năm trăm tỷ! Tối nay ăn lẩu!” KH: “Sau thủ tục ạ.” · **Âm:** Chìa khóa cạch trên bàn, nhạc vui bị ngắt.
 * **Shot 2 · Phản ứng · 6s · MCU** · Trong khung: NG + KH. NG vẫn ôm hồ sơ, xoay thêm một vòng nhỏ, cười toe; gặp ánh nhìn kiên nhẫn của KH thì khựng lại giữa vòng, nụ cười xẹp từ từ. KH đứng yên, đẩy gọng kính.
   **Thoại/VO:** (không thoại) · **Âm:** Dép trượt trên sàn.
-* **Shot 3 · Hành động · 7s · MS → CU → MS** · Trong khung: NG + KH. Góc 1 (MS, 0–3s): KH nhẹ nhàng rút hồ sơ khỏi tay NG, gập lại, ôm trước ngực. Góc 2 (CU, 3–5s): tay KH nhặt chìa khóa P04 trên mặt bàn đặt vào lòng bàn tay phải NG; tay trái NG nhét điện thoại P01 vào túi vải P20 rồi quàng lên vai trái, gói mì P03 lộ ở miệng túi. Góc 3 (MS, 5–7s): NG đứng dậy; KH bước về phía cửa bên phải khung. NG khép miệng khi VO.
+* **Shot 3 · Hành động · 7s · MS → CU → MS** · Trong khung: NG + KH. Góc 1 (MS, 0–3s): KH nhẹ nhàng rút hồ sơ khỏi tay NG, gập lại, ôm trước ngực. Góc 2 (CU, 3–5s): tay KH nhặt chìa khóa P04 trên mặt bàn đặt vào lòng bàn tay phải NG; tay trái NG nhét điện thoại P01 vào túi vải P20 rồi quàng lên vai trái, gói mì P03 lộ ở miệng túi. Góc 3 (MS, 5–7s): NG đã đứng, quay người về phía cửa; KH bước về phía cửa bên phải khung. NG khép miệng khi VO.
   **Thoại/VO:** NG VO: “Nồi lẩu tối nay… không biết có mã giảm không.” · **Âm:** Giấy sột soạt.
-* **Shot 4 · Hội thoại · 9s · MS** · Trong khung: NG + KH. Mở khung NG vừa đứng dậy. NG bước về cửa, mắt còn mơ màng nồi lẩu, nuốt nước bọt; KH đã đứng sát cửa, nghiêng người nhường lối và nói. Khung cuối: NG đã đứng dậy, chìa khóa P04 trong tay phải, túi vải P20 khoác vai trái (gói mì P03 lộ ở miệng túi), bước về phía cửa bên phải khung; KH đứng sát cửa, hồ sơ P02 đã gập ôm trước ngực, nghiêng người nhường lối.
+* **Shot 4 · Hội thoại · 9s · MS** · Trong khung: NG + KH. Mở khung NG vừa quay về phía cửa. NG bước về cửa, mắt còn mơ màng nồi lẩu, nuốt nước bọt; KH đã đứng sát cửa, nghiêng người nhường lối và nói. Khung cuối: NG đã đứng dậy, chìa khóa P04 trong tay phải, túi vải P20 khoác vai trái (gói mì P03 lộ ở miệng túi), bước về phía cửa bên phải khung; KH đứng sát cửa, hồ sơ P02 đã gập ôm trước ngực, nghiêng người nhường lối.
   **Thoại/VO:** KH: “Thủ tục khoảng ba tuần, cô cứ thong thả.” · **Âm:** Bước chân.
 
 **Cuối cảnh:** NG đã đứng dậy, chìa khóa P04 trong tay phải, túi vải P20 khoác vai trái (gói mì P03 lộ ở miệng túi), bước về phía cửa bên phải khung; KH đứng sát cửa, hồ sơ P02 đã gập ôm trước ngực, nghiêng người nhường lối.
@@ -120,13 +120,13 @@ flowchart TD
 **Đầu cảnh** (= cuối C02): Khung chờ chọn 1: NG ngồi trái, tay trái đặt trên mép hồ sơ đang mở, mắt nhìn ảnh ông cụ; KH đứng phải cạnh bàn, hai tay chắp trước bụng. Chìa khóa P04 trên bìa hồ sơ, điện thoại úp cạnh hồ sơ.
 
 * **Shot 1 · Hội thoại · 10s · CU → MS** · Trong khung: NG + KH. Mở đúng khung chờ chọn 1. Góc 1 (CU, 0–5s): đầu ngón tay trái NG chạm nhẹ lên ảnh ông Lâm Bảo Sơn trong hồ sơ, rồi NG ngẩng lên hỏi. Góc 2 (MS, 5–10s): KH nhìn ảnh, gật đầu chậm, nói nhỏ.
-  **Thoại/VO:** NG: “Ông cụ hay săn mã ở căng tin bệnh viện?” KH: “Ông nhắc cô nhiều lắm.” · **Âm:** Lật giấy, nhạc nhẹ.
+  **Thoại/VO:** NG: “Ông cụ này… hay ngồi ở căng tin bệnh viện, đúng không ạ?” KH: “Ông nhắc cô nhiều lắm.” · **Âm:** Lật giấy, nhạc nhẹ.
 * **Shot 2 · Phản ứng · 6s · MCU** · Trong khung: NG + KH. NG ngón cái vuốt phẳng mép ảnh bị cong, mắt long lanh, mỉm cười rất khẽ. KH đứng im lặng bên phải, không nói thêm.
   **Thoại/VO:** (không thoại) · **Âm:** Tiếng quạt trần xa, piano nhẹ.
-* **Shot 3 · Hành động · 7s · MS → CU → MS** · Trong khung: NG + KH. Góc 1 (MS, 0–3s): KH gập hồ sơ P02, ôm trước ngực. Góc 2 (CU, 3–5s): KH đặt chìa khóa P04 từ bìa hồ sơ vào lòng bàn tay phải NG; NG nhét điện thoại P01 vào túi vải P20 rồi quàng lên vai trái, gói mì P03 lộ ở miệng túi. Góc 3 (MS, 5–7s): NG đứng dậy; KH bước về phía cửa bên phải khung. NG khép miệng khi VO.
+* **Shot 3 · Hành động · 7s · MS → CU → MS** · Trong khung: NG + KH. Góc 1 (MS, 0–3s): KH nhấc chìa khóa P04 khỏi bìa hồ sơ, đặt vào lòng bàn tay phải NG. Góc 2 (CU, 3–5s): KH gập hồ sơ P02, ôm trước ngực; NG nhét điện thoại P01 vào túi vải P20 rồi quàng lên vai trái, gói mì P03 lộ ở miệng túi. Góc 3 (MS, 5–7s): NG đứng dậy; KH bước về phía cửa bên phải khung. NG khép miệng khi VO.
   **Thoại/VO:** NG VO: “Mình chỉ ông cách lưu mã thôi mà.” · **Âm:** Sột soạt vải, tiếng kim loại khẽ.
 * **Shot 4 · Hội thoại · 8s · MS → MS** · Trong khung: NG + KH. Góc 1 (MS, 0–5s): NG vừa bước về phía cửa vừa quay sang KH, hỏi. Góc 2 (MS, 5–8s): KH đã đứng sát cửa, nghiêng người nhường lối, gật đầu. Khung cuối: NG đã đứng dậy, chìa khóa P04 trong tay phải, túi vải P20 khoác vai trái (gói mì P03 lộ ở miệng túi), bước về phía cửa bên phải khung; KH đứng sát cửa, hồ sơ P02 đã gập ôm trước ngực, nghiêng người nhường lối.
-  **Thoại/VO:** NG: “Anh Khôi, hôm nào kể tôi nghe thêm về ông nhé?” KH: “Vâng, tôi sẽ kể.” · **Âm:** Dép lê, nhạc nhẹ.
+  **Thoại/VO:** NG: “Anh Khôi, hôm nào kể em nghe thêm nhé?” KH: “Ba tuần nữa, tôi kể.” · **Âm:** Dép lê, nhạc nhẹ.
 
 **Cuối cảnh:** NG đã đứng dậy, chìa khóa P04 trong tay phải, túi vải P20 khoác vai trái (gói mì P03 lộ ở miệng túi), bước về phía cửa bên phải khung; KH đứng sát cửa, hồ sơ P02 đã gập ôm trước ngực, nghiêng người nhường lối.
 
@@ -160,7 +160,7 @@ flowchart TD
 * **Shot 3 · Phản ứng · 6s · MCU** · Trong khung: NG + TH. TH ôm gói mì P03 bằng tay trái, nhìn gói mì rồi nhìn NG, không hỏi gì, vẻ mặt lịch sự pha bối rối. Phía trái khung, NG đã tìm thấy điện thoại P01 và cầm bằng tay trái.
   **Thoại/VO:** (không thoại) · **Âm:** Bao mì sột soạt.
 * **Shot 4 · Thiết lập · 10s · MS** · Trong khung: NG + TH. Máy đẩy chậm vào hai người. NG cúi nhìn thực đơn, ngón cái phải trượt xuống cuối danh sách rồi chững lại; TH đứng chờ, mắt nhìn thẳng. NG khép miệng khi VO. Khung cuối: Khung chờ chọn 2: NG cầm điện thoại P01 tay trái, mắt nhìn thực đơn; TH đứng phải, tay phải cầm máy tính bảng, tay trái ôm gói mì P03 chưa mở.
-  **Thoại/VO:** NG VO: “Hồi trước, một bữa ở đây bằng cả tuần đi chợ của mình.” · **Âm:** Nhạc chờ lựa chọn.
+  **Thoại/VO:** NG VO: “Một bữa ở đây chắc bằng cả tuần đi chợ của mình.” · **Âm:** Nhạc chờ lựa chọn.
 
 **Cuối cảnh:** Khung chờ chọn 2: NG cầm điện thoại P01 tay trái, mắt nhìn thực đơn; TH đứng phải, tay phải cầm máy tính bảng, tay trái ôm gói mì P03 chưa mở.
 
@@ -176,7 +176,7 @@ flowchart TD
 
 * **Shot 1 · Hội thoại · 9s · MS → MCU** · Trong khung: NG + TH. Mở đúng khung chờ chọn 2. Góc 1 (MS, 0–4s): NG nghiêng người nhìn máy tính bảng trong tay TH, ngón trỏ phải lướt qua vài món, mắt nheo như đang nhân chia. Góc 2 (MCU, 4–9s): ngón trỏ chạm vào một món, NG ngẩng lên nói.
   **Thoại/VO:** NG: “Món này. Sang, nhưng không bỏ thừa nhé.” · **Âm:** Tiếng chạm màn hình.
-* **Shot 2 · Phản ứng · 6s · MCU** · Trong khung: TH. TH nhìn món vừa chọn (overlay hậu kỳ), ngón tay phải gõ xác nhận, nhướn một bên mày rất nhẹ, không bình luận.
+* **Shot 2 · Phản ứng · 6s · MCU** · Trong khung: TH. TH nhìn món vừa chọn (overlay hậu kỳ), ngón cái phải gõ xác nhận trên máy tính bảng đang cầm, nhướn một bên mày rất nhẹ, không bình luận.
   **Thoại/VO:** (không thoại) · **Âm:** Ting xác nhận.
 * **Shot 3 · Hành động · 7s · MS → CU → MS** · Trong khung: NG + TH. Góc 1 (MS, 0–3s): TH kẹp máy tính bảng vào nách, tay trái vẫn ôm gói mì P03. Góc 2 (CU, 3–5s): tay phải TH luồn vào túi quần rút điều khiển đèn P14. Góc 3 (MS, 5–7s): TH đứng thẳng, điều khiển trong tay phải; NG hạ mắt khỏi máy tính bảng và bắt đầu ngẩng lên.
   **Thoại/VO:** (không thoại) · **Âm:** Sột soạt vải quần, nhựa lạch cạch.
@@ -192,7 +192,7 @@ flowchart TD
 **Đầu cảnh** (= cuối C07): Khung chờ chọn 2: NG cầm điện thoại P01 tay trái, mắt nhìn thực đơn; TH đứng phải, tay phải cầm máy tính bảng, tay trái ôm gói mì P03 chưa mở.
 
 * **Shot 1 · Hội thoại · 10s · MS → CU** · Trong khung: NG + TH. Mở đúng khung chờ chọn 2. Góc 1 (MS, 0–5s): NG chỉ vào gói mì P03 trong tay TH và nói. Góc 2 (CU, 5–10s): TH nhìn gói mì, ngạc nhiên rồi hỏi lại rất khẽ, như sợ nghe nhầm.
-  **Thoại/VO:** NG: “Tối nay nấu hai gói. Anh ăn cùng không?” TH: “Dạ, tôi được ăn cùng thật ạ?” · **Âm:** Bao mì sột soạt.
+  **Thoại/VO:** NG: “Gói này nấu được hai tô. Anh ăn cùng không?” TH: “Dạ, tôi được ăn cùng thật ạ?” · **Âm:** Bao mì sột soạt.
 * **Shot 2 · Phản ứng · 6s · MCU** · Trong khung: NG + TH. TH cúi nhìn gói mì, nụ cười nhỏ nở dần, gật đầu chậm, siết nhẹ gói mì vào ngực. NG ở trái khung gật đầu đáp lại, cười hiền.
   **Thoại/VO:** (không thoại) · **Âm:** Ambience sảnh, tiếng thở nhẹ.
 * **Shot 3 · Hành động · 7s · MS → CU → MS** · Trong khung: NG + TH. Góc 1 (MS, 0–3s): TH kẹp máy tính bảng vào nách, tay trái vẫn ôm gói mì P03. Góc 2 (CU, 3–5s): tay phải TH rút điều khiển đèn P14 từ túi quần. Góc 3 (MS, 5–7s): TH đứng thẳng, điều khiển trong tay phải; NG ngẩng lên khỏi gói mì. NG khép miệng khi VO.
@@ -249,7 +249,7 @@ flowchart TD
 * **Shot 4 · Hành động · 6s · MS → CU → MS** · Trong khung: NG + TH. Góc 1 (MS, 0–2s): NG gật đầu dứt khoát, bước hai bước sang trái. Góc 2 (CU, 2–4s): bàn tay phải NG giơ lên chạm công tắc tường cạnh cửa. Góc 3 (MS, 4–6s): TH theo sau nửa bước, vẫn ôm gói mì và cầm điều khiển.
   **Thoại/VO:** (không thoại) · **Âm:** Bước chân, kim loại nhẹ.
 * **Shot 5 · Thiết lập · 9s · MS** · Trong khung: NG + TH. Máy đẩy chậm. NG đứng cạnh cửa, tay phải đặt lên công tắc tường, nhìn dãy đèn; TH đứng sau nửa bước. NG khép miệng khi VO. Khung cuối: NG đứng cạnh cửa, tay phải đặt lên công tắc tường; TH theo sau nửa bước, vẫn ôm gói mì và cầm điều khiển.
-  **Thoại/VO:** NG VO: “Ánh sáng thì đẹp. Hóa đơn thì chưa ai nhìn thấy.” · **Âm:** Ambience sảnh.
+  **Thoại/VO:** NG VO: “Đẹp thì đẹp. Nhưng mỗi bóng đèn sáng là một con số đang chạy.” · **Âm:** Ambience sảnh.
 
 **Cuối cảnh:** NG đứng cạnh cửa, tay phải đặt lên công tắc tường; TH theo sau nửa bước, vẫn ôm gói mì và cầm điều khiển.
 
@@ -277,11 +277,11 @@ flowchart TD
 ### Đạo cụ
 
 * **P01 • Điện thoại** — Vỏ xanh bạc hà 15 × 7,2 cm, xước nhẹ. C01: mã “-12.000đ” + đồng hồ 00:10; C02: “Mã đã hết hạn”; C10: “Tự thưởng: 500.000đ/tuần”. Chữ là overlay hậu kỳ. Dùng lại toàn mùa.
-* **P02 • Hồ sơ thừa kế** — Bìa da nâu A4, giấy ngà, kẹp đồng, dấu nổi hư cấu; trang đầu có ảnh chân dung ông Lâm Bảo Sơn (cụ ông 80 tuổi, tóc bạc trắng, sơ mi kẻ ô cũ, cười hiền). Đóng trong tay KH ở C01, mở từ C02 đến giữa C03/C04/C05, gập lại ở H1; không xuất hiện từ C06.
+* **P02 • Hồ sơ thừa kế** — Bìa da nâu A4, giấy ngà, kẹp đồng, dấu nổi hư cấu; trang đầu có ảnh chân dung ông Lâm Bảo Sơn (cụ ông 80 tuổi, tóc bạc trắng, sơ mi kẻ ô cũ, cười hiền). Đóng trong tay KH ở C01, mở từ C02 đến giữa C03/C04/C05, gập lại ở H1; còn trong tay KH ở shot 1 của C06, không xuất hiện từ shot 2.
 * **P03 • Gói mì** — Bao đỏ cam 12 × 16 cm, không thương hiệu, nguyên gói. Lộ ở miệng túi vải C01–C06; từ C07 TH ôm trong tay trái đến hết tập, không mở.
 * **P04 • Chìa khóa biệt thự** — Kim loại bạc dài 7 cm, móc da đen, thẻ ghi “BIỆT THỰ SỐ 9” (correct spelling). Trên bìa hồ sơ ở C02; trong tay phải NG từ H1 đến cuối C06 thì bỏ vào túi vải.
 * **P14 • Điều khiển đèn** — 12 × 4 cm, nhựa trắng, 6 nút xám, không logo. Trong tay phải TH từ H2 đến hết tập; dùng lại ở tập 04.
-* **P20 • Túi vải canvas** — Màu kem 38 × 40 cm, quai dài, hơi sờn; NG mang suốt mùa, khoác vai trái.
+* **P20 • Túi vải canvas** — Màu kem 38 × 40 cm, quai dài, hơi sờn; NG mang suốt mùa; khoác vai trái khi đi, móc lưng ghế hoặc đặt trên ghế khi ngồi.
 
 ### Ghi chú lệch chuẩn
 
