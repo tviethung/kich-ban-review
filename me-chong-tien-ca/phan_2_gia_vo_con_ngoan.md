@@ -94,7 +94,7 @@ Ba cái đầu vẫn chờ. Mira đã quẫy đuôi về phía cổng dòng ch�
 
 Ariel: "Cấm! Ngồi xuống!"
 
-Mira (khựng giữa nước, quay lại): "Chị nói y như cha!"
+Mira (khựng giữa nước, quay lại): "Em nói y như cha!"
 
 Ba đứa cụp đuôi xuống cạnh bàn, nhưng mắt vẫn liếc về phía cổng dòng chảy. Ariel đứng yên, nghe tiếng mình còn vang trong phòng đá.
 
@@ -196,7 +196,7 @@ Lần đầu tiên tấm thẻ có lý do. Giữa chừng, bà Hạnh khựng l�
 
 VO Hạnh: "…Con dâu mình cũng nói y câu này về vụ cho thằng cháu học bơi."
 
-Ariel giơ vỏ sò lên gần miệng. Vua đã triệu Ursula lên cung chiều nay; mụ đang chờ ở tiền sảnh để bị hỏi tội.
+Ariel giơ vỏ sò lên gần miệng. Chiều nay Ursula bị triệu lên cung; giờ mụ đã có mặt ở tiền sảnh để bị hỏi tội.
 
 Ariel: "Cha, mời cả Ursula tới duyệt quy tắc lên bờ."
 
@@ -291,13 +291,13 @@ Ariel (vào vỏ sò): "Cha, xin cha tới cổng dòng chảy ở lớp học."
 → tiếp tục `S07_B`.
 
 ### S07_B · Bối cảnh B03 · NỘI · PHÒNG HỌC SAN HÔ · SÁNG (~38s)
-**Nhân vật:** Ariel, Vua Biển · Mira (sát bên Ariel), Coral, Nacre (nhóm phụ) · **Đạo cụ neo:** vỏ sò P04
+**Nhân vật:** Ariel, Mira (sát bên Ariel) · Vua Biển (khung riêng, cạnh cửa) · Coral, Nacre (nhóm phụ) · **Đạo cụ neo:** vỏ sò P04
 
 Vua vào từ cửa nối B02, đinh ba tay phải. Mira bơi ra trước, chỉ vào vạch đỏ.
 
 Mira: "Cha, chị ấy cứu con!"
 
-Vua nhìn đứa con gái út, rồi nhìn thân xác của đứa con gái khác.
+Vua nhìn Mira, rồi nhìn thân xác của đứa con gái khác.
 
 Vua Biển: "Thế Ariel của ta đâu?"
 
@@ -318,7 +318,7 @@ Ariel: "Cha, con muốn học bài bản trước khi lên bờ."
 
 Đầu bên kia im một lúc lâu. Lần đầu tiên con gái ông xin học thay vì lén đi.
 
-Ariel (hạ giọng, như chợt nhớ): "Còn nữa, cha. Sáng nay con thấy hoa văn tròn dưới sàn điện tắt dần. Nó là gì vậy ạ?"
+Ariel (hạ giọng, như chợt nhớ): "Còn nữa, cha. Sáng nay con chạm vào hoa văn tròn dưới sàn điện, nó ù lên một tiếng rồi tắt dưới tay con. Nó là gì vậy ạ?"
 
 Vua Biển (qua vỏ sò, chậm): "…Hoa văn đó. Chờ ta."
 
@@ -398,9 +398,9 @@ Vua Biển: "Ta nghe."
 ---
 
 ### HỆ THỐNG KẾT CỤC
-* **`END_CAI_TO_CUNG_DIEN` · BITTERSWEET · CẢI TỔ CUNG ĐIỆN** *(chọn 5A · ~38s)*: Vua nhìn tấm thẻ quy tắc trên tay Coral, rồi nhìn con gái. Ông tháo miếng san hô vàng khắc sóng đã đeo ở thắt lưng suốt mười năm, đưa bằng tay trái; Ariel nhận bằng tay phải. Vua Biển: "Từ nay con cố vấn cho ta." Ariel: "Có phụ cấp không?" Vua (sau một nhịp): "…Có. Một bữa tối mỗi tuần, ta ngồi nghe con nói hết." Ursula cuộn tờ hợp đồng đã sửa. Ba chị em xúm quanh tấm bản đồ. Không ai biết người đang cầm thẻ cố vấn là một bà mẹ chồng 53 tuổi. **Đánh đổi:** không ký đổi giọng; đạt ảnh hưởng và an toàn hơn cho chị em, nhưng vẫn ở dưới biển và nhận trách nhiệm cố vấn. Giữ thân phận giả trong nhánh này. **Lớp sự thật:** lệnh cấm tuyệt đối mới là thứ làm hợp đồng xấu sống sót. Trong đầu Hạnh, tiếng hát của Ariel ngân lên rất khẽ: cô bé đang nghe. · chơi lại từ `S04` (gợi ý: "Dạy người khác là một cách; còn một cách để thoát khỏi chỗ này."); hoặc chơi lại từ đầu Phần 1 `S01`.
-* **`END_LO_DIEN` · BITTERSWEET · LỘ DIỆN** *(chọn 5B · ~40s)*: Ariel hạ vỏ sò. Ariel: "Tôi chưa biết đường về. Tôi không hại con ông." Vua hạ đinh ba nhưng không buông. Ông nghĩ tới một cuốn sách trong kho mà ông chưa từng mở ra cho ai xem, nhưng chưa nói ra. Vua Biển: "Ta sẽ giúp tìm. Trước mắt, ở lại và giúp chúng ta." Chuyến đi tới hang tạm hoãn. Mira vẫn bám lấy tay "chị" không buông. Mira (nhỏ): "Chị đừng đi nữa nhé." **Đánh đổi:** được ở lại vì có ích và đã bảo vệ Mira, nhưng không còn lợi thế giấu thân phận; phải hợp tác tìm cách đưa Ariel trở lại. **Lớp sự thật:** Vua nhận ra con gái ông biến mất ngay sau lần ông không chịu nghe. Ở nhánh này cuốn sách cổ vẫn trong kho, cánh cửa về nhà còn để ngỏ cho lần sau. · chơi lại từ `S04` (gợi ý: "Có một lối khác không cần băng qua vạch đỏ."); hoặc chơi lại từ đầu Phần 1 `S01`.
-* **`END_VE_NHA` · TRUE · VỀ NHÀ THEO CÁCH KHÁC** *(chọn 5C, cần `hoa_van_tron` · ~42s)*: Từ trắng mở vào phòng khách. Đồng hồ vẫn chỉ 21:07. Bà Hạnh mở mắt trên sofa, điện thoại vẫn nằm trên đùi, cuộc gọi vẫn treo. VO Hạnh: "Vẫn 21:07. Nó chưa cúp máy." Bà nhấc máy bằng tay phải, giọng mềm hơn hẳn. Hạnh: "A lô… con nói tiếp đi." Con dâu (qua máy, ngập ngừng): "…Con muốn cho cháu học bơi, mẹ ạ. Học để biết tránh chỗ nước xoáy." Hạnh (nhìn tay mình, im một nhịp): "Ừ. Cho nó học. Mẹ đưa đón." Đồng hồ tích tắc chạy tiếp. **Đánh đổi:** Hạnh trở về và để lại sổ tay; mất vai trò có thể xây dựng ở biển, đổi lại cơ hội sửa cách đối xử với gia đình thật. Cơ chế cổng và việc Ariel trở lại là bổ sung sản xuất. **Lớp sự thật:** lớp sâu nhất. Hai câu "nghe con nói đã" được nghe trọn ở cả hai thế giới. · chơi lại từ `S04` (gợi ý: "Mỗi lần ai đó xin được nghe, một cánh cửa hé ra."); hoặc chơi lại từ đầu Phần 1 `S01` (gợi ý: "Nếu bạn chưa chạm hoa văn tròn đang tắt dưới sàn điện, hãy quay lại.").
+* **`END_CAI_TO_CUNG_DIEN` · BITTERSWEET · CẢI TỔ CUNG ĐIỆN** *(chọn 5A · ~38s)*: Mỗi khung tối đa hai người có tên; Ursula đứng khung riêng cạnh cửa. Vua nhìn tấm thẻ quy tắc trên tay Coral, rồi nhìn con gái. Ông tháo miếng san hô vàng khắc sóng đã đeo ở thắt lưng suốt mười năm, đưa bằng tay trái; Ariel nhận bằng tay phải. Vua Biển: "Từ nay con cố vấn cho ta." Ariel: "Có phụ cấp không?" Vua (sau một nhịp): "…Có. Một bữa tối mỗi tuần, ta ngồi nghe con nói hết." Ursula cuộn tờ hợp đồng đã sửa. Ba chị em xúm quanh tấm bản đồ. Không ai biết người đang cầm thẻ cố vấn là một bà mẹ chồng 53 tuổi. **Đánh đổi:** không ký đổi giọng; đạt ảnh hưởng và an toàn hơn cho chị em, nhưng vẫn ở dưới biển và nhận trách nhiệm cố vấn. Giữ thân phận giả trong nhánh này. **Lớp sự thật:** lệnh cấm tuyệt đối mới là thứ làm hợp đồng xấu sống sót. Trong đầu Hạnh, tiếng hát của Ariel ngân lên rất khẽ: cô bé đang nghe. · chơi lại từ `S04` (gợi ý: "Dạy người khác là một cách; còn một cách để thoát khỏi chỗ này."); muốn mở kết True: chơi lại từ đầu Phần 1 `S01` và lặn xuống chạm hoa văn tròn đang tắt.
+* **`END_LO_DIEN` · BITTERSWEET · LỘ DIỆN** *(chọn 5B · ~40s)*: Ariel hạ vỏ sò. Ariel: "Tôi chưa biết đường về. Tôi không hại con ông." Vua hạ đinh ba nhưng không buông. Ông nghĩ tới một cuốn sách trong kho mà ông chưa từng mở ra cho ai xem, nhưng chưa nói ra. Vua Biển: "Ta sẽ giúp tìm. Trước mắt, ở lại và giúp chúng ta." Chuyến đi tới hang tạm hoãn. Mira vẫn bám lấy tay "chị" không buông. Mira (nhỏ): "Chị đừng đi nữa nhé." **Đánh đổi:** được ở lại vì có ích và đã bảo vệ Mira, nhưng không còn lợi thế giấu thân phận; phải hợp tác tìm cách đưa Ariel trở lại. **Lớp sự thật:** Vua nhận ra con gái ông biến mất ngay sau lần ông không chịu nghe. Ở nhánh này cuốn sách cổ vẫn trong kho, cánh cửa về nhà còn để ngỏ cho lần sau. · chơi lại từ `S04` (gợi ý: "Có một lối khác không cần băng qua vạch đỏ."); muốn mở kết True: chơi lại từ đầu Phần 1 `S01` và lặn xuống chạm hoa văn tròn đang tắt.
+* **`END_VE_NHA` · TRUE · VỀ NHÀ THEO CÁCH KHÁC** *(chọn 5C, cần `hoa_van_tron` · ~42s)*: Từ trắng mở vào phòng khách. Đồng hồ vẫn chỉ 21:07. Bà Hạnh mở mắt trên sofa, điện thoại vẫn nằm trên đùi, cuộc gọi vẫn treo. VO Hạnh: "Vẫn 21:07. Nó chưa cúp máy." Bà nhấc máy bằng tay phải, giọng mềm hơn hẳn. Hạnh: "A lô… con nói tiếp đi." Con dâu (qua máy, ngập ngừng): "…Con muốn cho cháu học bơi, mẹ ạ. Học để biết tránh chỗ nước xoáy." Hạnh (nhìn tay mình, im một nhịp): "Ừ. Cho nó học. Mẹ đưa đón." Đồng hồ tích tắc chạy tiếp. **Đánh đổi:** Hạnh trở về và để lại sổ tay; mất vai trò có thể xây dựng ở biển, đổi lại cơ hội sửa cách đối xử với gia đình thật. Cơ chế cổng và việc Ariel trở lại là bổ sung sản xuất. **Lớp sự thật:** lớp sâu nhất. Hai câu "nghe con nói đã" được nghe trọn ở cả hai thế giới. · chơi lại từ `S04` (gợi ý: "Mỗi lần ai đó xin được nghe, một cánh cửa hé ra."); hoặc chơi lại từ đầu Phần 1 `S01`.
 
 ---
 

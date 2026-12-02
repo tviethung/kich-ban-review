@@ -184,7 +184,7 @@ Vua Biển: "Con còn dám nhắc đến mụ."
 
 Vua Biển: "Mười năm trước, một tiên cá ký mẫu khế ước cũ của mụ. Điều khoản mập mờ, và con bé mất giọng. Từ đó ta cấm hết, không giao kèo nào với mụ, không trừ cái nào."
 
-VO Hạnh: "Cấm hết. Không dạy, không giải thích. Cái lệnh cấm này giấu nhiều hơn dạy."
+VO Hạnh: "Cấm hết, không trừ cái nào. Cái lệnh này giấu nhiều hơn che chở."
 
 Vua quay đi nửa người như cũ. Ariel giữ vỏ sò trong tay trái, im lặng.
 

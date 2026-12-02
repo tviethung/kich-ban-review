@@ -45,15 +45,15 @@ flowchart TD
 ### S01 · Bối cảnh B02 · NỘI · ĐIỆN SAN HÔ · SÁNG (MỞ ĐẦU PHẦN 3) (~34s)
 **Nhân vật:** Ariel, Vua Biển · ba chị em (nhóm vai phụ, ló ở lối phải) · **Đạo cụ neo:** vỏ sò, đinh ba
 
-Nối từ cảnh trước: Vua vừa quay đi nửa người, dặn quân chuyện gọi Ursula lên hỏi tội; Ariel giữ vỏ sò bên tay trái, lược xà cừ cài thắt lưng phải; hoa văn tròn dưới sàn đá ngọc lam đã tắt. Ở lối phải, Nacre còn đang huých Mira.
+Nối từ cảnh trước: Vua vừa quay đi nửa người, dặn quân chuyện gọi Ursula lên hỏi tội; Ariel giữ vỏ sò bên tay trái, lược xà cừ cài thắt lưng phải; hoa văn tròn dưới sàn đá ngọc lam đã tắt. Ở lối phải, Nacre còn đang ngó ra.
 
-VO Hạnh: "Giả vờ mệt lắm. Nói thẳng một lần cho xong."
+VO Hạnh: "Vòng vo mệt lắm. Nói thẳng một lần cho xong."
 
 Ariel đặt tay phải lên ngực, nói như mở đầu một cuộc họp gia đình.
 
 Ariel: "Con không phải Ariel thật. Con là mẹ chồng từ thế giới khác."
 
-Âm nhạc tắt phụt. Vua quay phắt lại, nắm chặt đinh ba; mắt mở lớn, nhưng không tiến tới.
+Tiếng nước ngưng một nhịp. Vua quay phắt lại, nắm chặt đinh ba; mắt mở lớn, nhưng không tiến tới.
 
 Vua Biển: "Con… con nói gì?"
 
@@ -125,7 +125,7 @@ Ariel: "Một nàng tiên cá đổi giọng lấy chân. Cho ba ngày. Phải �
 
 Ariel: "Nếu con là Ariel thật, mai con sẽ ký đúng cái giấy đó. Vì một thằng con trai con chưa nói với nó câu nào."
 
-Mặt Vua tái đi. Đó đúng là các điều khoản trong mẫu khế ước cũ mà ông đã cấm và giữ kín suốt mười năm.
+Mặt Vua tái đi. Đó đúng từng điều khoản trong mẫu khế ước cũ, những chi tiết mười năm nay ông chưa kể đủ với ai.
 
 VO Hạnh: "Tái mặt rồi. Vậy là đúng tờ giấy ông đã giấu."
 
@@ -196,7 +196,7 @@ Ariel cài thẻ cố vấn vào thắt lưng, nhấc vỏ sò khỏi mặt bàn
 → tiếp tục `S08_A`.
 
 ### S08_A · Bối cảnh B03 → B05 · NỘI → NGOẠI · PHÒNG HỌC → VỊNH CÁT · SÁNG (~38s)
-**Nhân vật:** Ariel, Vua Biển · ba chị em (theo sau, vai phụ) · **Đạo cụ neo:** vỏ sò, bản đồ tuyến an toàn
+**Nhân vật:** Ariel, Vua Biển · ba chị em (theo sau, vai phụ) · Hoàng tử (cuối cảnh, khung riêng trên bậc đá) · **Đạo cụ neo:** vỏ sò, bản đồ tuyến an toàn
 
 Ariel cầm vỏ sò gọi về trạm cứu hộ trên vịnh, mời người phụ trách trạm ra gặp.
 
@@ -314,7 +314,7 @@ VO Hạnh: "Thằng hoàng tử đó, nhìn một cái là biết. Đi nhanh v�
 
 Vua Biển: "Ariel! Khoan đã!"
 
-Ông gọi với theo, đúng như đêm qua con gái ông gọi với theo ông. Lần này người không nghe là bà Hạnh.
+Ông gọi với theo, giọng vỡ ra như người bị bỏ lại giữa câu. Lần này người không nghe là bà Hạnh.
 
 Ariel bơi theo dải sáng. Thân Ariel bơi rất khỏe, nhưng gần bờ nước đang lên. Một con sóng dồn cô dạt vào đá cứu hộ.
 
@@ -363,9 +363,9 @@ Ariel gật nhưng không đi theo anh. Cô giơ vỏ sò lên; mặt lõm phát
 ---
 
 ### HỆ THỐNG KẾT CỤC
-* **`END_CO_VAN_TOI_CAO` · TRUE · CỐ VẤN TỐI CAO** *(chọn 7A, cần cờ GHẾ CỐ VẤN, mang từ Phần 1; ~38s)*: Trên bậc đá trạm cứu hộ, hoàng tử đứng thẳng lại, bàn tay vẫn chưa chạm vào sợi dây phao buộc chặt. Hoàng tử: "Thần… sẽ học." Ariel, thẻ cố vấn cài ở thắt lưng, vỏ sò trong tay trái: "Tốt. Mai kiểm tra lại." Vua Biển nhìn con gái rồi gật đầu: "Mai ta cũng tới nghe." Ba chị em đứng sau lưng họ ở mép nước, lần đầu được nhìn bờ biển mà không phải núp. **Đánh đổi:** Được Vua tin và giao quyền; phải chịu trách nhiệm đào tạo và giám sát, không biến quyền lực thành áp đặt. **Lớp sự thật:** Vua tin vì được quyền dừng, không phải vì bị cãi thắng. Hạnh nhận ra đó cũng là thứ con dâu bà chưa bao giờ được trao. · chơi lại từ `S05` (gợi ý: "Xin một buổi học thử, đừng xin quyền; người ta tin khi được quyền dừng."); chưa có cờ thì chơi lại từ đầu Phần 1 `S01` (hỏi miếng san hô vàng trước).
-* **`END_LEN_BO_24_GIO` · BITTERSWEET · BỊ ĐƯA ĐẾN PHÙ THỦY** *(chọn 7B; ~38s)*: Ánh phép mở ra ở vùng nước ngang mắt cá của vịnh. Lớp sáng tan đi: Ariel có hai chân, mặc tunic xanh bạc và legging lam nhạt, lược vẫn cài ở đai eo. Cô đặt từng bàn chân lên cát ướt, loạng choạng như người lớn tuổi vừa xuống xe đường dài, rồi đứng vững và giơ vỏ sò. Ariel (giọng trong): "Giữ nguyên giọng, giảm ba mươi phần trăm. Quá lời!" Vua Biển (qua vỏ sò, nghẹn giọng): "…Hai mươi bốn giờ. Báo ta mỗi canh giờ." Ariel: "Con biết. Đi đâu báo nhà." **Đánh đổi:** Có quyền lên bờ tạm thời, giọng đầy đủ, giảm đúng 30% phí; đánh đổi 7 viên ngọc do Vua chi trả và thời hạn 24 giờ. Chân sẽ tự trở lại đuôi khi hết hạn hoặc chủ động xuống nước sâu (ngoài thời lượng kết thúc). **Lớp sự thật:** lần đầu Vua cho phép thay vì cấm, kèm giới hạn và báo cáo. Đó cũng chính là thứ con dâu Hạnh xin cho đứa cháu. · chơi lại từ `S05` (gợi ý: "Cho phép có giới hạn an toàn hơn cấm; mặc cả cho ra bảy viên."); hoặc chơi lại từ đầu Phần 1 `S01`.
-* **`END_HOANG_TU_BI_DAY` · BITTERSWEET · HOÀNG TỬ BỊ DẠY** *(chọn 7C; ~36s)*: Trên cát vịnh, hoàng tử cúi xuống đặt vòng phao đã tháo dây cạnh bậc đá, lần đầu thấy nó là việc của mình. Từ vỏ sò trong tay Ariel, giọng Vua vừa giận vừa sợ vọng ra. Vua Biển (qua vỏ sò): "Con đi mà không báo một câu!" Bà Hạnh định cãi theo thói quen, rồi thôi. VO Hạnh: "Bỏ đi không báo. Đúng cái mình vẫn trách người khác." Ariel: "Con sai. Lẽ ra con phải báo trước." Ariel: "Thế mới được. Cha, con ổn!" **Đánh đổi:** Kiểm tra được tính thiếu sót của chàng, khiến phía trên cạn phải xem lại quy trình cứu hộ; phải thừa nhận mình cũng đã liều khi bơi ra ngoài không báo trước. **Lớp sự thật:** bà Hạnh vừa làm đúng điều bà trách người khác. Không nghe, bỏ đi, liều, và chỉ thoát vì một trạm cứu hộ chưa ai tập. Lần này bà nhận lỗi. · chơi lại từ `S05` (gợi ý: "Muốn dạy người khác báo trước thì mình báo trước đã."); hoặc chơi lại từ đầu Phần 1 `S01`.
+* **`END_CO_VAN_TOI_CAO` · TRUE · CỐ VẤN TỐI CAO** *(chọn 7A, cần cờ GHẾ CỐ VẤN, mang từ Phần 1; ~38s)*: Mỗi khung tối đa hai người có tên; Vua chờ ở khung riêng dưới mép nước. Trên bậc đá trạm cứu hộ, hoàng tử đứng thẳng lại, bàn tay vẫn chưa chạm vào sợi dây phao buộc chặt. Hoàng tử: "Thần… sẽ học." Ariel, thẻ cố vấn cài ở thắt lưng, vỏ sò trong tay trái: "Tốt. Mai kiểm tra lại." Vua Biển nhìn con gái rồi gật đầu: "Mai ta cũng tới nghe." Ba chị em đứng sau lưng họ ở mép nước, lần đầu được nhìn bờ biển mà không phải núp. **Đánh đổi:** Được Vua tin và giao quyền; phải chịu trách nhiệm đào tạo và giám sát, không biến quyền lực thành áp đặt. **Lớp sự thật:** Vua tin vì được quyền dừng, không phải vì bị cãi thắng. Hạnh nhận ra đó cũng là thứ con dâu bà chưa bao giờ được trao. · chơi lại từ `S05` (gợi ý: "Xin một buổi học thử, đừng xin quyền; người ta tin khi được quyền dừng."); hoặc chơi lại từ đầu Phần 1 `S01`.
+* **`END_LEN_BO_24_GIO` · BITTERSWEET · BỊ ĐƯA ĐẾN PHÙ THỦY** *(chọn 7B; ~38s)*: Ánh phép mở ra ở vùng nước ngang mắt cá của vịnh. Lớp sáng tan đi: Ariel có hai chân, mặc tunic xanh bạc và legging lam nhạt, lược vẫn cài ở đai eo. Cô đặt từng bàn chân lên cát ướt, loạng choạng như người lớn tuổi vừa xuống xe đường dài, rồi đứng vững và giơ vỏ sò. Ariel (giọng trong): "Giữ nguyên giọng, giảm ba mươi phần trăm. Quá lời!" Vua Biển (qua vỏ sò, nghẹn giọng): "…Hai mươi bốn giờ. Báo ta mỗi canh giờ." Ariel: "Con biết. Đi đâu báo nhà." **Đánh đổi:** Có quyền lên bờ tạm thời, giọng đầy đủ, giảm đúng 30% phí; đánh đổi 7 viên ngọc do Vua chi trả và thời hạn 24 giờ. Chân sẽ tự trở lại đuôi khi hết hạn hoặc chủ động xuống nước sâu (ngoài thời lượng kết thúc). **Lớp sự thật:** lần đầu Vua cho phép thay vì cấm, kèm giới hạn và báo cáo. Đó cũng chính là thứ con dâu Hạnh xin cho đứa cháu. · chơi lại từ `S05` (gợi ý: "Cho phép có giới hạn an toàn hơn cấm; mặc cả cho ra bảy viên."); muốn mở kết True: chơi lại từ đầu Phần 1 `S01` và hỏi Vua về miếng san hô vàng.
+* **`END_HOANG_TU_BI_DAY` · BITTERSWEET · HOÀNG TỬ BỊ DẠY** *(chọn 7C; ~36s)*: Trên cát vịnh, hoàng tử cúi xuống đặt vòng phao đã tháo dây cạnh bậc đá, lần đầu thấy nó là việc của mình. Từ vỏ sò trong tay Ariel, giọng Vua vừa giận vừa sợ vọng ra. Vua Biển (qua vỏ sò): "Con đi mà không báo một câu!" Bà Hạnh định cãi theo thói quen, rồi thôi. VO Hạnh: "Bỏ đi không báo. Đúng cái mình vẫn trách người khác." Ariel: "Con sai. Lẽ ra con phải báo trước." Ariel: "Thế mới được. Cha, con ổn!" **Đánh đổi:** Kiểm tra được tính thiếu sót của chàng, khiến phía trên cạn phải xem lại quy trình cứu hộ; phải thừa nhận mình cũng đã liều khi bơi ra ngoài không báo trước. **Lớp sự thật:** bà Hạnh vừa làm đúng điều bà trách người khác. Không nghe, bỏ đi, liều, và chỉ thoát vì một trạm cứu hộ chưa ai tập. Lần này bà nhận lỗi. · chơi lại từ `S05` (gợi ý: "Muốn dạy người khác báo trước thì mình báo trước đã."); muốn mở kết True: chơi lại từ đầu Phần 1 `S01` và hỏi Vua về miếng san hô vàng.
 
 ---
 

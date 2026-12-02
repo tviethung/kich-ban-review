@@ -10,7 +10,7 @@
 | Bối cảnh chính | B02 điện san hô (chỉ đầu `S01`) · B04 hang Phù thủy biển (hầu hết phần) · B05 vịnh cát và trạm cứu hộ (chỉ nhánh 9B) |
 | Nhân vật | Ariel (thân tiên cá 16 tuổi, ý thức bà Hạnh; VO là giọng Hạnh) · Ursula (phù thủy biển) · Vua Biển (cuối nhánh 9A; giọng qua vỏ sò ở `S02_A`) · Hoàng tử (nhánh 9B; giọng qua vỏ sò ở kết 9C) · ba chị em Coral / Nacre / Mira (nhóm vai phụ, `S01` và kết 9B) — chi tiết ở nguồn thiết lập gốc |
 | Cờ là gì? | Một ghi nhớ đúng/sai, không phải điểm số: ở ngưỡng hang bạn có thì thầm báo Vua qua vỏ sò hay không. Nếu có, lúc cãi nhau với Ursula bạn có thể trông vào việc Vua đã nhận tin và tới |
-| Cờ | `da_bao_nha=true`: đặt ở **8A**, đọc ở **9A** — gợi ý khóa: "Vua không biết bạn ở đây: bạn đã không báo nhà." / "The king doesn't know where you are. You never told him." (9B và 9C luôn mở) |
+| Cờ | `da_bao_nha=true`: đặt ở **8A**, đọc ở **9A** — gợi ý khóa: "Vua không biết bạn đang ở hang: bạn đã không báo nhà." / "The king doesn't know you're in the cave. You never told him." (9B và 9C luôn mở) |
 | Kết cục | `END_PHA_GAME` (True, chọn 9A, cần `da_bao_nha`) · `END_LEN_BO_CACH_RIENG` (Bittersweet, chọn 9B) · `END_PHU_THUY_MOI` (Twist, chọn 9C) |
 
 ### Sơ đồ phân nhánh
@@ -49,7 +49,7 @@ Ariel nhấc vỏ sò (tay trái) lên ngang ngực, lùi một nhịp bơi rồ
 
 Ariel: "Con đi hỏi giá một chút!"
 
-Vua chưa kịp ngăn. Ông đứng giữa điện với câu nói dở dang, như con gái ông đêm qua. Ba chị em ở lối phải nhìn theo.
+Vua chưa kịp ngăn. Ông đứng giữa điện với câu nói dở dang, chưa kịp hỏi con đi đâu. Ba chị em ở lối phải nhìn theo.
 
 VO Hạnh: "Người ta đi mua đồ còn hỏi giá trước. Cái gì mình cũng phải hỏi trước."
 
@@ -151,7 +151,7 @@ Ariel đặt bút cạnh mép phải tờ giấy, tay phải trống. Cô như�
 Ariel: "Vậy mình sửa giá. Không thì tôi đi."
 
 **[LỰA CHỌN 9 — Không ký, ký bản sửa, hay đổi giá?]**
-* **9A (Không ký nếu điều khoản không được sửa có lợi)** → `S06_A` · *cần* `da_bao_nha` (đi 8A) — gợi ý khóa: "Vua không biết bạn ở đây: bạn đã không báo nhà." / "The king doesn't know where you are. You never told him.": Ariel đẩy hợp đồng trả lại, Ursula câu giờ, Vua tới vì đã nhận tin. Ngắn hạn: giữ giọng, đuôi và quyền từ chối. Dài hạn: mâu thuẫn với Ursula; phải đứng ra giải quyết tranh chấp.
+* **9A (Không ký nếu điều khoản không được sửa có lợi)** → `S06_A` · *cần* `da_bao_nha` (đi 8A) — gợi ý khóa: "Vua không biết bạn đang ở hang: bạn đã không báo nhà." / "The king doesn't know you're in the cave. You never told him.": Ariel đẩy hợp đồng trả lại, Ursula câu giờ, Vua tới vì đã nhận tin. Ngắn hạn: giữ giọng, đuôi và quyền từ chối. Dài hạn: mâu thuẫn với Ursula; phải đứng ra giải quyết tranh chấp.
 * **9B (Ký bản sửa, chỉ nhượng một phần giọng)** → `S06_B`: lấy chân 24 giờ, không hôn, không bọt; giọng khàn tạm. Ngắn hạn: có chân tạm, nói được nhưng khàn. Dài hạn: chịu phí giọng tạm thời, mất thời gian thử nghiệm và phải trở lại biển.
 * **9C (Đề nghị đổi bằng thứ khác ngoài giọng)** → `S06_C`: trả bằng công tư vấn. Ngắn hạn: tìm cơ chế trao đổi mới. Dài hạn: có thể nhận quyền lực ngoài dự kiến, đồng thời gánh nghĩa vụ phép thuật.
 
@@ -168,7 +168,9 @@ Ursula: "Giá còn lên nữa đấy, cô bé. Tờ giấy này ta giữ mười
 
 VO Hạnh: "Càng kể lể càng chứng tỏ bà ta sợ. Cứ đứng im."
 
-Đúng lúc ấy Vua bơi vào từ ngưỡng trái, đinh ba thẳng trong tay phải. Ông đã nhận tin từ vỏ sò.
+Ariel (khẽ, vào vỏ sò): "Cha. Bây giờ."
+
+Đúng lúc ấy Vua bơi vào từ ngưỡng trái, đinh ba thẳng trong tay phải. Ông đã trên đường tới từ lúc nhận tin ở ngưỡng hang.
 
 Ursula: "Ngươi gọi cả vua tới?"
 
@@ -240,6 +242,8 @@ Tiếng chime vang. Dấu khế ước bắt đầu sáng tím; phần giọng k
 
 Ursula: "Cổng chỉ đưa cô tới nước nông. Hết hạn thì tự xuống nước mà về."
 
+Vỏ sò ở góc bàn vẫn im; giao kèo chốt xong trước khi có ai kịp tới.
+
 Ariel lấy vỏ sò bằng tay trái, bơi vào vòng phép Ursula vừa mở.
 
 Ariel (khàn): "Ơ, giọng như vừa họp ba tiếng."
@@ -298,7 +302,7 @@ Hoàng tử không đuổi theo. Ariel nổi gần đá cứu hộ, đuôi ngậ
 ### S06_C · Bối cảnh B04 · NỘI · HANG PHÙ THỦY BIỂN · SÁNG (~30s)
 **Nhân vật:** Ariel, Ursula · **Đạo cụ neo:** dấu khế ước P12 · hợp đồng P03
 
-Ariel đặt tay phải lên mép hợp đồng, đưa ra một mức giá khác hẳn: không trả bằng giọng, không trả bằng ngọc.
+Ariel đặt tay phải lên mép hợp đồng, đưa ra một mức giá khác hẳn: không trả bằng giọng, không trả bằng ngọc. Vỏ sò ở góc bàn vẫn im; chưa ai tới.
 
 Ariel: "Bà cần người sửa hợp đồng chứ gì? Tôi đổi bằng công tư vấn."
 
@@ -343,9 +347,9 @@ Ursula lùi về ghế đá sau bàn và ngồi xuống, mệt nhưng tỉnh. B�
 ---
 
 ### HỆ THỐNG KẾT CỤC
-* **`END_PHA_GAME` · TRUE · PHÁ GAME HOÀN TOÀN** *(chọn 9A, cần cờ `da_bao_nha`: đi 8A)*: Vua tháo thẻ cố vấn ở thắt lưng, đưa bằng tay trái. Ariel nhận bằng tay phải. Ursula dùng xúc tu cuộn P03 lại, chấp nhận trình hợp đồng mới. Vua Biển: "Con làm trung gian." Ariel: "Nhận. Nhưng hai người phải nghe nhau trước, nghe tôi sau." Ursula: "Nhớ tính phí tư vấn!" VO Hạnh: "Đứng giữa. Nghe cả hai. Khó hơn nhiều so với đứng một phía hét sang." **Đánh đổi:** Không mất giọng, có quyền trung gian; đánh đổi bằng việc phải chịu trách nhiệm cân bằng hai bên và giám sát quy định lâu dài. **Lớp sự thật:** cái cổ tích bị "phá" chính là thói quen đứng ở một phía rồi hét sang phía kia. Từ giờ bà Hạnh phải đứng giữa và nghe cả hai. · chơi lại từ `S01` (gợi ý: "Nói cho ai đó biết bạn đang ở đâu trước khi vào hang."); hoặc chơi lại từ đầu Phần 1 `S01`.
-* **`END_LEN_BO_CACH_RIENG` · BITTERSWEET · LÊN BỜ THEO CÁCH CỦA MÌNH** *(chọn 9B)*: Ariel giơ vỏ sò gọi về phía cung điện. Ba chị em bơi tới từ phía nước, xếp thành nửa vòng an toàn theo hiệu tay của cô. Coral: "Em lên đó nói chuyện với cậu ta, rồi bỏ về luôn à?" Mira: "Anh ấy ga-lăng thế mà!" Ariel giơ tay phải chỉ về phía bờ, mở buổi học đầu tiên ngay giữa vịnh. Ariel: "Bài một: không đánh đổi bản thân để lấy một người chưa hiểu mình." VO ký ức Ariel (rất khẽ): "…Ừ." **Đánh đổi:** Được thử chân và giữ phần lớn giọng, nhận ra hoàng tử không phù hợp; đánh đổi thời gian, giọng khàn trong lúc thử. Chủ động kết thúc khế ước để về biển và mở lớp. **Lớp sự thật:** Ariel đang ngủ đã nghe trọn buổi thử. Lần đầu cô bé đồng ý với người lớn, vì được thấy tận mắt chứ không phải vì bị cấm. · chơi lại từ `S05` (gợi ý: "Muốn biết chân có đáng không, hãy thử trả giá rồi tự đi kiểm tra."); hoặc chơi lại từ đầu Phần 1 `S01`.
-* **`END_PHU_THUY_MOI` · TWIST · TRỞ THÀNH PHÙ THỦY MỚI** *(chọn 9C)*: Vỏ sò trên góc bàn sáng lên: có tiếng gọi từ trạm cứu hộ trên bờ. Ariel cầm vỏ sò bằng tay trái. Hoàng tử (qua vỏ sò): "Cho ta xin bí quyết yêu đương?" Ariel: "Về học kỹ năng sống trước!" Vỏ sò tắt. Ursula (mệt, khóe môi nhếch lên): "Khách đầu tiên của cô đấy, phù thủy nhỏ." Ariel nhìn dấu tím trên cổ tay. VO Hạnh: "Ở biển này, từ nay cái gì cũng có điều khoản hoàn trả." **Đánh đổi:** Nhận quyền lực sửa khế ước, nhưng kèm nghĩa vụ kiểm duyệt và trách nhiệm lâu dài; Ursula yếu đi chứ không biến mất. **Lớp sự thật:** người cả đời thích đặt luật cho người khác giờ bị buộc phải đặt luật công bằng. Quyền đến kèm nghĩa vụ nghe từng người tới xin. · chơi lại từ `S05` (gợi ý: "Dấu phép chỉ sáng với người dám chỉ ra lỗi trong hợp đồng."); hoặc chơi lại từ đầu Phần 1 `S01`.
+* **`END_PHA_GAME` · TRUE · PHÁ GAME HOÀN TOÀN** *(chọn 9A, cần cờ `da_bao_nha`: đi 8A; ~32s)*: Mỗi khung tối đa hai người có tên; Ursula ở khung riêng sau bàn đá. Vua tháo miếng san hô vàng khắc sóng ở thắt lưng, thẻ cố vấn dự phòng ông giữ mười năm chưa trao ai, đưa bằng tay trái. Ariel nhận bằng tay phải. Ursula dùng xúc tu cuộn P03 lại, chấp nhận trình hợp đồng mới. Vua Biển: "Con làm trung gian." Ariel: "Nhận. Nhưng hai người phải nghe nhau trước, nghe tôi sau." Ursula: "Nhớ tính phí tư vấn!" VO Hạnh: "Đứng giữa. Nghe cả hai. Khó hơn nhiều so với đứng một phía hét sang." **Đánh đổi:** Không mất giọng, có quyền trung gian; đánh đổi bằng việc phải chịu trách nhiệm cân bằng hai bên và giám sát quy định lâu dài. **Lớp sự thật:** cái cổ tích bị "phá" chính là thói quen đứng ở một phía rồi hét sang phía kia. Từ giờ bà Hạnh phải đứng giữa và nghe cả hai. · chơi lại từ `S01` (gợi ý: "Nói cho ai đó biết bạn đang ở đâu trước khi vào hang."); hoặc chơi lại từ đầu Phần 1 `S01`.
+* **`END_LEN_BO_CACH_RIENG` · BITTERSWEET · LÊN BỜ THEO CÁCH CỦA MÌNH** *(chọn 9B; ~40s)*: Ariel giơ vỏ sò gọi về phía cung điện. Ba chị em bơi tới từ phía nước, xếp thành nửa vòng an toàn theo hiệu tay của cô. Coral: "Em lên đó nói chuyện với cậu ta, rồi bỏ về luôn à?" Mira: "Anh ấy ga-lăng thế mà!" Ariel giơ tay phải chỉ về phía bờ, mở buổi học đầu tiên ngay giữa vịnh. Ariel: "Bài một: không đánh đổi bản thân để lấy một người chưa hiểu mình." VO ký ức Ariel (rất khẽ): "…Ừ." **Đánh đổi:** Được thử chân và giữ phần lớn giọng, nhận ra hoàng tử không phù hợp; đánh đổi thời gian, giọng khàn trong lúc thử. Chủ động kết thúc khế ước để về biển và mở lớp. **Lớp sự thật:** Ariel đang ngủ đã nghe trọn buổi thử. Lần đầu cô bé đồng ý với người lớn, vì được thấy tận mắt chứ không phải vì bị cấm. · chơi lại từ `S05` (gợi ý: "Muốn biết chân có đáng không, hãy thử trả giá rồi tự đi kiểm tra."); muốn mở kết True: chơi lại từ `S01` của phần này và báo nhà ở ngưỡng hang; hoặc chơi lại từ đầu Phần 1 `S01`.
+* **`END_PHU_THUY_MOI` · TWIST · TRỞ THÀNH PHÙ THỦY MỚI** *(chọn 9C; ~34s)*: Vỏ sò trên góc bàn sáng lên: có tiếng gọi từ trạm cứu hộ trên bờ. Ariel cầm vỏ sò bằng tay trái. Hoàng tử (qua vỏ sò): "Cho ta xin bí quyết yêu đương?" Ariel: "Về học kỹ năng sống trước!" Vỏ sò tắt. Ursula (mệt, khóe môi nhếch lên): "Khách đầu tiên của cô đấy, phù thủy nhỏ." Ariel nhìn dấu tím trên cổ tay. VO Hạnh: "Ở biển này, từ nay cái gì cũng có điều khoản hoàn trả." **Đánh đổi:** Nhận quyền lực sửa khế ước, nhưng kèm nghĩa vụ kiểm duyệt và trách nhiệm lâu dài; Ursula yếu đi chứ không biến mất. **Lớp sự thật:** người cả đời thích đặt luật cho người khác giờ bị buộc phải đặt luật công bằng. Quyền đến kèm nghĩa vụ nghe từng người tới xin. · chơi lại từ `S05` (gợi ý: "Dấu phép chỉ sáng với người dám chỉ ra lỗi trong hợp đồng."); muốn mở kết True: chơi lại từ `S01` của phần này và báo nhà ở ngưỡng hang; hoặc chơi lại từ đầu Phần 1 `S01`.
 
 ---
 

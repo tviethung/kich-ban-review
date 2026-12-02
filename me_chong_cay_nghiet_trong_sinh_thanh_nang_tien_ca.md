@@ -1,6 +1,6 @@
 # SERIES KỊCH BẢN PHÂN NHÁNH — MẸ CHỒNG CAY NGHIỆT TRỌNG SINH THÀNH NÀNG TIÊN CÁ (4 PHẦN)
 
-> Nguồn: `C:\Users\dan-ryu\kich_ban_ai_ma\Mẹ chồng cay nghiệt trọng sinh thành nàng tiên cá\Me_Chong_Tien_Ca_Cot_Truyen_Day_Du.docx` (17 hậu kỳ HK01–HK17, 9 kết, 14:00–15:30 mỗi lượt; phát triển từ `Mẹ chồng cay nghiệt trọng sinh thành nàng tiên cá.docx`). Bản này viết lại theo chuẩn Mức 1 (`MAU_PHAC_THAO.md`): mỗi cảnh nguồn chia thành các node ~28–45s, thêm 6 lựa chọn và 3 cờ, chia 4 phần (mỗi phần ≤ 20 hậu kỳ, 1 phần ≈ 1 tập game). Giữ nguyên thoại, 3 lựa chọn mở đầu, 9 lựa chọn cuối nhánh và 9 kết của nguồn. Mọi thay đổi ghi ở mục Ghi chú lệch chuẩn.
+> Nguồn: `C:\Users\dan-ryu\kich_ban_ai_ma\Mẹ chồng cay nghiệt trọng sinh thành nàng tiên cá\Me_Chong_Tien_Ca_Cot_Truyen_Day_Du.docx` (17 hậu kỳ HK01–HK17, 9 kết, 14:00–15:30 mỗi lượt; phát triển từ `Mẹ chồng cay nghiệt trọng sinh thành nàng tiên cá.docx`). Bản này viết lại theo chuẩn Mức 1 (`MAU_PHAC_THAO.md`): mỗi cảnh nguồn chia thành các node ~28–45s, thêm 5 lựa chọn và 3 cờ, chia 4 phần (mỗi phần ≤ 20 hậu kỳ, 1 phần ≈ 1 tập game). Giữ nguyên thoại, 3 lựa chọn mở đầu, 9 lựa chọn cuối nhánh và 9 kết của nguồn. Mọi thay đổi ghi ở mục Ghi chú lệch chuẩn.
 
 **Cấu trúc 4 phần (mỗi phần tối đa 20 hậu kỳ):** Phần 1 là phần chung, kết ở lựa chọn 3 (ba lối đi):
 * **[Phần 1: Cuộc gọi lúc 21:07](me-chong-tien-ca/phan_1_cuoc_goi_luc_21h07.md)** (chung, HK01–HK02, 9 hậu kỳ, 3 lựa chọn, đặt cờ HOA VĂN TRÒN hoặc GHẾ CỐ VẤN).
@@ -19,7 +19,7 @@ Một lượt chơi = Phần 1 + đúng một phần nhánh. Nút "Chơi lại t
 | Bối cảnh chính | B01 Phòng khách hiện đại (21:07) · B02 Điện san hô (hoa văn tròn trên sàn) · B03 Phòng học san hô · B04 Hang Phù thủy biển · B05 Vịnh cát và trạm cứu hộ. Mỗi phần dùng 2–4 bối cảnh (ghi ở thẻ phần) |
 | Nhân vật | `hanh` Bà Hạnh (53, chỉ ở B01) / `ariel` Ariel (16, thân xác người chơi, ý thức bà Hạnh) · `vua_bien` Vua Biển · `ursula` Ursula · `hoang_tu` Hoàng tử · `coral` / `nacre` / `mira` ba chị em tiên cá (vai nhóm) · con dâu (chỉ có giọng qua điện thoại). Tạo hình khóa ở Phụ lục sản xuất |
 | Cờ là gì? | Cờ là điều bà Hạnh đã để ý hoặc đã làm; game tự nhớ, không hiện thanh điểm. **HOA VĂN TRÒN** (`hoa_van_tron`): bà đã sờ vòng hoa văn đang tắt dưới sàn điện lúc vừa tới, nên về sau nhận ra trang cổng trong sách cổ. **GHẾ CỐ VẤN** (`ghe_co_van`): bà đã hỏi miếng san hô vàng ở thắt lưng Vua và biết ghế cố vấn bỏ trống mười năm. **ĐÃ BÁO NHÀ** (`da_bao_nha`): tới ngưỡng hang, bà báo Vua qua vỏ sò nên Vua biết mà tới |
-| Cờ | `hoa_van_tron=true`: đặt ở Phần 1 **1B**, đọc ở Phần 2 **5C**. Gợi ý khóa: "Bạn chưa để ý hoa văn tròn dưới sàn điện." / "You never noticed the circle on the palace floor." · `ghe_co_van=true`: đặt ở Phần 1 **2A**, đọc ở Phần 3 **7A**. Gợi ý khóa: "Bạn chưa biết ghế cố vấn của Vua bỏ trống mười năm." / "You don't know the king's adviser seat has been empty for ten years." · `da_bao_nha=true`: đặt ở Phần 4 **8A**, đọc ở **9A**. Gợi ý khóa: "Vua không biết bạn ở đây: bạn đã không báo nhà." / "The king doesn't know where you are. You never told him." |
+| Cờ | `hoa_van_tron=true`: đặt ở Phần 1 **1B**, đọc ở Phần 2 **5C**. Gợi ý khóa: "Bạn chưa để ý hoa văn tròn dưới sàn điện." / "You never noticed the circle on the palace floor." · `ghe_co_van=true`: đặt ở Phần 1 **2A**, đọc ở Phần 3 **7A**. Gợi ý khóa: "Bạn chưa biết ghế cố vấn của Vua bỏ trống mười năm." / "You don't know the king's adviser seat has been empty for ten years." · `da_bao_nha=true`: đặt ở Phần 4 **8A**, đọc ở **9A**. Gợi ý khóa: "Vua không biết bạn đang ở hang: bạn đã không báo nhà." / "The king doesn't know you're in the cave. You never told him." |
 | Kết cục | Phần 2: `END_CAI_TO_CUNG_DIEN` (Bittersweet, 5A) · `END_LO_DIEN` (Bittersweet, 5B) · `END_VE_NHA` (True, 5C, cần HOA VĂN TRÒN) · Phần 3: `END_CO_VAN_TOI_CAO` (True, 7A, cần GHẾ CỐ VẤN) · `END_LEN_BO_24_GIO` (Bittersweet, 7B) · `END_HOANG_TU_BI_DAY` (Bittersweet, 7C) · Phần 4: `END_PHA_GAME` (True, 9A, cần ĐÃ BÁO NHÀ) · `END_LEN_BO_CACH_RIENG` (Bittersweet, 9B) · `END_PHU_THUY_MOI` (Twist, 9C) |
 
 ### Đối chiếu hậu kỳ nguồn → phần
@@ -45,7 +45,7 @@ Trục chủ đề: bà Hạnh bị đặt vào đúng chỗ của người "kh�
 | 10 năm qua | Bị cấm làm ăn công khai, Ursula vẫn bán phép đổi chân lén lút. Không có ai duyệt, nên bà dùng nguyên mẫu P03 truyền từ đời trước ("3 ngày / đổi giọng / nụ hôn / hóa bọt") và tin rằng đó là "luật biển". |
 | Một năm trước | Sau một vụ đắm thuyền, triều đình trên cạn và Vua Biển dựng trạm cứu hộ chung ở vịnh B05: cột phao P13 và một vỏ sò công cộng nối với cung điện và hang (để mọi giao kèo lên bờ phải đi qua đường dây công khai). Hoàng tử được giao phụ trách trạm. Anh thích cảm giác cứu người nhưng chưa từng học quy trình; phao P13 chưa bao giờ được tháo dây. |
 | Mấy tuần qua | Ariel lén lên mặt nước nhiều lần, núp sau đá cứu hộ nhìn hoàng tử từ xa. Hai người chưa nói với nhau câu nào. Nacre tung tin "Ursula có cách lên bờ". |
-| Tuần trước | Ariel lẻn tới hang hỏi giá. Ursula soạn sẵn P03 theo mẫu cũ, hẹn cô "sáng mai quay lại". Cuộn P03 nằm trên bàn B04 từ đó. |
+| Tuần trước | Ariel lẻn tới hang hỏi giá. Ursula soạn sẵn P03 theo mẫu cũ, hẹn cô "tuần sau, đúng sáng nay, quay lại". Cuộn P03 nằm trên bàn B04 từ đó. |
 | Đêm qua (giờ biển) | Vua nghe tin đồn, mắng Ariel một trận rồi bơi đi khi cô còn đang nói dở: "Cha nghe con nói đã…". Vua cho người báo Ursula phải lên cung trình diện vào chiều nay. |
 | Sáng nay (giờ biển) = 21:07 tối (giờ B01) | Ariel lơ lửng một mình trên hoa văn tròn, tập lại câu muốn nói với cha: "Cha nghe con nói đã…". Cùng khoảnh khắc ấy, ở phòng khách B01, con dâu bà Hạnh nói vào điện thoại: "Mẹ nghe con nói đã…" (cô muốn cho cháu nội 7 tuổi đi học bơi; bà Hạnh cấm vì "nước nguy hiểm"). Hai lời xin được nghe chạm nhau, cửa nghe hé mở. Ý thức bà Hạnh bị kéo vào thân Ariel; ý thức Ariel lùi vào ngủ trong chính thân mình. Ở B01, thời gian đứng yên đúng giây ấy. |
 | Chiều nay (giờ biển) | Ursula mang P03 lên cung trình diện. Chỉ nhánh 1 (đi học tới chiều) gặp bà ở cung điện; nhánh 2 và 3 diễn ra buổi sáng nên Ursula vẫn ở hang. |
@@ -65,9 +65,9 @@ Trục chủ đề: bà Hạnh bị đặt vào đúng chỗ của người "kh�
 
 ### Ghi chú lệch chuẩn
 * **Chia phần:** nguồn 17 HK dài 2:30–4:30 mỗi cảnh, mỗi lượt 14:00–15:30. Theo chuẩn node ~28–45s, mỗi HK nguồn thành 3–6 node, tổng 68 hậu kỳ, nên chia 4 phần ≤ 20 (Phần 1 chung 9 · Phần 2 19 · Phần 3 20 · Phần 4 20). Thời lượng mỗi phần và mỗi lượt ghi ở cuối từng file phần: Phần 1 ~4:05–4:11 · Phần 2 4:52–5:32 · Phần 3 5:08–5:54 · Phần 4 5:04–6:14, nên một lượt (Phần 1 + một phần nhánh) dài ~9:00–10:25. Lượt ngắn hơn bản nguồn 14:00–15:30 vì mỗi node theo nhịp chuẩn 28–45s; thoại nguồn vẫn giữ đủ.
-* **Thêm so với nguồn:** 6 lựa chọn mới (LỰA CHỌN 1, 2 ở Phần 1; 4 ở Phần 2; 6 ở Phần 3; 8 ở Phần 4) với 5 cảnh hệ quả mới ngắn; 3 cờ khóa 3 kết True (mỗi nút cuối nhánh chỉ khóa 1 phương án, luôn còn ≥ 2 phương án mở). Lựa chọn 4 và 6 là lựa chọn đổi diễn biến, không đặt cờ.
+* **Thêm so với nguồn:** 5 lựa chọn mới (LỰA CHỌN 1, 2 ở Phần 1; 4 ở Phần 2; 6 ở Phần 3; 8 ở Phần 4) với 5 cảnh hệ quả mới ngắn; 3 cờ khóa 3 kết True (mỗi nút cuối nhánh chỉ khóa 1 phương án, luôn còn ≥ 2 phương án mở). Lựa chọn 1, 2, 4, 6 không đổi đích (hai phương án gặp lại ở cảnh sau), chỉ đổi diễn biến; riêng 1B và 2A đặt cờ.
 * **Nhãn kết** TRUE / BITTERSWEET / TWIST do người viết tự gán (nguồn không phân loại).
-* **Lựa chọn mỗi lượt:** 5 (nguồn 2), vẫn dưới gợi ý 5–7 cho mỗi 5 phút; lựa chọn đầu ~60s (gợi ý 25–40s) vì cảnh mở cần đủ cuộc gọi và cú xuyên không.
+* **Lựa chọn mỗi lượt:** 5 (nguồn 2), vẫn dưới gợi ý 5–7 cho mỗi 5 phút; lựa chọn đầu ~80s (gợi ý 25–40s) vì cảnh mở cần đủ cuộc gọi và cú xuyên không.
 * **Bản quyền:** tên Ariel, Ursula và "Vua Biển" gần với bản hoạt hình Disney. Truyện Andersen là phạm vi công cộng nhưng tên Ariel/Ursula thì không; nguồn đã ghi "tạo hình mới độc lập", nên khi chuyển game cần đổi tên (đề xuất để người dùng chọn).
 * Mã kết của nguồn (KT1A…KT3C) đã đổi sang tên `END_<TÊN>` trong toàn bộ bản này để không trùng mã lựa chọn của trang duyệt.
 
@@ -208,6 +208,8 @@ Miếng san hô màu vàng nhạt 8 × 5 cm, khắc sóng và vòng tròn, khôn
 Phao tròn 55 cm màu trắng cam, dây vải dày, đặt cạnh cột gỗ bậc đá B05; mảnh gỗ nổi ở kết Hoàng Tử Bị Dạy là vật cản tạm. Hoàng tử đẩy mảnh gỗ đi và đặt phao; không mang phao xuống nước sâu.
 
 ### 05 / Khóa phép thuật & Continuity
+
+> *Mục này chép nguyên từ nguồn. Số lựa chọn, số hậu kỳ và biến trạng thái của nguồn (`trust_king`, `contract`, `power`…) đã được thay bằng 9 lựa chọn, 68 hậu kỳ và 3 cờ đúng/sai ở trên; khi chuyển game chỉ dùng 3 cờ.*
 
 Mỗi shot là một đoạn quay liên tục có một góc máy chính. Mỗi hậu kỳ là cụm shot dựng chung, không phải một clip đơn. 17 hậu kỳ là toàn bộ đồ thị kể cả nhánh; một lượt chỉ đi 5 hậu kỳ. Không chạy tuyến tính từ HK01 đến HK17. Đúng bốn UI lựa chọn: cuối HK02, HK04, HK09, HK14; UI trên hình cuối, không thêm footage/cảnh.
 
