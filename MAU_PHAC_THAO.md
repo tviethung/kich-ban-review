@@ -2,6 +2,7 @@
 
 **Mức 1 = đủ để duyệt cốt truyện, nhánh và để chuyển sang game mà KHÔNG phải viết lại.** Viết tới cảnh, lựa chọn, cờ, kết cục.
 **KHÔNG viết:** shot, góc máy (CU/MCU…), số giây từng shot, prompt ảnh/video. Phần đó do bước Mức 3 sinh ra.
+**LUÔN viết kèm (mặc định, không cần người dùng nhắc):** **Phụ lục sản xuất** ở cuối file theo §5b (nhân vật + giọng + mọi biến thể, bối cảnh, đạo cụ, âm hậu kỳ), và không để cảnh/kết nào chỉ có 1–2 câu thoại khi cảnh dài ~35s.
 
 | Mức | Nội dung | Nơi lưu |
 |---|---|---|
@@ -100,13 +101,24 @@ flowchart TD
 * <vd: đường ngắn nhất ~2 phút vì kết chết sớm là điểm nhấn của truyện>
 ````
 
+## 5b. Phụ lục sản xuất (bắt buộc ở cuối mọi file Mức 1)
+
+Mục đích: đủ để tạo ảnh tham chiếu và giọng mà không phải hỏi lại. Không shot, không prompt. Mẫu đầy đủ: phần "PHỤ LỤC SẢN XUẤT" của `lo_lem_khong_con_tin_vao_tien.md`.
+
+* **PL1 · Nhân vật** (bảng): ID · tạo hình khóa (tuổi, chiều cao, dáng, mặt, mắt, tóc, dấu hiệu riêng) · **mọi biến thể** trang phục/trạng thái mà truyện dùng, ghi cảnh/kết dùng nó (mỗi biến thể = 1 ảnh tham chiếu) · **giọng** (giới, âm vực, nhịp, biến đổi theo tuyến: say, mất giọng, mất ký ức…) · diễn xuất. Thêm dòng vai phụ không tên (số lượng cố định, có thoại hay không, có lộ mặt hay không). Vai chỉ có giọng thì ghi rõ "không dựng mẫu mặt".
+* **PL2 · Bối cảnh** (bảng): bố cục cố định (kích thước, vật nào ở trái/phải, cửa, chỗ nhân vật xuất hiện) · ánh sáng theo từng giờ truyện dùng · vị trí nhân vật/khóa trục trái-phải. Ghi cả biến thể (re-dress, giờ khác) và bối cảnh ngoại lệ của kết.
+* **PL3 · Đạo cụ** (bảng): mã · hình dạng khóa (kích thước, chất liệu, chi tiết nhận dạng) · từng trạng thái trước/sau và cảnh dùng. Chữ trên đạo cụ ghi "ghép hậu kỳ". Đạo cụ vỡ/biến đổi ghi "không có bản nguyên thứ hai trong khung".
+* **PL4 · Âm hậu kỳ**: nhạc trong truyện, chuông, giọng ngoài khung, tiếng vọng → cảnh dùng (video vẫn khóa không nhạc).
+* **Kiểm thoại:** cảnh ~35s cần khoảng 3–6 câu (thoại + VO); kết 30–45s cần ≥ 3 câu. Cảnh dưới mức này thì viết dày thêm (vẫn giữ trung tính ở cảnh giao tuyến).
+* Đã có tài liệu nguồn (docx/bản phát triển) thì **chuyển lại mọi thông số của nguồn** (số đo, màu, giọng, ánh sáng), chỉ đổi những gì đã sửa (tên, màu vì bản quyền…).
+
 ## 6. Kiểm tra trước khi nộp
 
 ```bash
 cd D:/Projects/Tiktok-Videos
 PYTHONIOENCODING=utf-8 python skills/pov-fmv-video-pipeline/scripts/check_branch_graphs.py y-tuong-kich-ban-notebook
 ```
-Sạch lỗi cấu trúc → tự đọc lại: thẻ tập đủ chưa, cờ nào cũng được đặt và đọc, mỗi kết có đường tới và có điểm chơi lại.
+Sạch lỗi cấu trúc → tự đọc lại: thẻ tập đủ chưa, cờ nào cũng được đặt và đọc, mỗi kết có đường tới và có điểm chơi lại, **Phụ lục sản xuất §5b đủ PL1–PL4 và mọi biến thể nhắc trong cảnh/kết đều có dòng mô tả**, không còn cảnh mỏng thoại.
 
 ## 7. Câu lệnh mẫu giao cho Hermes
 
@@ -114,7 +126,7 @@ Sạch lỗi cấu trúc → tự đọc lại: thẻ tập đủ chưa, cờ n�
 > Đọc `y-tuong-kich-ban-notebook/MAU_PHAC_THAO.md`. Đề xuất 10 logline FMV 9:16 thể loại `<thể loại>` cho thị trường `<…>`, mỗi cái 2 câu (hook · twist · kết), kèm chế độ house/free phù hợp và 1 dòng "vì sao người xem sẽ chọn". Không trùng truyện đã có trong `y-tuong-kich-ban-notebook/` và `kich-ban-game/`. Chỉ trả trong chat.
 
 **Mức 1 — phác thảo một truyện**
-> Đọc `y-tuong-kich-ban-notebook/MAU_PHAC_THAO.md`. Viết phác thảo Mức 1 cho logline: `<dán logline>`, thị trường `<…>`. Điền đủ thẻ tập, mỗi cảnh là 1 node có ID, ghi rõ cờ đặt/đọc ở đâu. Lưu `y-tuong-kich-ban-notebook/<slug_khong_dau>.md`. KHÔNG viết shot/góc máy/prompt. Chạy `check_branch_graphs.py` đến khi sạch, rồi báo: số cảnh, số lựa chọn, cờ, danh sách kết cục, các điểm lệch chuẩn, và 1 lựa chọn yếu nhất.
+> Đọc `y-tuong-kich-ban-notebook/MAU_PHAC_THAO.md`. Viết phác thảo Mức 1 cho logline: `<dán logline>`, thị trường `<…>`. Điền đủ thẻ tập, mỗi cảnh là 1 node có ID, ghi rõ cờ đặt/đọc ở đâu, và **Phụ lục sản xuất §5b** ở cuối file. Lưu `y-tuong-kich-ban-notebook/<slug_khong_dau>.md`. KHÔNG viết shot/góc máy/prompt. Chạy `check_branch_graphs.py` đến khi sạch, rồi báo: số cảnh, số lựa chọn, cờ, danh sách kết cục, các điểm lệch chuẩn, và 1 lựa chọn yếu nhất.
 
 **Đưa lên trang duyệt** (gộp luôn vào lệnh Mức 1 nếu muốn lên trang ngay — script, không tốn token LLM)
 > Chạy `python y-tuong-kich-ban-notebook/them_vao_trang.py <slug>.md` (tự kiểm sơ đồ, thêm vào CUỐI `STORIES`, build và publish lên https://tviethung.github.io/kich-ban-review/). Báo link và kết quả.
