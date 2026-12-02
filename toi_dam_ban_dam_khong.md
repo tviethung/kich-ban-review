@@ -1,27 +1,45 @@
-# TÔI DÁM, BẠN DÁM KHÔNG — 00 Master Bible
+# SERI — Tôi dám!Bạn dám không?
 
-**Nguồn gốc:** `00_Master_Bible.docx` · Bản chuyển đổi nguyên văn để duyệt; không biên tập nội dung.
+> Seri 6 phần chuyển 1:1 từ thư mục `C:\Users\dan-ryu\kich_ban_ai_ma\seri_Tôi dám, bạn dám không` (`00_Master_Bible.docx` + 6 file `Phần …docx`), sinh bằng `seri-toi-dam-ban-dam-khong/_gen_tu_docx.py`. Mỗi phần là một mục con có sơ đồ riêng; Master Bible nằm ở nút **Setup tác phẩm**.
 
-```mermaid
-flowchart TD
-  SC01["SC01 · Tài liệu nguồn"] --> END01(["TÀI LIỆU GỐC"])
-```
+| Thẻ tập | |
+|---|---|
+| Thị trường | Việt Nam · tiếng Việt · live-action điện ảnh 9:16 (đề xuất của bản gốc) |
+| Thể loại · cơ chế | Hài hước đời thường • Tương tác • Động viên • Không phán xét · 6 phần × 3 tập, mỗi tập chọn A/B/C (Lên tiếng / Quan sát / Ranh giới), nhánh hội tụ ở tập kế |
+| Chế độ trạng thái | bản gốc: history A/B/C + đếm L/Q/R → tổng kết E01/E02/E03 ở cuối Phần 4 và Phần 6; chưa chốt `house`/`free` (port game cần 1–3 cờ) |
 
-### KẾT CỤC TÀI LIỆU
+**Cấu trúc 6 phần**
 
-#### END01 · Tài liệu gốc *(bản chuyển đổi để duyệt, không phải ending)*
+1. [PHẦN 1 · Đi chợ – Không ai có thể ép giá](./seri-toi-dam-ban-dam-khong/phan_1_di_cho.md) — Tập 01 Trả giá · Tập 02 Hàng không tươi · Tập 03 Bị dòm ngó / bị đẩy hàng
+2. [PHẦN 2 · Đi làm – Rắn chúa cũng phải chịu thua](./seri-toi-dam-ban-dam-khong/phan_2_di_lam.md) — Tập 04 Sếp giao việc lúc gần hết giờ · Tập 05 Đồng nghiệp nhờ việc ngoài phạm vi · Tập 06 Muốn về đúng giờ nhưng bị kéo lại
+3. [PHẦN 3 · Đi học](./seri-toi-dam-ban-dam-khong/phan_3_di_hoc.md) — Tập 07 Không hiểu bài nhưng ngại hỏi · Tập 08 Làm việc nhóm bị đùn đẩy · Tập 09 Muốn phát biểu nhưng sợ sai
+4. [PHẦN 4 · Đi chơi – Thảnh thơi vô cùng](./seri-toi-dam-ban-dam-khong/phan_4_di_choi.md) — Tập 10 Cả nhóm chọn quán bạn không thích · Tập 11 Tới lúc chia tiền · Tập 12 Muốn về sớm nhưng ngại
+5. [PHẦN 5 · Hẹn Hò – Hò hẹn](./seri-toi-dam-ban-dam-khong/phan_5_hen_ho.md) — Tập 13 Ai sẽ nhắn tin trước? · Tập 14 Buổi hẹn không như tưởng tượng · Tập 15 Từ chối lời tỏ tình
+6. [PHẦN 6 · Ra ngoài 1 mình là điều quá giản đơn](./seri-toi-dam-ban-dam-khong/phan_6_ra_ngoai_1_minh_la_dieu_qua_gian_don.md) — Tập 16 Đi ăn một mình · Tập 17 Nhờ người lạ chụp ảnh · Tập 18 Đi xem phim một mình
+
+---
+
+## MASTER BIBLE (bản gốc)
 
 FILE 00 / MASTER BIBLE • HỒ SƠ THIẾT LẬP CHUNG
 
-TÔI DÁM
+TÔI DÁM  
 BẠN DÁM KHÔNG?
 
-Thiết lập chung cho 4 phần • 12 tập phim ngắn
+Thiết lập chung cho 4 phần • 12 tập phim ngắn  
 Nhân vật / Bối cảnh / Đạo cụ / Continuity
 
 Hài hước đời thường • Tương tác • Động viên • Không phán xét
 
 Quy mô bản mở rộng
+
+| Hạng mục | Số lượng |
+|---|---|
+| Chủ đề / tình huống | 4 / 12 |
+| Phương án / cảnh nhánh | 36 / 36 |
+| Nhân vật / nhóm bối cảnh / nhóm đạo cụ | 11 / 10 / 28 |
+| Góc máy cơ sở / đoạn kết | 156 / 6 |
+| Kiểu kết thúc tổng kết | 3, có thể kết hợp tùy người chơi |
 
 Tiền đề
 
@@ -55,11 +73,11 @@ Mỗi đoạn clip: giữ người, tóc, trang phục, tỷ lệ, vị trí tay
 
 AN • Nguyễn Mai An
 
-Ngoại hình và đặc điểm cơ thể  Nữ, 22 tuổi, 162 cm; sinh viên năm cuối, thực tập thiết kế bán thời gian. Dáng người trung bình hơi nhỏ, vai xuôi, khuôn mặt oval, má tròn nhẹ, mắt nâu đen hình hạnh nhân, lông mày ngang mềm, mũi nhỏ sống thấp, môi hồng tự nhiên. Da trung bình sáng tông ấm; tóc đen nâu ngang vai, ngôi lệch trái 6:4, một lọn kẹp sau tai trái. Nốt ruồi nhỏ dưới mắt phải. Không đổi đặc điểm giữa các phần.
+**Ngoại hình và đặc điểm cơ thể**  Nữ, 22 tuổi, 162 cm; sinh viên năm cuối, thực tập thiết kế bán thời gian. Dáng người trung bình hơi nhỏ, vai xuôi, khuôn mặt oval, má tròn nhẹ, mắt nâu đen hình hạnh nhân, lông mày ngang mềm, mũi nhỏ sống thấp, môi hồng tự nhiên. Da trung bình sáng tông ấm; tóc đen nâu ngang vai, ngôi lệch trái 6:4, một lọn kẹp sau tai trái. Nốt ruồi nhỏ dưới mắt phải. Không đổi đặc điểm giữa các phần.
 
-Tính cách, động cơ, biểu cảm và giọng  Hay quan sát, hài hước trong đầu, ngại làm phiền; không yếu đuối. Muốn giữ hòa khí nhưng cũng cần ngân sách và thời gian. Khi ngại, chạm ngón cái vào ngón trỏ, nhìn xuống một nhịp rồi nhìn lại; giọng nữ Bắc nhẹ, rõ, tốc độ vừa. VO nói tự nhiên như kể chuyện với bạn, miệng khép khi VO.
+**Tính cách, động cơ, biểu cảm và giọng**  Hay quan sát, hài hước trong đầu, ngại làm phiền; không yếu đuối. Muốn giữ hòa khí nhưng cũng cần ngân sách và thời gian. Khi ngại, chạm ngón cái vào ngón trỏ, nhìn xuống một nhịp rồi nhìn lại; giọng nữ Bắc nhẹ, rõ, tốc độ vừa. VO nói tự nhiên như kể chuyện với bạn, miệng khép khi VO.
 
-Trang phục khóa theo phần  AN-M: áo thun kem, cardigan xanh sage, jean xanh nhạt ống đứng, sneaker trắng, túi vải be vai trái. AN-W: sơ mi xanh nhạt, quần âu than, loafer đen, túi tote đen. AN-S: áo thun trắng, sơ mi khoác xanh denim, quần đen, balô xám. AN-F: áo len mỏng màu gạch, quần jean sẫm, sneaker trắng, túi đeo chéo nâu. Kẹp tóc đen và điện thoại màu xanh xám cố định.
+**Trang phục khóa theo phần**  AN-M: áo thun kem, cardigan xanh sage, jean xanh nhạt ống đứng, sneaker trắng, túi vải be vai trái. AN-W: sơ mi xanh nhạt, quần âu than, loafer đen, túi tote đen. AN-S: áo thun trắng, sơ mi khoác xanh denim, quần đen, balô xám. AN-F: áo len mỏng màu gạch, quần jean sẫm, sneaker trắng, túi đeo chéo nâu. Kẹp tóc đen và điện thoại màu xanh xám cố định.
 
 Bộ reference cần tạo
 
@@ -79,27 +97,27 @@ An là cùng một người qua cả bốn phần; học và làm bán thời gi
 
 HA • Cô Hạnh
 
-Ngoại hình  Nữ, 49 tuổi, 155 cm, thân chắc, da nâu ấm, mặt tròn, đuôi mắt có nếp cười, tóc đen pha bạc búi thấp, vài sợi ở thái dương. Áo hoa xanh chàm, tạp dề nâu, quần đen, dép nhựa nâu.
+**Ngoại hình**  Nữ, 49 tuổi, 155 cm, thân chắc, da nâu ấm, mặt tròn, đuôi mắt có nếp cười, tóc đen pha bạc búi thấp, vài sợi ở thái dương. Áo hoa xanh chàm, tạp dề nâu, quần đen, dép nhựa nâu.
 
-Tính cách / động cơ / diễn xuất  Bán rau nhanh nhẹn, trọng lượng và giá phải rõ; có thể giảm nếu còn lãi. Không phải người xấu. Giọng Bắc vang, nhịp nhanh; tay thuận phải cầm cân, tay trái giữ bó rau.
+**Tính cách / động cơ / diễn xuất**  Bán rau nhanh nhẹn, trọng lượng và giá phải rõ; có thể giảm nếu còn lãi. Không phải người xấu. Giọng Bắc vang, nhịp nhanh; tay thuận phải cầm cân, tay trái giữ bó rau.
 
-Continuity  M01: đứng sau quầy; không đeo trang sức ngoài vòng nhựa sẫm.
+**Continuity**  M01: đứng sau quầy; không đeo trang sức ngoài vòng nhựa sẫm.
 
 LA • Cô Lan
 
-Ngoại hình  Nữ, 45 tuổi, 158 cm, dáng đầy vừa, mặt trái xoan rộng, mắt mí lót, tóc đen buộc thấp, má hơi đỏ. Áo dài tay đỏ mận, tạp dề xanh rêu, quần nâu đen, dép đen.
+**Ngoại hình**  Nữ, 45 tuổi, 158 cm, dáng đầy vừa, mặt trái xoan rộng, mắt mí lót, tóc đen buộc thấp, má hơi đỏ. Áo dài tay đỏ mận, tạp dề xanh rêu, quần nâu đen, dép đen.
 
-Tính cách / động cơ / diễn xuất  Nói nhiều, chủ động mời hàng, muốn bán hết nhưng không ép bằng đe dọa; sẵn sàng đổi quả nếu phát hiện lỗi. Giọng Bắc thân mật, nói liên tục, bàn tay luôn có động tác xếp hàng.
+**Tính cách / động cơ / diễn xuất**  Nói nhiều, chủ động mời hàng, muốn bán hết nhưng không ép bằng đe dọa; sẵn sàng đổi quả nếu phát hiện lỗi. Giọng Bắc thân mật, nói liên tục, bàn tay luôn có động tác xếp hàng.
 
-Continuity  M02–M03: cùng tóc, áo và tạp dề; sạp liền hai khu cà chua/nấm.
+**Continuity**  M02–M03: cùng tóc, áo và tạp dề; sạp liền hai khu cà chua/nấm.
 
 BI • Bác Bình
 
-Ngoại hình  Nam, 56 tuổi, 168 cm, người gầy vừa, tóc muối tiêu cắt ngắn, mặt dài, kính chữ nhật mảnh, ria mờ. Áo polo xám xanh, quần kaki be, dép quai hậu.
+**Ngoại hình**  Nam, 56 tuổi, 168 cm, người gầy vừa, tóc muối tiêu cắt ngắn, mặt dài, kính chữ nhật mảnh, ria mờ. Áo polo xám xanh, quần kaki be, dép quai hậu.
 
-Tính cách / động cơ / diễn xuất  Đang vội vì việc gia đình, không phán xét An. Hay lục ví, thở nhẹ; giọng trầm, ít lời.
+**Tính cách / động cơ / diễn xuất**  Đang vội vì việc gia đình, không phán xét An. Hay lục ví, thở nhẹ; giọng trầm, ít lời.
 
-Continuity  M01: đứng sau An khoảng 0,8 m, dịch tới khi An rời quầy.
+**Continuity**  M01: đứng sau An khoảng 0,8 m, dịch tới khi An rời quầy.
 
 Reference cho mỗi NPC: full body chính diện, 3/4 và sau lưng; cận mặt trung tính, cười nhẹ, bối rối và phản hồi bình thường. Giữ trang phục đã mô tả.
 
@@ -109,27 +127,27 @@ Reference cho mỗi NPC: full body chính diện, 3/4 và sau lưng; cận mặt
 
 DU • Anh Dũng
 
-Ngoại hình  Nam, 34 tuổi, 176 cm, vai vừa, mặt chữ điền mềm, tóc đen side-part, kính gọng đen nhỏ, da sáng vừa. Sơ mi trắng ngà xắn tay, quần âu navy, giày nâu.
+**Ngoại hình**  Nam, 34 tuổi, 176 cm, vai vừa, mặt chữ điền mềm, tóc đen side-part, kính gọng đen nhỏ, da sáng vừa. Sơ mi trắng ngà xắn tay, quần âu navy, giày nâu.
 
-Tính cách / động cơ / diễn xuất  Quản lý thiết kế, chú trọng kết quả, hay nói “nhanh thôi” vì quen việc; không biết lịch riêng của An. Giọng nam Bắc rõ, dứt khoát nhưng biết nghe.
+**Tính cách / động cơ / diễn xuất**  Quản lý thiết kế, chú trọng kết quả, hay nói “nhanh thôi” vì quen việc; không biết lịch riêng của An. Giọng nam Bắc rõ, dứt khoát nhưng biết nghe.
 
-Continuity  W01: cầm brief tay trái; đứng bên phải bàn An; không thay áo giữa các cảnh.
+**Continuity**  W01: cầm brief tay trái; đứng bên phải bàn An; không thay áo giữa các cảnh.
 
 VY • Vy
 
-Ngoại hình  Nữ, 25 tuổi, 159 cm, dáng mảnh, mặt trái tim, tóc đen dài qua vai buộc đuôi ngựa, mắt một mí nhẹ, kính tròn bạc. Áo blouse xanh ngọc, quần be, giày bệt.
+**Ngoại hình**  Nữ, 25 tuổi, 159 cm, dáng mảnh, mặt trái tim, tóc đen dài qua vai buộc đuôi ngựa, mắt một mí nhẹ, kính tròn bạc. Áo blouse xanh ngọc, quần be, giày bệt.
 
-Tính cách / động cơ / diễn xuất  Đồng nghiệp thiện ý nhưng hay nhờ khi deadline gấp. Khi biết ranh giới sẽ tìm tài nguyên khác. Giọng nữ nhanh, hay gật và giơ ngón cái.
+**Tính cách / động cơ / diễn xuất**  Đồng nghiệp thiện ý nhưng hay nhờ khi deadline gấp. Khi biết ranh giới sẽ tìm tài nguyên khác. Giọng nữ nhanh, hay gật và giơ ngón cái.
 
-Continuity  W01–02: ngồi bàn đối diện An; điện thoại ốp tím nhạt.
+**Continuity**  W01–02: ngồi bàn đối diện An; điện thoại ốp tím nhạt.
 
 MI • Minh
 
-Ngoại hình  Nam, 26 tuổi, 173 cm, vai rộng vừa, mặt tròn, tóc đen hơi xoăn, không râu. Polo xanh navy, quần xám, giày trắng; áo khoác mỏng xám trên tay lúc tan ca.
+**Ngoại hình**  Nam, 26 tuổi, 173 cm, vai rộng vừa, mặt tròn, tóc đen hơi xoăn, không râu. Polo xanh navy, quần xám, giày trắng; áo khoác mỏng xám trên tay lúc tan ca.
 
-Tính cách / động cơ / diễn xuất  Hòa đồng, thích rủ mọi người đi uống nước, không coi lời từ chối là xúc phạm. Giọng vui, cười bằng mắt.
+**Tính cách / động cơ / diễn xuất**  Hòa đồng, thích rủ mọi người đi uống nước, không coi lời từ chối là xúc phạm. Giọng vui, cười bằng mắt.
 
-Continuity  W02: đứng cạnh lối ra, không chặn cửa.
+**Continuity**  W02: đứng cạnh lối ra, không chặn cửa.
 
 Reference cho mỗi NPC: full body chính diện, 3/4 và sau lưng; cận mặt trung tính, cười nhẹ, bối rối và phản hồi bình thường. Giữ trang phục đã mô tả.
 
@@ -139,35 +157,35 @@ Reference cho mỗi NPC: full body chính diện, 3/4 và sau lưng; cận mặt
 
 TH • Cô Thư
 
-Ngoại hình  Nữ, 39 tuổi, 164 cm, dáng thẳng, mặt oval dài, tóc đen bob ngang cằm, kính gọng nâu, da ấm. Blazer be, áo trắng, quần đen, giày thấp.
+**Ngoại hình**  Nữ, 39 tuổi, 164 cm, dáng thẳng, mặt oval dài, tóc đen bob ngang cằm, kính gọng nâu, da ấm. Blazer be, áo trắng, quần đen, giày thấp.
 
-Tính cách / động cơ / diễn xuất  Giảng viên thiết kế, yêu cầu sinh viên giải thích lý do thay vì trả lời tuyệt đối. Giọng rõ và chậm; dùng tay phải chỉ bảng, ít gesturing thừa.
+**Tính cách / động cơ / diễn xuất**  Giảng viên thiết kế, yêu cầu sinh viên giải thích lý do thay vì trả lời tuyệt đối. Giọng rõ và chậm; dùng tay phải chỉ bảng, ít gesturing thừa.
 
-Continuity  S01: đứng phải bảng, không che slide; giữ trang phục xuyên hai tiết.
+**Continuity**  S01: đứng phải bảng, không che slide; giữ trang phục xuyên hai tiết.
 
 LI • Linh
 
-Ngoại hình  Nữ, 22 tuổi, 160 cm, dáng tròn khỏe, mặt tròn, mắt to, tóc nâu đen buộc nửa đầu, mái thưa.
+**Ngoại hình**  Nữ, 22 tuổi, 160 cm, dáng tròn khỏe, mặt tròn, mắt to, tóc nâu đen buộc nửa đầu, mái thưa.
 
-Tính cách / động cơ / diễn xuất  Bạn thân An; tinh ý, đôi khi cũng ngại, hỗ trợ bạn không nói thay. Giọng nữ sáng, hay nghiêng đầu khi nghe.
+**Tính cách / động cơ / diễn xuất**  Bạn thân An; tinh ý, đôi khi cũng ngại, hỗ trợ bạn không nói thay. Giọng nữ sáng, hay nghiêng đầu khi nghe.
 
-Continuity  S: áo hoodie lavender mỏng, quần jean đen, balô kem. F: áo sơ mi vàng bơ, quần jeans xanh, túi vải nhỏ.
+**Continuity**  S: áo hoodie lavender mỏng, quần jean đen, balô kem. F: áo sơ mi vàng bơ, quần jeans xanh, túi vải nhỏ.
 
 KH • Khoa
 
-Ngoại hình  Nam, 22 tuổi, 178 cm, dáng cao gầy, mặt hơi dài, tóc đen mái rủ, da trung bình, kính không có.
+**Ngoại hình**  Nam, 22 tuổi, 178 cm, dáng cao gầy, mặt hơi dài, tóc đen mái rủ, da trung bình, kính không có.
 
-Tính cách / động cơ / diễn xuất  Bạn cùng lớp; năng động, hơi thiếu tổ chức, hay chọn cách nhanh nhất. Có thể nhận sai khi được chỉ rõ. Giọng nam trẻ, nhịp nhanh; hay vuốt gáy khi bối rối.
+**Tính cách / động cơ / diễn xuất**  Bạn cùng lớp; năng động, hơi thiếu tổ chức, hay chọn cách nhanh nhất. Có thể nhận sai khi được chỉ rõ. Giọng nam trẻ, nhịp nhanh; hay vuốt gáy khi bối rối.
 
-Continuity  S: áo thun xanh than, sơ mi caro xám khoác ngoài, quần kaki. F: áo thun navy, quần be, sneaker xám.
+**Continuity**  S: áo thun xanh than, sơ mi caro xám khoác ngoài, quần kaki. F: áo thun navy, quần be, sneaker xám.
 
 PH • Phương
 
-Ngoại hình  Nữ, 23 tuổi, 167 cm, dáng cao cân đối, mặt góc cạnh mềm, tóc đen dài ngang lưng buộc thấp, mắt nâu, môi sắc tự nhiên.
+**Ngoại hình**  Nữ, 23 tuổi, 167 cm, dáng cao cân đối, mặt góc cạnh mềm, tóc đen dài ngang lưng buộc thấp, mắt nâu, môi sắc tự nhiên.
 
-Tính cách / động cơ / diễn xuất  Bạn đi chơi, thẳng tính nhưng quan tâm; muốn ăn nhẹ, sẵn lòng giúp cộng hóa đơn. Giọng bình tĩnh, mỉm cười nhẹ, không cười nhạo.
+**Tính cách / động cơ / diễn xuất**  Bạn đi chơi, thẳng tính nhưng quan tâm; muốn ăn nhẹ, sẵn lòng giúp cộng hóa đơn. Giọng bình tĩnh, mỉm cười nhẹ, không cười nhạo.
 
-Continuity  F: áo sơ mi xanh rêu, quần trắng ngà, túi chéo đen, giày vải be.
+**Continuity**  F: áo sơ mi xanh rêu, quần trắng ngà, túi chéo đen, giày vải be.
 
 Reference cho mỗi NPC: full body chính diện, 3/4 và sau lưng; cận mặt trung tính, cười nhẹ, bối rối và phản hồi bình thường. Giữ trang phục đã mô tả.
 
@@ -175,9 +193,9 @@ Reference cho mỗi NPC: full body chính diện, 3/4 và sau lưng; cận mặt
 
 Phần 01 • ĐI CHỢ
 
-Thời gian & địa điểm  Sáng thứ Bảy, 07:30–08:00 · Chợ khu dân cư, Hà Nội giả định
+**Thời gian & địa điểm**  Sáng thứ Bảy, 07:30–08:00 · Chợ khu dân cư, Hà Nội giả định
 
-Tiền đề  An mua rau cho bữa tối với ngân sách 100.000đ.
+**Tiền đề**  An mua rau cho bữa tối với ngân sách 100.000đ.
 
 BG-M01 • Sạp rau
 
@@ -199,9 +217,9 @@ Mỗi mã BG tạo master wide không nhân vật, bản wide có blocking, cậ
 
 Phần 02 • ĐI LÀM
 
-Thời gian & địa điểm  Thứ Hai, 16:50–17:30 · Văn phòng công ty truyền thông nhỏ
+**Thời gian & địa điểm**  Thứ Hai, 16:50–17:30 · Văn phòng công ty truyền thông nhỏ
 
-Tiền đề  An là thực tập sinh thiết kế, đã có lịch cá nhân sau giờ làm.
+**Tiền đề**  An là thực tập sinh thiết kế, đã có lịch cá nhân sau giờ làm.
 
 BG-W01 • Văn phòng
 
@@ -219,9 +237,9 @@ Mỗi mã BG tạo master wide không nhân vật, bản wide có blocking, cậ
 
 Phần 03 • ĐI HỌC
 
-Thời gian & địa điểm  Thứ Ba, 09:00–11:00 · Trường đại học, lớp truyền thông thị giác
+**Thời gian & địa điểm**  Thứ Ba, 09:00–11:00 · Trường đại học, lớp truyền thông thị giác
 
-Tiền đề  An muốn hiểu bài và hoàn thành bài nhóm, dù ngại bị chú ý.
+**Tiền đề**  An muốn hiểu bài và hoàn thành bài nhóm, dù ngại bị chú ý.
 
 BG-S01 • Phòng học
 
@@ -239,9 +257,9 @@ Mỗi mã BG tạo master wide không nhân vật, bản wide có blocking, cậ
 
 Phần 04 • ĐI CHƠI
 
-Thời gian & địa điểm  Tối thứ Sáu, 18:30–21:00 · Phố ẩm thực và quán ăn
+**Thời gian & địa điểm**  Tối thứ Sáu, 18:30–21:00 · Phố ẩm thực và quán ăn
 
-Tiền đề  An muốn vui cùng bạn bè trong ngân sách và sức lực của mình.
+**Tiền đề**  An muốn vui cùng bạn bè trong ngân sách và sức lực của mình.
 
 BG-F01 • Phố ẩm thực
 
@@ -263,21 +281,21 @@ Mỗi mã BG tạo master wide không nhân vật, bản wide có blocking, cậ
 
 Đi chợ
 
-P01 • Ví + tiền  Ví gập màu nâu caramel 11 × 8 cm, da lì, đường chỉ nâu; tờ tiền giả lập 20.000đ, 5.000đ, 2.000đ và tiền khác, đúng số trên nhánh; mở/hé/đóng. Không để tiền biến mất giữa shot.
+**P01 • Ví + tiền**  Ví gập màu nâu caramel 11 × 8 cm, da lì, đường chỉ nâu; tờ tiền giả lập 20.000đ, 5.000đ, 2.000đ và tiền khác, đúng số trên nhánh; mở/hé/đóng. Không để tiền biến mất giữa shot.
 
-P02 • Bó cải  Bó cải xanh dài 28 cm, 6–8 lá, gốc trắng nhạt, dây thun be; nguyên trên sạp, đặt cân, trao cho An; không đổi kích thước.
+**P02 • Bó cải**  Bó cải xanh dài 28 cm, 6–8 lá, gốc trắng nhạt, dây thun be; nguyên trên sạp, đặt cân, trao cho An; không đổi kích thước.
 
-P03 • Cân chợ  Cân mặt số xanh lá, đĩa inox Ø24 cm, thân cao 20 cm; mặt số hướng ra lối đi; kim dịch khi đặt rau.
+**P03 • Cân chợ**  Cân mặt số xanh lá, đĩa inox Ø24 cm, thân cao 20 cm; mặt số hướng ra lối đi; kim dịch khi đặt rau.
 
-P04 • Túi rau  Túi nylon trong mờ 28 × 36 cm, hai quai, rau thấy qua túi; trạng thái rỗng/đựng cải; nhánh C chưa có.
+**P04 • Túi rau**  Túi nylon trong mờ 28 × 36 cm, hai quai, rau thấy qua túi; trạng thái rỗng/đựng cải; nhánh C chưa có.
 
-P05 • Cà chua  Ba quả đỏ Ø6 cm, một quả có vết dập nâu đỏ 1,5 cm; bản thay mới nguyên, bản dập không tự lành.
+**P05 • Cà chua**  Ba quả đỏ Ø6 cm, một quả có vết dập nâu đỏ 1,5 cm; bản thay mới nguyên, bản dập không tự lành.
 
-P06 • Túi cà chua  Túi trong 20 × 25 cm, đáy chứa ba quả; bản mở/đóng; trao sau khi trả tiền.
+**P06 • Túi cà chua**  Túi trong 20 × 25 cm, đáy chứa ba quả; bản mở/đóng; trao sau khi trả tiền.
 
-P07 • Túi nấm  Túi trong 22 × 28 cm, nấm sò màu be 200 g, miệng gập, nhãn giá 30.000đ dựng hậu kỳ; bản trên khay/trong tay/đã mua.
+**P07 • Túi nấm**  Túi trong 22 × 28 cm, nấm sò màu be 200 g, miệng gập, nhãn giá 30.000đ dựng hậu kỳ; bản trên khay/trong tay/đã mua.
 
-P08 • Danh sách chợ  Giấy 8 × 12 cm, chữ viết tay “rau, cà chua”, ngân sách 100.000đ; thêm nấm chỉ nhánh B 1.3.
+**P08 • Danh sách chợ**  Giấy 8 × 12 cm, chữ viết tay “rau, cà chua”, ngân sách 100.000đ; thêm nấm chỉ nhánh B 1.3.
 
 Bộ reference: nền trắng/trong suốt, 3/4 và chính diện, đặc tả bề mặt, các trạng thái sử dụng liệt kê trên. Đối chiếu kích thước với bàn tay nhân vật; vật cầm ở đúng tay qua các shot.
 
@@ -285,19 +303,19 @@ Bộ reference: nền trắng/trong suốt, 3/4 và chính diện, đặc tả b
 
 Đi làm
 
-P09 • Đồng hồ văn phòng  Đồng hồ tròn Ø28 cm viền trắng, số đen; các bản kim 16:50, 17:10, 17:30. Mặt kính không phản chiếu máy.
+**P09 • Đồng hồ văn phòng**  Đồng hồ tròn Ø28 cm viền trắng, số đen; các bản kim 16:50, 17:10, 17:30. Mặt kính không phản chiếu máy.
 
-P10 • Máy tính An  Màn hình 24 inch viền đen, bàn phím xám, chuột đen; UI thiết kế trung tính, file bản cũ và banner; text chèn hậu kỳ.
+**P10 • Máy tính An**  Màn hình 24 inch viền đen, bàn phím xám, chuột đen; UI thiết kế trung tính, file bản cũ và banner; text chèn hậu kỳ.
 
-P11 • Brief 12 banner  Tập A4 trắng 2 tờ, kẹp đen 19 mm, 12 dòng số thứ tự và ô yêu cầu, không logo; đóng/mở/đặt bàn.
+**P11 • Brief 12 banner**  Tập A4 trắng 2 tờ, kẹp đen 19 mm, 12 dòng số thứ tự và ô yêu cầu, không logo; đóng/mở/đặt bàn.
 
-P12 • Lịch cá nhân  Sổ A6 xanh nhạt, trang thứ Hai; 18:00 việc cá nhân, dòng lịch 10:00 mai, ghi chú bàn giao; biến thể theo lựa chọn.
+**P12 • Lịch cá nhân**  Sổ A6 xanh nhạt, trang thứ Hai; 18:00 việc cá nhân, dòng lịch 10:00 mai, ghi chú bàn giao; biến thể theo lựa chọn.
 
-P13 • Điện thoại An  Điện thoại 15 × 7 cm, ốp xanh xám lì, camera kép góc trái; màn hình chat, máy tính, giờ, QR giả; không thông tin cá nhân thật.
+**P13 • Điện thoại An**  Điện thoại 15 × 7 cm, ốp xanh xám lì, camera kép góc trái; màn hình chat, máy tính, giờ, QR giả; không thông tin cá nhân thật.
 
-P14 • Thư mục ảnh / mẫu  UI thư mục 20 ảnh thumbnail giả, trạng thái mở/đang xuất/xong; mẫu xuất ảnh chỉ hiện khi nhánh A/C đề cập.
+**P14 • Thư mục ảnh / mẫu**  UI thư mục 20 ảnh thumbnail giả, trạng thái mở/đang xuất/xong; mẫu xuất ảnh chỉ hiện khi nhánh A/C đề cập.
 
-P15 • Túi và áo khoác  Tote An đen 32 × 36 cm, quai dài, áo khoác Minh xám gấp; An đeo/đặt lại đúng nhánh 2.3.
+**P15 • Túi và áo khoác**  Tote An đen 32 × 36 cm, quai dài, áo khoác Minh xám gấp; An đeo/đặt lại đúng nhánh 2.3.
 
 Bộ reference: nền trắng/trong suốt, 3/4 và chính diện, đặc tả bề mặt, các trạng thái sử dụng liệt kê trên. Đối chiếu kích thước với bàn tay nhân vật; vật cầm ở đúng tay qua các shot.
 
@@ -305,15 +323,15 @@ Bộ reference: nền trắng/trong suốt, 3/4 và chính diện, đặc tả b
 
 Đi học
 
-P16 • Bảng và slide  Bảng trắng 3 × 1,2 m; slide 1 hai khối màu chênh độ sáng, slide 2 poster giả định có tiêu đề sát viền; không tự thay chữ.
+**P16 • Bảng và slide**  Bảng trắng 3 × 1,2 m; slide 1 hai khối màu chênh độ sáng, slide 2 poster giả định có tiêu đề sát viền; không tự thay chữ.
 
-P17 • Vở và bút  Vở B5 bìa vàng kem, giấy kẻ chấm, bút bi xanh 14 cm; dấu hỏi, phác mũi tên, câu tăng khoảng trắng; giữ trang đúng cảnh.
+**P17 • Vở và bút**  Vở B5 bìa vàng kem, giấy kẻ chấm, bút bi xanh 14 cm; dấu hỏi, phác mũi tên, câu tăng khoảng trắng; giữ trang đúng cảnh.
 
-P18 • Máy chiếu / điều khiển  Máy chiếu trắng 30 × 22 cm, remote đen 11 cm; cô Thư cầm khi đổi slide; ánh sáng không che khuôn mặt.
+**P18 • Máy chiếu / điều khiển**  Máy chiếu trắng 30 × 22 cm, remote đen 11 cm; cô Thư cầm khi đổi slide; ánh sáng không che khuôn mặt.
 
-P19 • Laptop nhóm  Laptop bạc 14 inch, màn hình mở 110°, bảng phân công 3 cột, 2 mục Khoa; trạng thái thiếu quyền/được cấp quyền/An nhận thay.
+**P19 • Laptop nhóm**  Laptop bạc 14 inch, màn hình mở 110°, bảng phân công 3 cột, 2 mục Khoa; trạng thái thiếu quyền/được cấp quyền/An nhận thay.
 
-P20 • Phiếu phân công  A4 ngang 3 cột tên, phần việc, hạn; bút dạ xanh; cập nhật hai dòng Khoa tùy nhánh, không biến mất mục đã xong.
+**P20 • Phiếu phân công**  A4 ngang 3 cột tên, phần việc, hạn; bút dạ xanh; cập nhật hai dòng Khoa tùy nhánh, không biến mất mục đã xong.
 
 Bộ reference: nền trắng/trong suốt, 3/4 và chính diện, đặc tả bề mặt, các trạng thái sử dụng liệt kê trên. Đối chiếu kích thước với bàn tay nhân vật; vật cầm ở đúng tay qua các shot.
 
@@ -321,21 +339,21 @@ Bộ reference: nền trắng/trong suốt, 3/4 và chính diện, đặc tả b
 
 Đi chơi
 
-P21 • Điện thoại đi chơi  Chính P13, thêm màn hình nhóm, menu, máy tính, thông báo giờ; UI thay theo cảnh, không đổi ốp.
+**P21 • Điện thoại đi chơi**  Chính P13, thêm màn hình nhóm, menu, máy tính, thông báo giờ; UI thay theo cảnh, không đổi ốp.
 
-P22 • Menu quán nướng  Menu giả lập 20 × 28 cm màu nâu, hình món nướng, dự kiến 250.000đ/người; bản điện thoại và bản giấy cùng dữ liệu.
+**P22 • Menu quán nướng**  Menu giả lập 20 × 28 cm màu nâu, hình món nướng, dự kiến 250.000đ/người; bản điện thoại và bản giấy cùng dữ liệu.
 
-P23 • Menu quán bún  Bảng/menu xanh kem, món riêng 70–120 nghìn, đồ uống 20–30 nghìn; đủ dễ đọc khi chèn text hậu kỳ.
+**P23 • Menu quán bún**  Bảng/menu xanh kem, món riêng 70–120 nghìn, đồ uống 20–30 nghìn; đủ dễ đọc khi chèn text hậu kỳ.
 
-P24 • Hóa đơn  Giấy nhiệt trắng 8 × 15 cm, góc hơi cong, dòng riêng theo từng người và dòng món chung. 3 biến thể A/B/C theo bảng số liệu. Không lộ tài khoản.
+**P24 • Hóa đơn**  Giấy nhiệt trắng 8 × 15 cm, góc hơi cong, dòng riêng theo từng người và dòng món chung. 3 biến thể A/B/C theo bảng số liệu. Không lộ tài khoản.
 
-P25 • Bộ bàn ăn  A: bát sứ trắng Ø18 cm, đũa gỗ, ly nước; B: đĩa gốm đen Ø22 cm, vỉ nướng đã tắt; C: ly tráng miệng, đĩa nhỏ. Số món ăn dở giữ khớp.
+**P25 • Bộ bàn ăn**  A: bát sứ trắng Ø18 cm, đũa gỗ, ly nước; B: đĩa gốm đen Ø22 cm, vỉ nướng đã tắt; C: ly tráng miệng, đĩa nhỏ. Số món ăn dở giữ khớp.
 
-P26 • Màn thanh toán  QR hư cấu trên tấm mica 10 × 15 cm; màn xác nhận giả lập hiện số tiền theo nhánh; không thực hiện chuyển khoản thật.
+**P26 • Màn thanh toán**  QR hư cấu trên tấm mica 10 × 15 cm; màn xác nhận giả lập hiện số tiền theo nhánh; không thực hiện chuyển khoản thật.
 
-P27 • Túi đeo chéo  Túi da nâu lì 22 × 16 × 6 cm, khóa nam châm, dây qua vai phải An; luôn theo người khi về.
+**P27 • Túi đeo chéo**  Túi da nâu lì 22 × 16 × 6 cm, khóa nam châm, dây qua vai phải An; luôn theo người khi về.
 
-P28 • Ly nước tăng hai  Ly thủy tinh Ø7 × 13 cm, trà đá vàng nhạt, ống hút giấy, khăn giấy trắng; chỉ xuất hiện nhánh 4.3B, giảm lượng nước theo thời gian.
+**P28 • Ly nước tăng hai**  Ly thủy tinh Ø7 × 13 cm, trà đá vàng nhạt, ống hút giấy, khăn giấy trắng; chỉ xuất hiện nhánh 4.3B, giảm lượng nước theo thời gian.
 
 Bộ reference: nền trắng/trong suốt, 3/4 và chính diện, đặc tả bề mặt, các trạng thái sử dụng liệt kê trên. Đối chiếu kích thước với bàn tay nhân vật; vật cầm ở đúng tay qua các shot.
 
@@ -393,6 +411,12 @@ Văn phòng: 2.1A/C lưu hạn 10:00 hôm sau; 2.1B ghi nhận chưa rõ hạn v
 
 4.1A chuyển tới quán bún; B ở quán nướng; C An ăn riêng và gặp lại nhóm tại quán tráng miệng. 4.2 chỉ chia hóa đơn của bữa/quán có An tham gia, không tính bữa nướng của nhánh C. Giá minh họa dưới đây là dữ liệu hư cấu cho đạo cụ, đơn vị nghìn đồng. Hóa đơn chung chia bốn, món riêng do từng người trả.
 
+| Quán theo 4.1 | Món riêng An/Linh/Khoa/Phương | Món chung | Tổng / chia đều | An theo món |
+|---|---|---|---|---|
+| A • Bún | 80 / 120 / 100 / 100 | 40 | 440 / 110 | 90 |
+| B • Nướng | 120 / 240 / 200 / 200 | 160 | 920 / 230 | 160 |
+| C • Tráng miệng | 40 / 80 / 60 / 60 | 40 | 280 / 70 | 50 |
+
 4.2A/C thanh toán phần theo món; B theo chia đều. 4.3A/C về 21:00, B về 22:00. Khóa biến thể set F02/F03, hóa đơn, màn máy tính, số tiền trên UI và hướng rời quán theo nhánh 4.1. Nếu chọn replay, reset trạng thái của cảnh được chơi lại và các cảnh sau, không cộng điểm hai lần.
 
 Những cú bất ngờ nhẹ ở 1.3 (lời từ chối được chấp nhận), 2.1 (hạn thực tế), 3.1–3.2 (bạn cũng không hiểu / lỗi quyền), 4.1–4.3 (bạn bè có nhu cầu tương tự) thay đổi góc nhìn mà không tạo drama giả.
@@ -405,21 +429,21 @@ Tổng kết hành trình • 3 biến thể
 
 E01 • Tôi đã thử lên tiếng
 
-E01-01  |  6s  Montage 6s: cận tay hỏi giá, tin nhắn hỏi hạn, giơ tay, hoặc chia tiền; chỉ lấy clip L thực sự đã chọn.
+**E01-01  |  6s**  Montage 6s: cận tay hỏi giá, tin nhắn hỏi hạn, giơ tay, hoặc chia tiền; chỉ lấy clip L thực sự đã chọn.
 
-E01-02  |  6s  MCU 6s: An mỉm cười nhìn máy. VO: “Mình không cần nói thật hay. Mình chỉ cần nói điều mình muốn.”
+**E01-02  |  6s**  MCU 6s: An mỉm cười nhìn máy. VO: “Mình không cần nói thật hay. Mình chỉ cần nói điều mình muốn.”
 
 E02 • Tôi đã nhận ra mình cần gì
 
-E02-01  |  6s  Montage 6s: ví, ghi chú, bản phác hoặc đồng hồ từ clip Q đã chọn; không dựng như thất bại.
+**E02-01  |  6s**  Montage 6s: ví, ghi chú, bản phác hoặc đồng hồ từ clip Q đã chọn; không dựng như thất bại.
 
-E02-02  |  6s  MCU 6s: An thả lỏng, VO: “Có lúc mình chọn im lặng. Giờ mình hiểu mình hơn một chút.”
+**E02-02  |  6s**  MCU 6s: An thả lỏng, VO: “Có lúc mình chọn im lặng. Giờ mình hiểu mình hơn một chút.”
 
 E03 • Tôi đã chọn nhịp độ của mình
 
-E03-01  |  6s  Montage 6s: đặt đồ xuống, ghi lịch, nhắn riêng, hoặc rời quán từ clip R đã chọn.
+**E03-01  |  6s**  Montage 6s: đặt đồ xuống, ghi lịch, nhắn riêng, hoặc rời quán từ clip R đã chọn.
 
-E03-02  |  6s  MCU 6s: An gật nhẹ. VO: “Mình có quyền từ chối, chuẩn bị và thử lại khi sẵn sàng.”
+**E03-02  |  6s**  MCU 6s: An gật nhẹ. VO: “Mình có quyền từ chối, chuẩn bị và thử lại khi sẵn sàng.”
 
 Màn hình cuối dùng chung: “Tôi dám một lần nhỏ hôm nay. Còn bạn, bạn dám không?” Kèm nhật ký 12 tình huống, lựa chọn chơi lại hoặc chọn phần khác. Không có nhãn thắng/thua.
 
@@ -429,30 +453,7 @@ Tôi chọn 1.1A → 1.2B → 1.3C → 2.1A → 2.2C → 2.3B → 3.1C → 3.2A 
 
 Sản xuất: bản này có lời thoại, hành động và shot ID; chưa tạo hình reference thực tế, clip, prompt tiếng Anh riêng cho mỗi shot hoặc engine tương tác.
 
+### Ghi chú lệch chuẩn
 
-
-| Hạng mục | Số lượng |
-
-| Chủ đề / tình huống | 4 / 12 |
-
-| Phương án / cảnh nhánh | 36 / 36 |
-
-| Nhân vật / nhóm bối cảnh / nhóm đạo cụ | 11 / 10 / 28 |
-
-| Góc máy cơ sở / đoạn kết | 156 / 6 |
-
-| Kiểu kết thúc tổng kết | 3, có thể kết hợp tùy người chơi |
-
-
-
-
-
-| Quán theo 4.1 | Món riêng An/Linh/Khoa/Phương | Món chung | Tổng / chia đều | An theo món |
-
-| A • Bún | 80 / 120 / 100 / 100 | 40 | 440 / 110 | 90 |
-
-| B • Nướng | 120 / 240 / 200 / 200 | 160 | 920 / 230 | 160 |
-
-| C • Tráng miệng | 40 / 80 / 60 / 60 | 40 | 280 / 70 | 50 |
-
-
+* Master Bible viết cho 4 phần / 12 tập; Phần 5 (Hẹn hò) và Phần 6 (Ra ngoài một mình) là file mở rộng sau, có hồ sơ nhân vật/bối cảnh riêng trong từng phần.
+* Bản trước trên trang (7 mục rời "00 Master Bible", "01 Phan 1 Di cho"… với kết giả "Tài liệu gốc") đã được thay bằng mục seri này.

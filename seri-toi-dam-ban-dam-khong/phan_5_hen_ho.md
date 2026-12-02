@@ -1,64 +1,42 @@
-# TÔI DÁM, BẠN DÁM KHÔNG — 05 Phan 5 Di hen ho
+# Tôi dám!Bạn dám không? — PHẦN 5 · Hẹn Hò – Hò hẹn
 
-**Nguồn gốc:** `05_Phan_5_Di_hen_ho.docx` · Bản chuyển đổi nguyên văn để duyệt; không biên tập nội dung.
+> Chuyển 1:1 từ `C:\Users\dan-ryu\kich_ban_ai_ma\seri_Tôi dám, bạn dám không\Phần 5. Hẹn Hò - Hò hẹn.docx` (sinh bằng `_gen_tu_docx.py`, không biên tập nội dung). Sơ đồ vẽ đúng cấu trúc bản gốc: mỗi tập 4 shot chung → chọn A/B/C → 3 shot nhánh, các nhánh hội tụ ở tập kế và chỉ mang trạng thái (history, L/Q/R, ngân sách…). Tập 13–15 của seri.
 
+**Thể loại:** Hài hước đời thường • Tương tác • Động viên • Không phán xét · live-action 9:16 (đề xuất của bản gốc)
+
+**Cơ chế:** 3 tập × (4 shot chung 22s → chọn A/B/C → 3 shot nhánh 18s) ≈ 40s/tập · A = Lên tiếng (L), B = Quan sát (Q), C = Ranh giới / chuẩn bị (R) · không có lựa chọn thắng/thua
+
+### Sơ đồ phân nhánh PHẦN 5 · Hẹn Hò – Hò hẹn
 ```mermaid
 flowchart TD
-  SC01["SC01 · Tài liệu nguồn"] --> END01(["TÀI LIỆU GỐC"])
+    S01["S01 · Tập 13 · Ai sẽ nhắn tin trước?"]
+    S01 --> C1{"LỰA CHỌN 1: Bạn dám không?"}
+    C1 -->|"1A · Chủ động nhắn tin rủ đối phương đi uống…"| S01_A["S01_A · Nhánh 1A"]
+    C1 -->|"1B · Tiếp tục chờ đối phương nhắn trước."| S01_B["S01_B · Nhánh 1B"]
+    C1 -->|"1C · Gửi một câu hỏi tự nhiên để bắt đầu cuộ…"| S01_C["S01_C · Nhánh 1C"]
+    S02["S02 · Tập 14 · Buổi hẹn không như tưởng tượng"]
+    S01_A --> S02
+    S01_B --> S02
+    S01_C --> S02
+    S02 --> C2{"LỰA CHỌN 2: Bạn dám không?"}
+    C2 -->|"2A · Chủ động chuyển chủ đề sang sở thích ch…"| S02_A["S02_A · Nhánh 2A"]
+    C2 -->|"2B · Tiếp tục lắng nghe cho hết buổi hẹn."| S02_B["S02_B · Nhánh 2B"]
+    C2 -->|"2C · Lịch sự kết thúc buổi hẹn sớm."| S02_C["S02_C · Nhánh 2C"]
+    S03["S03 · Tập 15 · Từ chối lời tỏ tình"]
+    S02_A --> S03
+    S02_B --> S03
+    S02_C --> S03
+    S03 --> C3{"LỰA CHỌN 3: Bạn dám không?"}
+    C3 -->|"3A · Thành thật từ chối một cách nhẹ nhàng."| S03_A["S03_A · Nhánh 3A"]
+    C3 -->|"3B · Xin thêm thời gian để suy nghĩ."| S03_B["S03_B · Nhánh 3B"]
+    C3 -->|"3C · Nói rõ mong muốn chỉ duy trì tình bạn,…"| S03_C["S03_C · Nhánh 3C"]
+    END_P5(["KẾT PHẦN 5 · Recap phần"])
+    S03_A --> END_P5
+    S03_B --> END_P5
+    S03_C --> END_P5
 ```
 
-### KẾT CỤC TÀI LIỆU
-
-#### END01 · Tài liệu gốc *(bản chuyển đổi để duyệt, không phải ending)*
-
-FILE 05 / PHẦN 5 • HỒ SƠ SẢN XUẤT
-
-TÔI DÁM
-BẠN DÁM KHÔNG?
-
-PHẦN 05 • ĐI HẸN HÒ
-
-3 tập phim ngắn • 9 nhánh lựa chọn • 39 shot cơ sở
-
-Danh mục tập phim
-
-Tập 13 / C5.1 • Ai sẽ nhắn tin trước? | 13 shot
-
-Tập 14 / C5.2 • Buổi hẹn không như tưởng tượng | 13 shot
-
-Tập 15 / C5.3 • Từ chối lời tỏ tình | 13 shot
-
-Cách phát hành
-
-4 shot chung (22 giây) → 3 nút chọn → 3 shot nhánh (18 giây) → recap hoặc tập kế. 40 giây/tập, 2 phút/phần, chưa tính UI. Từng tập xem độc lập được; không cần quay 27 tuyến đầy đủ.
-
-Trạng thái mặc định
-
-An đã hẹn cà phê với Huy từ trước; chưa gửi tin mới. Nam là bạn khác, không liên quan lịch hẹn.
-
-Sáng tác bổ sung theo hai chủ đề đã duyệt; giữ nguyên nhận diện và quy chuẩn từ Master Bible.
-
-01 / CẤU TRÚC
-
-Thiết kế tương tác và sản xuất
-
-Trình tự: 1.1 → 1.2 → 1.3 → 2.1 → 2.2 → 2.3 → 3.1 → 3.2 → 3.3 → 4.1 → 4.2 → 4.3 → 5.1 → 5.2 → 5.3 → 6.1 → 6.2 → 6.3 → tổng kết. Mỗi tình huống có 4 shot mở chung, 3 nút A/B/C, mỗi nhánh có 3 shot riêng và một thông điệp. Không lặp 3^18 tuyến phim đầy đủ: các nhánh hội tụ ở tình huống kế tiếp, mang trạng thái theo. Người chơi có thể chơi từng phần riêng hoặc toàn bộ series.
-
-Quy tắc trạng thái
-
-Lưu history[scene] = A/B/C hoặc hành động tự nhập, số lần lên tiếng (L), quan sát/chọn im lặng (Q), giữ ranh giới hoặc chuẩn bị (R), ngân sách chợ, đồ đã mua, việc đã nhận và thời hạn, cách chia bài nhóm, quán ăn và chi phí, giờ về, chat Huy, trạng thái cuộc hẹn, phản hồi Nam, kiểu bữa trưa, ảnh và vé rạp. A/B/C không phải thứ hạng. “+1 điểm dám” ở 1.1A giữ từ bản gốc, dùng như dấu mốc riêng, không trừ điểm người chọn B. Các nhánh khác lưu dấu mốc tương ứng, không xếp hạng người chơi.
-
-Mỗi phần kết bằng một recap UI gồm ba hành động đã chọn, một lợi ích và một đánh đổi; cho xem lại cảnh nếu muốn. Hành động tự nhập được kiểm tra tính hợp lý trong bối cảnh, ghi lại trạng thái và trả kết quả bằng lời thoại/VO văn bản; dùng clip gần nhất nếu khớp, nếu không thì dùng khung giữ trung tính + chữ. Không tuyên bố có video riêng cho mọi hành động tự do.
-
-Quy chuẩn hình ảnh và âm thanh
-
-Đề xuất live-action điện ảnh hiện đại, dọc 9:16, 1080 × 1920, 24fps, màu trung thực, độ tương phản vừa, nét mặt tự nhiên. WS = toàn cảnh; MS = trung cảnh; MCU = cận vừa; CU = cận; ECU = đặc tả; 2S = hai người. Trục 180° khóa theo từng set. Lời thoại tiếng Việt; VO nội tâm không làm môi chuyển động. Thoại chỉ một người mỗi shot trừ đối đáp rõ; chèn chữ/menu/UI bằng hậu kỳ. Nhạc nhẹ, âm thanh môi trường và khoảng lặng; không dùng tiếng cười chế giễu.
-
-Thời lượng dự kiến
-
-Shot chung 5/6/6/5 giây; mỗi nhánh 7/6/5 giây. 18 cảnh × 40 giây + 12 giây kết = 12 phút 12 giây/lượt, chưa tính chọn và recap. Tổng footage cơ sở 240 shot = 23 phút 24 giây (234 shot tình huống + 6 shot kết). Biến thể 4.2–4.3 có thể thêm 52 shot; tổng 292 nếu quay lại toàn bộ biến thể, chưa tính retake. Overlay tưởng tượng ghép trong shot, không tính clip riêng. Thoại dài có thể nới hoặc tách khi thu âm.
-
-Mỗi đoạn clip: giữ người, tóc, trang phục, tỷ lệ, vị trí tay và đạo cụ; không tự đổi hướng ánh sáng, sinh chữ, tăng số đồ vật hoặc thay đổi khuôn mặt.
+### Tuyến nhân vật
 
 02 / HỒ SƠ NHÂN VẬT
 
@@ -112,6 +90,302 @@ Continuity  5.2 ở quầy sau phải; phục vụ đúng hai ly, không tự th
 
 Reference: full body trước, 3/4, sau lưng; cận mặt trung tính, cười nhẹ, bối rối; giữ tỷ lệ cơ thể và chi tiết nhận diện.
 
+### S01 · Tập 13 / C5.1 • Ai sẽ nhắn tin trước?
+
+Thiết lập  BG-D01 | AN / HU (chat) | P13, P29, P30
+
+Mục tiêu / xung đột  Muốn mở lời với Huy mà không biến tin nhắn thành bài thi. Hai người đã có lịch cà phê thứ Bảy; An muốn trò chuyện thêm.
+
+Manh mối / bất ngờ  Tin nhắn không phải lời cam kết; lịch hẹn vẫn tồn tại dù chọn chờ. Hài bằng sticker tưởng tượng đám cưới rồi chia tay, không tạo cảnh thật.
+
+Cảnh chung • 22 giây
+
+C5.1-S01  |  5s  WS | An ngồi mép giường, đèn bàn sáng; điện thoại trên tay phải, đồng hồ UI 20:30. Foley quạt nhẹ.
+
+C5.1-S02  |  6s  ECU | Chat Huy; An gõ “Cuối tuần…” rồi xóa, ngón tay dừng trên nút gửi.
+
+C5.1-S03  |  6s  CU | An nhìn trần. VO: “Chưa nhắn mà trong đầu đã cưới rồi chia tay.” Overlay nhẫn và giấy chia tay kiểu doodle, không đổi nhân vật.
+
+C5.1-S04  |  5s  MCU | An nhìn lại lịch cà phê đã xác nhận, hít nhẹ. VO: “Một tin nhắn thôi mà.” Freeze UI.
+
+UI: “Bạn dám không?” — giữ khung, tắt VO; hiện đủ 3 phương án, không giới hạn thời gian.
+
+**[LỰA CHỌN 1 · Ai sẽ nhắn tin trước?]**
+
+* **1A** · Chủ động nhắn tin rủ đối phương đi uống cà phê.
+* **1B** · Tiếp tục chờ đối phương nhắn trước.
+* **1C** · Gửi một câu hỏi tự nhiên để bắt đầu cuộc trò chuyện.
+
+Chuyển cảnh: C5.2. Lưu history, trạng thái và lựa chọn.
+
+
+### S01_A · Nhánh 1A — Chủ động nhắn tin rủ đối phương đi uống cà phê.
+
+A  |  Chủ động nhắn tin rủ đối phương đi uống cà phê.
+
+C5.1-A1  |  7s  ECU | An gõ: “Hôm nào rảnh mình uống cà phê thêm nhé?” rồi gửi.
+
+C5.1-A2  |  6s  CU | Chat phản hồi: “Được, thứ Bảy gặp rồi tính nha.” An mỉm cười.
+
+C5.1-A3  |  5s  MS | An đặt điện thoại lên giường, VO: “Ủa, không cần viết luận văn.”
+
+Hậu quả / về sau  Có thêm lời mời, chưa chốt buổi thứ hai; An đã nói mong muốn nhưng phải chấp nhận khả năng đối phương bận.
+
+Lời động viên UI  Bạn có thể mở lời mà không cần biết trước câu trả lời. [Lên tiếng]
+
+
+### S01_B · Nhánh 1B — Tiếp tục chờ đối phương nhắn trước.
+
+B  |  Tiếp tục chờ đối phương nhắn trước.
+
+C5.1-B1  |  7s  CU | An xóa bản nháp, khóa màn hình.
+
+C5.1-B2  |  6s  MS | An mở sách đọc, điện thoại im lặng trên giường.
+
+C5.1-B3  |  5s  ECU | Lịch thứ Bảy vẫn còn. VO: “Để hôm khác cũng được.”
+
+Hậu quả / về sau  Không tạo thêm áp lực, nhưng không biết đối phương nghĩ gì; cuộc hẹn cũ vẫn giữ nguyên.
+
+Lời động viên UI  Chưa muốn nhắn cũng là một lựa chọn có ý thức. [Quan sát]
+
+
+### S01_C · Nhánh 1C — Gửi một câu hỏi tự nhiên để bắt đầu cuộc trò chuyện.
+
+C  |  Gửi một câu hỏi tự nhiên để bắt đầu cuộc trò chuyện.
+
+C5.1-C1  |  7s  ECU | An gõ: “Huy hay chụp ảnh bằng máy gì vậy?” rồi gửi.
+
+C5.1-C2  |  6s  CU | Chat trả lời: “Máy cũ thôi, thứ Bảy mình kể.” An cười nhẹ.
+
+C5.1-C3  |  5s  MS | An lưu chủ đề nhiếp ảnh vào ghi chú; VO: “Bắt đầu bằng một câu thôi.”
+
+Hậu quả / về sau  Có chủ đề chung, ít áp lực hơn; chưa bộc lộ trực tiếp ý muốn hẹn thêm.
+
+Lời động viên UI  Bạn có thể bắt đầu bằng điều khiến mình thấy tự nhiên. [Ranh giới / chuẩn bị]
+
+
+### S02 · Tập 14 / C5.2 • Buổi hẹn không như tưởng tượng
+
+Thiết lập  BG-D02 | AN / HU / TR | P13, P27, P31, P32, P34, P35
+
+Mục tiêu / xung đột  An muốn có một cuộc trò chuyện hai chiều. Huy kể dự án ảnh liên tục, không nhận ra An chưa có lượt nói.
+
+Manh mối / bất ngờ  Huy không cố ý; ly đá tan là đồng hồ hài. Overlay tóc bạc trong tưởng tượng, không biến tóc thật.
+
+Cảnh chung • 22 giây
+
+C5.2-S01  |  5s  WS | An trái, Huy phải ở bàn tròn; Trâm qua nền. Hai ly đúng vị trí, ánh chiều từ trái.
+
+C5.2-S02  |  6s  MS | Huy: “Rồi mình đổi ống kính, chỉnh màu, xong lại…” An gật nhẹ, môi khép.
+
+C5.2-S03  |  6s  ECU | Đá trong ly An tan, đồng hồ Huy chỉ 15:25; âm thanh tích tắc phóng đại.
+
+C5.2-S04  |  5s  CU | An nhìn ly. VO: “Chắc tới lúc tóc bạc mình mới được kể.” Overlay nét tóc bạc trên khung, trả về thực tế rồi dừng.
+
+UI: “Bạn dám không?” — giữ khung, tắt VO; hiện đủ 3 phương án, không giới hạn thời gian.
+
+**[LỰA CHỌN 2 · Buổi hẹn không như tưởng tượng]**
+
+* **2A** · Chủ động chuyển chủ đề sang sở thích chung.
+* **2B** · Tiếp tục lắng nghe cho hết buổi hẹn.
+* **2C** · Lịch sự kết thúc buổi hẹn sớm.
+
+Chuyển cảnh: C5.3. Lưu history, trạng thái và lựa chọn.
+
+
+### S02_A · Nhánh 2A — Chủ động chuyển chủ đề sang sở thích chung.
+
+A  |  Chủ động chuyển chủ đề sang sở thích chung.
+
+C5.2-A1  |  7s  MCU | An: “Mình cũng thích ảnh. Hay mình kể về chỗ mình muốn chụp nhé?”
+
+C5.2-A2  |  6s  2S | Huy dừng tay: “Ừ, nãy giờ mình nói nhiều quá. Bạn kể đi.”
+
+C5.2-A3  |  5s  MS | An kể ngắn, Huy lắng nghe; VO: “Cuối cùng micro đã được chuyền.”
+
+Hậu quả / về sau  Cuộc trò chuyện cân bằng hơn; phải chủ động ngắt lời một cách lịch sự. An có thêm dữ kiện về sự tương hợp.
+
+Lời động viên UI  Nhu cầu được lắng nghe cũng đáng được nói ra. [Lên tiếng]
+
+
+### S02_B · Nhánh 2B — Tiếp tục lắng nghe cho hết buổi hẹn.
+
+B  |  Tiếp tục lắng nghe cho hết buổi hẹn.
+
+C5.2-B1  |  7s  MS | An gật, nhấp latte; Huy kể nốt dự án, môi An khép.
+
+C5.2-B2  |  6s  ECU | Hóa đơn đến; An thanh toán 55.000đ phần mình.
+
+C5.2-B3  |  5s  WS | Hai người chào ở cửa. VO: “Mình biết rất nhiều về ống kính. Về mình thì… chưa.”
+
+Hậu quả / về sau  Buổi hẹn kết thúc êm, nhưng An chưa chia sẻ nhiều; có thể cân nhắc có muốn gặp lại hay không.
+
+Lời động viên UI  Bạn có thể quan sát cảm giác của mình rồi quyết định sau. [Quan sát]
+
+
+### S02_C · Nhánh 2C — Lịch sự kết thúc buổi hẹn sớm.
+
+C  |  Lịch sự kết thúc buổi hẹn sớm.
+
+C5.2-C1  |  7s  MCU | An: “Hôm nay mình hơi mệt, mình xin phép về sớm nhé.”
+
+C5.2-C2  |  6s  MS | Huy: “Ừ, bạn về nghỉ nhé.” An thanh toán phần mình, cầm túi.
+
+C5.2-C3  |  5s  WS | An rời cửa trái. VO: “Kết thúc sớm không cần một lý do hoành tráng.”
+
+Hậu quả / về sau  Giữ năng lượng, mất cơ hội tìm hiểu thêm trong buổi này; không có nghĩa phải hẹn lại.
+
+Lời động viên UI  Bạn có quyền kết thúc một buổi gặp khi cần. [Ranh giới / chuẩn bị]
+
+
+### S03 · Tập 15 / C5.3 • Từ chối lời tỏ tình
+
+Thiết lập  BG-D03 | AN / NA | P13, P27, P33
+
+Mục tiêu / xung đột  Nam bày tỏ tình cảm; An không có cảm xúc tương tự. Mục tiêu là phản hồi chân thành và không tạo kỳ vọng sai.
+
+Manh mối / bất ngờ  Nam có thể buồn mà vẫn tôn trọng An; không liên hệ kết quả buổi hẹn Huy với tình cảm Nam.
+
+Cảnh chung • 22 giây
+
+C5.3-S01  |  5s  WS | An và Nam đứng cách nhau cạnh ghế; đường đi mở về trái, nắng chiều dịu.
+
+C5.3-S02  |  6s  ECU | Nam giữ bó cúc, ngón tay hơi siết giấy; không đưa sát mặt An.
+
+C5.3-S03  |  6s  MS | Nam: “Mình thích bạn. Bạn có muốn tìm hiểu mình không?” An lắng nghe.
+
+C5.3-S04  |  5s  CU | An thở nhẹ. VO: “Mình không thể bật tình cảm như bật Wi-Fi.” Dừng UI.
+
+UI: “Bạn dám không?” — giữ khung, tắt VO; hiện đủ 3 phương án, không giới hạn thời gian.
+
+**[LỰA CHỌN 3 · Từ chối lời tỏ tình]**
+
+* **3A** · Thành thật từ chối một cách nhẹ nhàng.
+* **3B** · Xin thêm thời gian để suy nghĩ.
+* **3C** · Nói rõ mong muốn chỉ duy trì tình bạn, nếu cả hai đều thoải mái.
+
+Kết phần 5: recap, tiếp Phần 6 hoặc chọn tập khác.
+
+
+### S03_A · Nhánh 3A — Thành thật từ chối một cách nhẹ nhàng.
+
+A  |  Thành thật từ chối một cách nhẹ nhàng.
+
+C5.3-A1  |  7s  MCU | An: “Cảm ơn bạn, nhưng mình không có cảm xúc theo hướng đó.”
+
+C5.3-A2  |  6s  MS | Nam buồn nhẹ, hạ bó hoa: “Ừ, cảm ơn bạn đã nói thật.”
+
+C5.3-A3  |  5s  WS | Hai người chào, An rời trái; Nam giữ hoa.
+
+Hậu quả / về sau  Rõ ràng ngay, Nam có thể cần thời gian; tránh tạo hy vọng sai và giữ sự tôn trọng.
+
+Lời động viên UI  Thành thật không đồng nghĩa với lạnh lùng. [Lên tiếng]
+
+
+### S03_B · Nhánh 3B — Xin thêm thời gian để suy nghĩ.
+
+B  |  Xin thêm thời gian để suy nghĩ.
+
+C5.3-B1  |  7s  MCU | An: “Mình cần thêm thời gian, nhưng bạn đừng chờ như một lời hứa nhé.”
+
+C5.3-B2  |  6s  MS | Nam: “Được, khi nào sẵn sàng thì nói.” Anh giữ bó hoa.
+
+C5.3-B3  |  5s  CU | An ghi nhắc phản hồi trong hai ngày, VO: “Mình cần nói rõ, không để người ta chờ mãi.”
+
+Hậu quả / về sau  Giảm áp lực tức thì, còn cuộc nói chuyện chưa hoàn tất. Lưu việc cần phản hồi rõ ràng, không mặc định Nam chờ vô hạn.
+
+Lời động viên UI  Bạn được phép xin thời gian, miễn không biến nó thành lời hứa mơ hồ. [Quan sát]
+
+
+### S03_C · Nhánh 3C — Nói rõ mong muốn chỉ duy trì tình bạn, nếu cả hai đều thoải mái.
+
+C  |  Nói rõ mong muốn chỉ duy trì tình bạn, nếu cả hai đều thoải mái.
+
+C5.3-C1  |  7s  MCU | An: “Mình chỉ muốn làm bạn, nếu bạn cũng thấy thoải mái.”
+
+C5.3-C2  |  6s  MS | Nam: “Mình cần một chút thời gian đã.” An gật, không tiến gần.
+
+C5.3-C3  |  5s  WS | An: “Ừ, mình tôn trọng.” Hai người rời theo hai hướng, Nam giữ hoa.
+
+Hậu quả / về sau  Giữ khả năng làm bạn nhưng không ép Nam duy trì kết nối; cả hai có thể cần khoảng cách.
+
+Lời động viên UI  Ranh giới của bạn và của người khác đều quan trọng. [Ranh giới / chuẩn bị]
+
+### KẾT CỤC PHẦN 5
+
+#### END_P5 · KẾT PHẦN 5 – Recap phần *(recap UI, không gán thắng/thua)*
+
+Kết phần 5: recap, tiếp Phần 6 hoặc chọn tập khác.
+
+06 / CONTINUITY • KẾT PHẦN
+
+Nối cảnh và lượt chơi mẫu
+
+5.1 A gửi lời mời bổ sung, B không gửi, C hỏi sở thích. Lịch gặp Huy thứ Bảy cố định từ trước; không tự tạo tin nhắn đã gửi ở B. 5.2 A trò chuyện hai chiều, B kết buổi bình thường, C rời sớm; không mặc định có buổi hẹn tiếp theo. 5.3 A/C từ chối, B ghi nhắc phản hồi trong hai ngày; Nam không phải Huy. Không ghép ảnh hai NPC hoặc thay tóc/áo An giữa shot.
+
+Lượt chơi mẫu
+
+Tôi chọn 5.1C → 5.2A → 5.3C. Tôi hỏi về máy ảnh, chủ động chuyển chủ đề trong buổi hẹn, nói với Nam rằng chỉ muốn làm bạn và tôn trọng khoảng cách của Nam. L=1, R=2. Chưa giả định Huy trở thành người yêu.
+
+Kết từng tập / kết phần
+
+Recap UI hiển thị hành động đã chọn, một lợi ích và một đánh đổi. Không đánh giá A/B/C là thắng/thua. Hành động tự nhập trả kết quả văn bản nếu không có clip phù hợp. Tập độc lập chỉ tính dữ liệu đã chơi.
+
+Sản xuất: đã viết toàn bộ lựa chọn cố định và shot list; chưa tạo ảnh reference, video AI, prompt riêng hoặc engine tương tác.
+
+---
+
+## PHỤ LỤC SẢN XUẤT (bản gốc)
+
+FILE 05 / PHẦN 5 • HỒ SƠ SẢN XUẤT
+
+TÔI DÁM  
+BẠN DÁM KHÔNG?
+
+PHẦN 05 • ĐI HẸN HÒ
+
+3 tập phim ngắn • 9 nhánh lựa chọn • 39 shot cơ sở
+
+Danh mục tập phim
+
+Tập 13 / C5.1 • Ai sẽ nhắn tin trước? | 13 shot
+
+Tập 14 / C5.2 • Buổi hẹn không như tưởng tượng | 13 shot
+
+Tập 15 / C5.3 • Từ chối lời tỏ tình | 13 shot
+
+Cách phát hành
+
+4 shot chung (22 giây) → 3 nút chọn → 3 shot nhánh (18 giây) → recap hoặc tập kế. 40 giây/tập, 2 phút/phần, chưa tính UI. Từng tập xem độc lập được; không cần quay 27 tuyến đầy đủ.
+
+Trạng thái mặc định
+
+An đã hẹn cà phê với Huy từ trước; chưa gửi tin mới. Nam là bạn khác, không liên quan lịch hẹn.
+
+Sáng tác bổ sung theo hai chủ đề đã duyệt; giữ nguyên nhận diện và quy chuẩn từ Master Bible.
+
+01 / CẤU TRÚC
+
+Thiết kế tương tác và sản xuất
+
+Trình tự: 1.1 → 1.2 → 1.3 → 2.1 → 2.2 → 2.3 → 3.1 → 3.2 → 3.3 → 4.1 → 4.2 → 4.3 → 5.1 → 5.2 → 5.3 → 6.1 → 6.2 → 6.3 → tổng kết. Mỗi tình huống có 4 shot mở chung, 3 nút A/B/C, mỗi nhánh có 3 shot riêng và một thông điệp. Không lặp 3^18 tuyến phim đầy đủ: các nhánh hội tụ ở tình huống kế tiếp, mang trạng thái theo. Người chơi có thể chơi từng phần riêng hoặc toàn bộ series.
+
+Quy tắc trạng thái
+
+Lưu history[scene] = A/B/C hoặc hành động tự nhập, số lần lên tiếng (L), quan sát/chọn im lặng (Q), giữ ranh giới hoặc chuẩn bị (R), ngân sách chợ, đồ đã mua, việc đã nhận và thời hạn, cách chia bài nhóm, quán ăn và chi phí, giờ về, chat Huy, trạng thái cuộc hẹn, phản hồi Nam, kiểu bữa trưa, ảnh và vé rạp. A/B/C không phải thứ hạng. “+1 điểm dám” ở 1.1A giữ từ bản gốc, dùng như dấu mốc riêng, không trừ điểm người chọn B. Các nhánh khác lưu dấu mốc tương ứng, không xếp hạng người chơi.
+
+Mỗi phần kết bằng một recap UI gồm ba hành động đã chọn, một lợi ích và một đánh đổi; cho xem lại cảnh nếu muốn. Hành động tự nhập được kiểm tra tính hợp lý trong bối cảnh, ghi lại trạng thái và trả kết quả bằng lời thoại/VO văn bản; dùng clip gần nhất nếu khớp, nếu không thì dùng khung giữ trung tính + chữ. Không tuyên bố có video riêng cho mọi hành động tự do.
+
+Quy chuẩn hình ảnh và âm thanh
+
+Đề xuất live-action điện ảnh hiện đại, dọc 9:16, 1080 × 1920, 24fps, màu trung thực, độ tương phản vừa, nét mặt tự nhiên. WS = toàn cảnh; MS = trung cảnh; MCU = cận vừa; CU = cận; ECU = đặc tả; 2S = hai người. Trục 180° khóa theo từng set. Lời thoại tiếng Việt; VO nội tâm không làm môi chuyển động. Thoại chỉ một người mỗi shot trừ đối đáp rõ; chèn chữ/menu/UI bằng hậu kỳ. Nhạc nhẹ, âm thanh môi trường và khoảng lặng; không dùng tiếng cười chế giễu.
+
+Thời lượng dự kiến
+
+Shot chung 5/6/6/5 giây; mỗi nhánh 7/6/5 giây. 18 cảnh × 40 giây + 12 giây kết = 12 phút 12 giây/lượt, chưa tính chọn và recap. Tổng footage cơ sở 240 shot = 23 phút 24 giây (234 shot tình huống + 6 shot kết). Biến thể 4.2–4.3 có thể thêm 52 shot; tổng 292 nếu quay lại toàn bộ biến thể, chưa tính retake. Overlay tưởng tượng ghép trong shot, không tính clip riêng. Thoại dài có thể nới hoặc tách khi thu âm.
+
+Mỗi đoạn clip: giữ người, tóc, trang phục, tỷ lệ, vị trí tay và đạo cụ; không tự đổi hướng ánh sáng, sinh chữ, tăng số đồ vật hoặc thay đổi khuôn mặt.
+
 03 / HỒ SƠ BỐI CẢNH
 
 Phần 05 • ĐI HẸN HÒ
@@ -150,198 +424,8 @@ P35 • Hóa đơn cà phê  Giấy nhiệt 8 × 12 cm, latte 55.000đ, cà phê
 
 P13 và P27 giữ đúng bản gốc; P29/P37/P42 là lớp UI, không phải điện thoại mới. Reference: chính diện, 3/4, mặt sau, đặc tả chất liệu và trạng thái; nền trắng hoặc trong suốt.
 
-05 / KỊCH BẢN • PHẦN 5 • ĐI HẸN HÒ
-
-Tập 13 / C5.1 • Ai sẽ nhắn tin trước?
-
-Thiết lập  BG-D01 | AN / HU (chat) | P13, P29, P30
-
-Mục tiêu / xung đột  Muốn mở lời với Huy mà không biến tin nhắn thành bài thi. Hai người đã có lịch cà phê thứ Bảy; An muốn trò chuyện thêm.
-
-Manh mối / bất ngờ  Tin nhắn không phải lời cam kết; lịch hẹn vẫn tồn tại dù chọn chờ. Hài bằng sticker tưởng tượng đám cưới rồi chia tay, không tạo cảnh thật.
-
-Cảnh chung • 22 giây
-
-C5.1-S01  |  5s  WS | An ngồi mép giường, đèn bàn sáng; điện thoại trên tay phải, đồng hồ UI 20:30. Foley quạt nhẹ.
-
-C5.1-S02  |  6s  ECU | Chat Huy; An gõ “Cuối tuần…” rồi xóa, ngón tay dừng trên nút gửi.
-
-C5.1-S03  |  6s  CU | An nhìn trần. VO: “Chưa nhắn mà trong đầu đã cưới rồi chia tay.” Overlay nhẫn và giấy chia tay kiểu doodle, không đổi nhân vật.
-
-C5.1-S04  |  5s  MCU | An nhìn lại lịch cà phê đã xác nhận, hít nhẹ. VO: “Một tin nhắn thôi mà.” Freeze UI.
-
-UI: “Bạn dám không?” — giữ khung, tắt VO; hiện đủ 3 phương án, không giới hạn thời gian.
-
-A  |  Chủ động nhắn tin rủ đối phương đi uống cà phê.
-
-C5.1-A1  |  7s  ECU | An gõ: “Hôm nào rảnh mình uống cà phê thêm nhé?” rồi gửi.
-
-C5.1-A2  |  6s  CU | Chat phản hồi: “Được, thứ Bảy gặp rồi tính nha.” An mỉm cười.
-
-C5.1-A3  |  5s  MS | An đặt điện thoại lên giường, VO: “Ủa, không cần viết luận văn.”
-
-Hậu quả / về sau  Có thêm lời mời, chưa chốt buổi thứ hai; An đã nói mong muốn nhưng phải chấp nhận khả năng đối phương bận.
-
-Lời động viên UI  Bạn có thể mở lời mà không cần biết trước câu trả lời. [Lên tiếng]
-
-B  |  Tiếp tục chờ đối phương nhắn trước.
-
-C5.1-B1  |  7s  CU | An xóa bản nháp, khóa màn hình.
-
-C5.1-B2  |  6s  MS | An mở sách đọc, điện thoại im lặng trên giường.
-
-C5.1-B3  |  5s  ECU | Lịch thứ Bảy vẫn còn. VO: “Để hôm khác cũng được.”
-
-Hậu quả / về sau  Không tạo thêm áp lực, nhưng không biết đối phương nghĩ gì; cuộc hẹn cũ vẫn giữ nguyên.
-
-Lời động viên UI  Chưa muốn nhắn cũng là một lựa chọn có ý thức. [Quan sát]
-
-C  |  Gửi một câu hỏi tự nhiên để bắt đầu cuộc trò chuyện.
-
-C5.1-C1  |  7s  ECU | An gõ: “Huy hay chụp ảnh bằng máy gì vậy?” rồi gửi.
-
-C5.1-C2  |  6s  CU | Chat trả lời: “Máy cũ thôi, thứ Bảy mình kể.” An cười nhẹ.
-
-C5.1-C3  |  5s  MS | An lưu chủ đề nhiếp ảnh vào ghi chú; VO: “Bắt đầu bằng một câu thôi.”
-
-Hậu quả / về sau  Có chủ đề chung, ít áp lực hơn; chưa bộc lộ trực tiếp ý muốn hẹn thêm.
-
-Lời động viên UI  Bạn có thể bắt đầu bằng điều khiến mình thấy tự nhiên. [Ranh giới / chuẩn bị]
-
-Chuyển cảnh: C5.2. Lưu history, trạng thái và lựa chọn.
-
-05 / KỊCH BẢN • PHẦN 5 • ĐI HẸN HÒ
-
-Tập 14 / C5.2 • Buổi hẹn không như tưởng tượng
-
-Thiết lập  BG-D02 | AN / HU / TR | P13, P27, P31, P32, P34, P35
-
-Mục tiêu / xung đột  An muốn có một cuộc trò chuyện hai chiều. Huy kể dự án ảnh liên tục, không nhận ra An chưa có lượt nói.
-
-Manh mối / bất ngờ  Huy không cố ý; ly đá tan là đồng hồ hài. Overlay tóc bạc trong tưởng tượng, không biến tóc thật.
-
-Cảnh chung • 22 giây
-
-C5.2-S01  |  5s  WS | An trái, Huy phải ở bàn tròn; Trâm qua nền. Hai ly đúng vị trí, ánh chiều từ trái.
-
-C5.2-S02  |  6s  MS | Huy: “Rồi mình đổi ống kính, chỉnh màu, xong lại…” An gật nhẹ, môi khép.
-
-C5.2-S03  |  6s  ECU | Đá trong ly An tan, đồng hồ Huy chỉ 15:25; âm thanh tích tắc phóng đại.
-
-C5.2-S04  |  5s  CU | An nhìn ly. VO: “Chắc tới lúc tóc bạc mình mới được kể.” Overlay nét tóc bạc trên khung, trả về thực tế rồi dừng.
-
-UI: “Bạn dám không?” — giữ khung, tắt VO; hiện đủ 3 phương án, không giới hạn thời gian.
-
-A  |  Chủ động chuyển chủ đề sang sở thích chung.
-
-C5.2-A1  |  7s  MCU | An: “Mình cũng thích ảnh. Hay mình kể về chỗ mình muốn chụp nhé?”
-
-C5.2-A2  |  6s  2S | Huy dừng tay: “Ừ, nãy giờ mình nói nhiều quá. Bạn kể đi.”
-
-C5.2-A3  |  5s  MS | An kể ngắn, Huy lắng nghe; VO: “Cuối cùng micro đã được chuyền.”
-
-Hậu quả / về sau  Cuộc trò chuyện cân bằng hơn; phải chủ động ngắt lời một cách lịch sự. An có thêm dữ kiện về sự tương hợp.
-
-Lời động viên UI  Nhu cầu được lắng nghe cũng đáng được nói ra. [Lên tiếng]
-
-B  |  Tiếp tục lắng nghe cho hết buổi hẹn.
-
-C5.2-B1  |  7s  MS | An gật, nhấp latte; Huy kể nốt dự án, môi An khép.
-
-C5.2-B2  |  6s  ECU | Hóa đơn đến; An thanh toán 55.000đ phần mình.
-
-C5.2-B3  |  5s  WS | Hai người chào ở cửa. VO: “Mình biết rất nhiều về ống kính. Về mình thì… chưa.”
-
-Hậu quả / về sau  Buổi hẹn kết thúc êm, nhưng An chưa chia sẻ nhiều; có thể cân nhắc có muốn gặp lại hay không.
-
-Lời động viên UI  Bạn có thể quan sát cảm giác của mình rồi quyết định sau. [Quan sát]
-
-C  |  Lịch sự kết thúc buổi hẹn sớm.
-
-C5.2-C1  |  7s  MCU | An: “Hôm nay mình hơi mệt, mình xin phép về sớm nhé.”
-
-C5.2-C2  |  6s  MS | Huy: “Ừ, bạn về nghỉ nhé.” An thanh toán phần mình, cầm túi.
-
-C5.2-C3  |  5s  WS | An rời cửa trái. VO: “Kết thúc sớm không cần một lý do hoành tráng.”
-
-Hậu quả / về sau  Giữ năng lượng, mất cơ hội tìm hiểu thêm trong buổi này; không có nghĩa phải hẹn lại.
-
-Lời động viên UI  Bạn có quyền kết thúc một buổi gặp khi cần. [Ranh giới / chuẩn bị]
-
-Chuyển cảnh: C5.3. Lưu history, trạng thái và lựa chọn.
-
-05 / KỊCH BẢN • PHẦN 5 • ĐI HẸN HÒ
-
-Tập 15 / C5.3 • Từ chối lời tỏ tình
-
-Thiết lập  BG-D03 | AN / NA | P13, P27, P33
-
-Mục tiêu / xung đột  Nam bày tỏ tình cảm; An không có cảm xúc tương tự. Mục tiêu là phản hồi chân thành và không tạo kỳ vọng sai.
-
-Manh mối / bất ngờ  Nam có thể buồn mà vẫn tôn trọng An; không liên hệ kết quả buổi hẹn Huy với tình cảm Nam.
-
-Cảnh chung • 22 giây
-
-C5.3-S01  |  5s  WS | An và Nam đứng cách nhau cạnh ghế; đường đi mở về trái, nắng chiều dịu.
-
-C5.3-S02  |  6s  ECU | Nam giữ bó cúc, ngón tay hơi siết giấy; không đưa sát mặt An.
-
-C5.3-S03  |  6s  MS | Nam: “Mình thích bạn. Bạn có muốn tìm hiểu mình không?” An lắng nghe.
-
-C5.3-S04  |  5s  CU | An thở nhẹ. VO: “Mình không thể bật tình cảm như bật Wi-Fi.” Dừng UI.
-
-UI: “Bạn dám không?” — giữ khung, tắt VO; hiện đủ 3 phương án, không giới hạn thời gian.
-
-A  |  Thành thật từ chối một cách nhẹ nhàng.
-
-C5.3-A1  |  7s  MCU | An: “Cảm ơn bạn, nhưng mình không có cảm xúc theo hướng đó.”
-
-C5.3-A2  |  6s  MS | Nam buồn nhẹ, hạ bó hoa: “Ừ, cảm ơn bạn đã nói thật.”
-
-C5.3-A3  |  5s  WS | Hai người chào, An rời trái; Nam giữ hoa.
-
-Hậu quả / về sau  Rõ ràng ngay, Nam có thể cần thời gian; tránh tạo hy vọng sai và giữ sự tôn trọng.
-
-Lời động viên UI  Thành thật không đồng nghĩa với lạnh lùng. [Lên tiếng]
-
-B  |  Xin thêm thời gian để suy nghĩ.
-
-C5.3-B1  |  7s  MCU | An: “Mình cần thêm thời gian, nhưng bạn đừng chờ như một lời hứa nhé.”
-
-C5.3-B2  |  6s  MS | Nam: “Được, khi nào sẵn sàng thì nói.” Anh giữ bó hoa.
-
-C5.3-B3  |  5s  CU | An ghi nhắc phản hồi trong hai ngày, VO: “Mình cần nói rõ, không để người ta chờ mãi.”
-
-Hậu quả / về sau  Giảm áp lực tức thì, còn cuộc nói chuyện chưa hoàn tất. Lưu việc cần phản hồi rõ ràng, không mặc định Nam chờ vô hạn.
-
-Lời động viên UI  Bạn được phép xin thời gian, miễn không biến nó thành lời hứa mơ hồ. [Quan sát]
-
-C  |  Nói rõ mong muốn chỉ duy trì tình bạn, nếu cả hai đều thoải mái.
-
-C5.3-C1  |  7s  MCU | An: “Mình chỉ muốn làm bạn, nếu bạn cũng thấy thoải mái.”
-
-C5.3-C2  |  6s  MS | Nam: “Mình cần một chút thời gian đã.” An gật, không tiến gần.
-
-C5.3-C3  |  5s  WS | An: “Ừ, mình tôn trọng.” Hai người rời theo hai hướng, Nam giữ hoa.
-
-Hậu quả / về sau  Giữ khả năng làm bạn nhưng không ép Nam duy trì kết nối; cả hai có thể cần khoảng cách.
-
-Lời động viên UI  Ranh giới của bạn và của người khác đều quan trọng. [Ranh giới / chuẩn bị]
-
-Kết phần 5: recap, tiếp Phần 6 hoặc chọn tập khác.
-
-06 / CONTINUITY • KẾT PHẦN
-
-Nối cảnh và lượt chơi mẫu
-
-5.1 A gửi lời mời bổ sung, B không gửi, C hỏi sở thích. Lịch gặp Huy thứ Bảy cố định từ trước; không tự tạo tin nhắn đã gửi ở B. 5.2 A trò chuyện hai chiều, B kết buổi bình thường, C rời sớm; không mặc định có buổi hẹn tiếp theo. 5.3 A/C từ chối, B ghi nhắc phản hồi trong hai ngày; Nam không phải Huy. Không ghép ảnh hai NPC hoặc thay tóc/áo An giữa shot.
-
-Lượt chơi mẫu
-
-Tôi chọn 5.1C → 5.2A → 5.3C. Tôi hỏi về máy ảnh, chủ động chuyển chủ đề trong buổi hẹn, nói với Nam rằng chỉ muốn làm bạn và tôn trọng khoảng cách của Nam. L=1, R=2. Chưa giả định Huy trở thành người yêu.
-
-Kết từng tập / kết phần
-
-Recap UI hiển thị hành động đã chọn, một lợi ích và một đánh đổi. Không đánh giá A/B/C là thắng/thua. Hành động tự nhập trả kết quả văn bản nếu không có clip phù hợp. Tập độc lập chỉ tính dữ liệu đã chơi.
-
-Sản xuất: đã viết toàn bộ lựa chọn cố định và shot list; chưa tạo ảnh reference, video AI, prompt riêng hoặc engine tương tác.
+### Ghi chú lệch chuẩn
+
+* Chuyển 1:1, không thêm cờ, kết hay lời thoại. Dòng tiêu đề trang `05 / KỊCH BẢN • PHẦN 5` lặp lại ở đầu mỗi tập được bỏ; phần mở đầu, cấu trúc, bối cảnh, đạo cụ chuyển xuống phụ lục này.
+* Các lựa chọn A/B/C hội tụ ở tập kế (đúng thiết kế bản gốc), nên công cụ kiểm tra có thể báo chúng là lựa chọn "chỉ mang trạng thái".
+* Nhãn nút trong sơ đồ (Nhánh 1A…, Kiểm tra L/Q/R) là nhãn trang duyệt đặt; mã tập, shot, thoại giữ nguyên.
