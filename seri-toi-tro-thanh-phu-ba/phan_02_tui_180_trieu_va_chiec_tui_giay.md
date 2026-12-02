@@ -4,7 +4,7 @@
 
 **Thể loại:** Sitcom tương tác đời thường · live-action 9:16 · cinematic storyteller
 
-**Cơ chế:** 2 điểm chọn × 3 lựa chọn (mỗi lựa chọn +1 vào một trục Kỹ tính / Phóng khoáng / Gần gũi), các nhánh hội tụ ở H1/H2 · 13 cảnh (hậu kỳ) / 55 shot / 2 điểm chọn / 6 nhánh / 9 tổ hợp / 410s footage. Một lượt chơi: ngắn nhất 281s, trung vị 281s, dài nhất 282s (chưa tính thời gian chờ chọn); lựa chọn đầu tiên ở giây 43.
+**Cơ chế:** 2 điểm chọn × 3 lựa chọn (mỗi lựa chọn +1 vào một trục Kỹ tính / Phóng khoáng / Gần gũi), các nhánh hội tụ ở H1/H2 · 13 cảnh (hậu kỳ) / 55 shot / 2 điểm chọn / 6 nhánh / 9 tổ hợp / 411s footage. Một lượt chơi: ngắn nhất 281s, trung vị 281s, dài nhất 283s (chưa tính thời gian chờ chọn); lựa chọn đầu tiên ở giây 43.
 
 **Nối từ tập trước:** Chữ “Thứ Bảy, 10 ngày sau”. Bàn tay NG đặt lên tay nắm cửa kính boutique, khớp với bàn tay đặt trên công tắc ở khung cuối E01-C13.
 
@@ -87,14 +87,14 @@ flowchart TD
   **Thoại/VO:** NG: “Cho tôi thử quai một chút.” · **Âm:** Khóa kim loại lách cách.
 * **Shot 2 · Phản ứng · 6s · MCU** · Trong khung: NG. NG đặt túi da xuống lại giữa quầy cạnh thẻ giá, ngón tay đặt lên thẻ giá; khóe mắt giật nhẹ khi nhìn số không; overlay hậu kỳ “6.000 bữa cơm” mờ nhanh; NG hít sâu, vai thả lỏng, gật đầu dứt khoát.
   **Thoại/VO:** (không thoại) · **Âm:** Nhịp tim chậm, sting nhẹ.
-* **Shot 3 · Hội thoại · 10s · MS → MCU** · Trong khung: NG + LY. Góc 1 (MS, 0–6s): NG nói; LY cúi xuống ngăn dưới quầy rút máy thanh toán P07, đặt lên quầy trước NG; NG chạm thẻ vào máy. Góc 2 (MCU, 6–10s): màn hình máy overlay hậu kỳ “Thành công”, LY cúi đầu nhẹ.
-  **Thoại/VO:** NG: “Đúng nhu cầu. Tôi lấy chiếc này, giao về nhà nhé.” · **Âm:** Bíp thanh toán.
-* **Shot 4 · Hành động · 7s · MS → CU → MS** · Trong khung: NG + LY. Góc 1 (MS, 0–2s): NG cất thẻ vào túi trong blazer. Góc 2 (CU, 2–4s): LY đặt túi da về chỗ cũ giữa quầy cạnh thẻ giá; overlay hậu kỳ “Giao về nhà”. Góc 3 (MS, 4–7s): LY cúi xuống mở ngăn dưới quầy, thả máy thanh toán vào ngăn; NG đặt hai tay lên mặt quầy.
-  **Thoại/VO:** (không thoại) · **Âm:** Ngăn kéo mở, máy rơi nhẹ vào ngăn.
+* **Shot 3 · Hội thoại · 10s · MS → MCU** · Trong khung: NG + LY. Góc 1 (MS, 0–6s): NG nói; LY cúi xuống ngăn dưới quầy rút máy thanh toán P07, đặt lên quầy trước NG; NG chạm thẻ vào máy, màn hình overlay hậu kỳ “Thành công”. Góc 2 (MCU, 6–10s): LY cúi đầu nhẹ, nói.
+  **Thoại/VO:** NG: “Đúng nhu cầu. Tôi lấy chiếc này, giao về nhà nhé.” LY: “Dạ, em gửi chị hàng mới nguyên hộp ạ.” · **Âm:** Bíp thanh toán.
+* **Shot 4 · Hành động · 8s · MS → CU → MS** · Trong khung: NG + LY. Góc 1 (MS, 0–3s): NG cất thẻ vào túi trong blazer; túi da mẫu vẫn nằm giữa quầy; LY rút từ ngăn dưới quầy hộp giao hàng P38 đã buộc ruy băng. Góc 2 (CU, 3–6s): nhãn trên nắp hộp “GIAO VỀ NHÀ — ĐỖ BẢO NGỌC” (correct spelling); ngón tay NG chạm khẽ lên nhãn, mắt vừa tự hào vừa xót. Góc 3 (MS, 6–8s): LY cúi xuống mở ngăn dưới quầy, đặt hộp P38 và máy thanh toán vào ngăn; NG đặt hai tay lên mặt quầy.
+  **Thoại/VO:** (không thoại) · **Âm:** Ruy băng sột soạt, ngăn kéo mở, hộp đặt xuống êm.
 
 **Cuối cảnh:** NG đứng trái quầy, hai tay đặt trên mặt quầy; túi da P05 nằm giữa quầy cạnh thẻ giá P08; trên quầy không có máy thanh toán; LY đứng phải quầy, đang cúi xuống mở ngăn dưới quầy.
 
-**Hệ quả:** Phóng khoáng +1. Giảm ngân sách; túi giao về nhà, không cầm trong cảnh chung.
+**Hệ quả:** Phóng khoáng +1. Giảm ngân sách; hàng mới nguyên hộp giao về nhà (thấy nhãn tên NG trên hộp), chiếc trên quầy là mẫu trưng bày.
 
 ### S04 · C04 — Hỏi mã giảm giá
 
@@ -282,7 +282,8 @@ flowchart TD
 
 ### Đạo cụ
 
-* **P05 • Túi xách cao cấp** — 28 × 21 × 12 cm, da màu caramel, khóa kim loại vàng mờ, quai cong; luôn nằm giữa quầy. Nhánh mua thì giao về nhà, không ai cầm túi trong cảnh chung.
+* **P05 • Túi xách cao cấp** — 28 × 21 × 12 cm, da màu caramel, khóa kim loại vàng mờ, quai cong; là MẪU TRƯNG BÀY, luôn nằm giữa quầy ở mọi nhánh. Nhánh mua (C03): hàng mới nguyên hộp P38 giao về nhà, không ai cầm túi trong cảnh chung.
+* **P38 • Hộp giao hàng** — Hộp giấy cứng màu kem 34 × 26 × 16 cm, nắp liền, dây ruy băng nâu, không logo; nhãn trắng in “GIAO VỀ NHÀ — ĐỖ BẢO NGỌC” (correct spelling, no gibberish text). Chỉ có ở C03: LY rút từ ngăn dưới quầy, cho NG xem, rồi cất lại vào ngăn trước H1.
 * **P06 • Túi giấy** — 38 × 30 × 15 cm, giấy kem dày, quai dây nâu; mẫu trưng bày rỗng thuộc bộ sưu tập của LY. Đứng trên quầy từ C06 đến hết tập, không ai mang đi.
 * **P07 • Máy thanh toán** — 18 × 8 cm đen mờ, màn hình chèn hậu kỳ; chỉ xuất hiện trong C03, cất xuống ngăn quầy trước H1.
 * **P08 • Thẻ giá** — Giấy ngà 5 × 8 cm, “180.000.000 đ” (overlay), dây nâu; úp ở C01, lật ở C02.
