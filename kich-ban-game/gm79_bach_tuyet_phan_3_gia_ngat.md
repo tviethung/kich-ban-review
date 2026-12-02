@@ -1,6 +1,6 @@
-# KỊCH BẢN PHÂN NHÁNH — BẠCH TUYẾT: KHÔNG CÒN NGỦ NGON — TẬP 3: GIẢ NGẤT
+# KỊCH BẢN PHÂN NHÁNH — BẠCH TUYẾT: KHÔNG CÒN NGỦ NGON — PHẦN 3: GIẢ NGẤT
 
-> Bản kịch bản game `GM79` (`kich-ban-game/79_bach_tuyet_tap_3_gia_ngat`, Asset Studio), sinh tự động từ `scenes.json` bằng `gen_tu_kich_ban_game.py`. Tên EN: *SNOW WHITE: NO LONGER SLEEPING - PART 3: PLAYING DEAD*. Mỗi đoạn **`<shot>` (Ns)** là một shot: hình ảnh mong đợi + câu thoại/độc thoại (bản tiếng Việt để duyệt; bản sản xuất là tiếng Anh).
+> Bản kịch bản game `GM79` (`kich-ban-game/79_bach_tuyet_phan_3_gia_ngat`, Asset Studio), sinh tự động từ `scenes.json` bằng `gen_tu_kich_ban_game.py`. Tên EN: *SNOW WHITE: NO LONGER SLEEPING - PART 3: PLAYING DEAD*. Mỗi đoạn **`<shot>` (Ns)** là một shot: hình ảnh mong đợi + câu thoại/độc thoại (bản tiếng Việt để duyệt; bản sản xuất là tiếng Anh).
 
 **Thể loại:** Cổ tích đen – Bí ẩn – Kinh dị tiết chế · Âu-Mỹ · vương quốc hư cấu Elderwyn · rừng già, căn nhà bảy giường, hầm quan tài, tháp Gương · 3 ngày tới đêm trăng tròn thứ ba
 
@@ -231,7 +231,7 @@ TWIST ENDING. Nhiều tháng sau. Bạch Tuyết ngồi đầu bàn, vòng hoa t
 
 **GƯƠNG (VO):** "Nàng đã có bảy hiệp sĩ của mình."
 
-*Sau kết cục: ⏪ Về lúc giả ngất (Tập 3) → `S01` · Chơi lại từ Tập 1: một người ngoài rừng vẫn chờ tín hiệu của bạn → tập GM75 · `S01`*
+*Sau kết cục: ⏪ Về lúc giả ngất (Phần 3) → `S01` · Chơi lại từ Phần 1: một người ngoài rừng vẫn chờ tín hiệu của bạn → tập GM75 · `S01`*
 
 #### END_PHA_HUY · SPECIAL ENDING – Phá hủy từ bên trong *(Kết phụ)*
 
@@ -245,7 +245,7 @@ TRUE ENDING (bittersweet). Sáng, bảy người lùn trở về tuổi thật t
 
 **END_PHA_HUY_C** (11s) — Sân sau buổi sớm xám: bảy nấm mộ nhỏ thẳng hàng, ống khói nguội; Bạch Tuyết đứng một mình cuối hàng, chiếc trâm bông tuyết gỡ khỏi tóc trong tay.
 
-*Sau kết cục: Chơi lại từ đầu (Tập 1) → tập GM75 · `S01`*
+*Sau kết cục: Chơi lại từ đầu (Phần 1) → tập GM75 · `S01`*
 
 #### END_CHON_NGU · SPECIAL ENDING – Bạch Tuyết chọn ngủ *(Kết phụ)*
 
@@ -259,7 +259,7 @@ TWIST ENDING. Trăng tròn rơi vào giếng trăng. Hiệp sĩ mũ bạc áp g�
 
 **END_CHON_NGU_C** (12s) — Trăm năm sau: rễ cây xuyên trần, hoa dại tràn miệng giếng trăng, bảy tượng đá rêu quỳ quanh quan tài, một tượng nắm mẩu than; vòng ký hiệu vẫn trắng, cô vẫn ngủ bên trong.
 
-*Sau kết cục: ⏪ Về rừng đêm, trước bà lão: chạy về đối mặt cũng là một lựa chọn → `S04_BA_PHIA` · Chơi lại từ đầu (Tập 1) → tập GM75 · `S01`*
+*Sau kết cục: ⏪ Về rừng đêm, trước bà lão: chạy về đối mặt cũng là một lựa chọn → `S04_BA_PHIA` · Chơi lại từ đầu (Phần 1) → tập GM75 · `S01`*
 
 ---
 

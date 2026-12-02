@@ -1,6 +1,6 @@
-# KỊCH BẢN PHÂN NHÁNH — BẠCH TUYẾT: KHÔNG CÒN NGỦ NGON — TẬP 1: KỂ THẬT
+# KỊCH BẢN PHÂN NHÁNH — BẠCH TUYẾT: KHÔNG CÒN NGỦ NGON — PHẦN 1: KỂ THẬT
 
-> Bản kịch bản game `GM75` (`kich-ban-game/75_bach_tuyet_khong_con_ngu_ngon`, Asset Studio), sinh tự động từ `scenes.json` bằng `gen_tu_kich_ban_game.py`. Tên EN: *SNOW WHITE: NO LONGER SLEEPING - PART 1: THE TRUTH*. Mỗi đoạn **`<shot>` (Ns)** là một shot: hình ảnh mong đợi + câu thoại/độc thoại (bản tiếng Việt để duyệt; bản sản xuất là tiếng Anh).
+> Bản kịch bản game `GM75` (`kich-ban-game/75_bach_tuyet_phan_1_ke_that`, Asset Studio), sinh tự động từ `scenes.json` bằng `gen_tu_kich_ban_game.py`. Tên EN: *SNOW WHITE: NO LONGER SLEEPING - PART 1: THE TRUTH*. Mỗi đoạn **`<shot>` (Ns)** là một shot: hình ảnh mong đợi + câu thoại/độc thoại (bản tiếng Việt để duyệt; bản sản xuất là tiếng Anh).
 
 **Thể loại:** Cổ tích đen – Bí ẩn – Kinh dị tiết chế · Âu-Mỹ · vương quốc hư cấu Elderwyn · rừng già, căn nhà bảy giường, hầm quan tài, tháp Gương · 3 ngày tới đêm trăng tròn thứ ba
 

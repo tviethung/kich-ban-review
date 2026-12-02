@@ -1,6 +1,6 @@
-# KỊCH BẢN PHÂN NHÁNH — BẠCH TUYẾT: KHÔNG CÒN NGỦ NGON — TẬP 2: LỜI NÓI DỐI
+# KỊCH BẢN PHÂN NHÁNH — BẠCH TUYẾT: KHÔNG CÒN NGỦ NGON — PHẦN 2: LỜI NÓI DỐI
 
-> Bản kịch bản game `GM78` (`kich-ban-game/78_bach_tuyet_tap_2_loi_noi_doi`, Asset Studio), sinh tự động từ `scenes.json` bằng `gen_tu_kich_ban_game.py`. Tên EN: *SNOW WHITE: NO LONGER SLEEPING - PART 2: THE LIE*. Mỗi đoạn **`<shot>` (Ns)** là một shot: hình ảnh mong đợi + câu thoại/độc thoại (bản tiếng Việt để duyệt; bản sản xuất là tiếng Anh).
+> Bản kịch bản game `GM78` (`kich-ban-game/78_bach_tuyet_phan_2_loi_noi_doi`, Asset Studio), sinh tự động từ `scenes.json` bằng `gen_tu_kich_ban_game.py`. Tên EN: *SNOW WHITE: NO LONGER SLEEPING - PART 2: THE LIE*. Mỗi đoạn **`<shot>` (Ns)** là một shot: hình ảnh mong đợi + câu thoại/độc thoại (bản tiếng Việt để duyệt; bản sản xuất là tiếng Anh).
 
 **Thể loại:** Cổ tích đen – Bí ẩn – Kinh dị tiết chế · Âu-Mỹ · vương quốc hư cấu Elderwyn · rừng già, căn nhà bảy giường, hầm quan tài, tháp Gương · 3 ngày tới đêm trăng tròn thứ ba
 
@@ -249,7 +249,7 @@ BAD. Mở thẳng bằng hình nhìn qua mặt kính quan tài đã khép: mọi
 
 **END_QUAN_TAI_CHO_SAN_C** (11s) — Qua kính: ánh đỏ rời khỏi gương mặt Bạch Tuyết, da cô nhợt dần, mắt vẫn mở; quan tài bị nhấc lên.
 
-*Sau kết cục: ⏪ Về đêm cầm chìa: chạy trốn cần một người chờ ở bìa rừng → `S04_HAM` · Chơi lại từ đầu (Tập 1) → tập GM75 · `S01`*
+*Sau kết cục: ⏪ Về đêm cầm chìa: chạy trốn cần một người chờ ở bìa rừng → `S04_HAM` · Chơi lại từ đầu (Phần 1) → tập GM75 · `S01`*
 
 #### END_MAU_CHO_BAY_NGUOI · SPECIAL ENDING – KẾT: Máu Cho Bảy Người *(Kết phụ)*
 
@@ -269,7 +269,7 @@ BITTERSWEET. BẠCH TUYẾT: 'Ta cho các người. Nhưng đây là lựa chọ
 
 **GƯƠNG (VO):** "Không còn ai là người đẹp nhất nữa."
 
-*Sau kết cục: ⏪ Về lúc Pip kéo khăn: giữ máu mình cũng có cái giá → `S05_PIP` · Chơi lại từ đầu (Tập 1) → tập GM75 · `S01`*
+*Sau kết cục: ⏪ Về lúc Pip kéo khăn: giữ máu mình cũng có cái giá → `S05_PIP` · Chơi lại từ đầu (Phần 1) → tập GM75 · `S01`*
 
 #### END_CHAY_CUNG_THO_SAN · SPECIAL ENDING – KẾT: Chạy Cùng Thợ Săn *(Kết phụ)*
 
@@ -283,7 +283,7 @@ BITTERSWEET. Rạng đông ở cột mốc đá bìa rừng: Garrick phi ngựa 
 
 **GƯƠNG (VO):** "Nàng đi rồi. Luôn có người khác."
 
-*Sau kết cục: ⏪ Về đêm cầm chìa khóa xuống hầm → `S04_HAM` · ⏪ Về ngày thứ hai: có người trong nhà đang cố nói với bạn → `S01` · Chơi lại từ đầu (Tập 1) → tập GM75 · `S01`*
+*Sau kết cục: ⏪ Về đêm cầm chìa khóa xuống hầm → `S04_HAM` · ⏪ Về ngày thứ hai: có người trong nhà đang cố nói với bạn → `S01` · Chơi lại từ đầu (Phần 1) → tập GM75 · `S01`*
 
 #### END_PIP_MO_KHOA · SPECIAL ENDING – KẾT: Pip Mở Khóa *(Kết phụ)*
 
@@ -297,7 +297,7 @@ BITTERSWEET. Rạng đông, Pip dẫn cô chạy tới cột mốc đá ở bìa
 
 **END_PIP_MO_KHOA_C** (11s) — Bên kia ranh giới, Bạch Tuyết ngoảnh lại. Pip đứng một mình phía sau cột mốc, giơ bàn tay đen than vẫy cô.
 
-*Sau kết cục: ⏪ Về lúc Pip kéo khăn quấn cổ xuống → `S05_PIP` · Chơi lại từ đầu (Tập 1) → tập GM75 · `S01`*
+*Sau kết cục: ⏪ Về lúc Pip kéo khăn quấn cổ xuống → `S05_PIP` · Chơi lại từ đầu (Phần 1) → tập GM75 · `S01`*
 
 ---
 

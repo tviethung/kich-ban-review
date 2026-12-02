@@ -2,7 +2,7 @@
 
 | Thẻ phần | |
 |---|---|
-| Tập game | **GM78** · `kich-ban-game/78_bach_tuyet_tap_2_loi_noi_doi/` · 12 hậu kỳ (8 cảnh + 4 kết) |
+| Tập game | **GM78** · `kich-ban-game/78_bach_tuyet_phan_2_loi_noi_doi/` · 12 hậu kỳ (8 cảnh + 4 kết) |
 | Vào từ | Phần 1, `S02`, lựa chọn **2B (Giấu thân phận)** → `S01` của phần này (là cảnh `S03_GIAU` cũ). Mang theo cờ `dao_tho_san` nếu đã chọn 1B |
 | Nhân vật | Bạch Tuyết (18) · Hoàng hậu Morwen · thợ săn Garrick · Aldric · Pip · hiệp sĩ Cedric (mũ giáp kín) · Gương thần (mặt sương) — chi tiết ở **Setup tác phẩm** |
 | Cờ | `dao_tho_san` (mang từ Phần 1, đọc sau `S05_CHAY`) · `pip_tin` (đặt ở 5A, mở 6B) |

@@ -2,7 +2,7 @@
 
 | Thẻ phần | |
 |---|---|
-| Tập game | **GM75** · `kich-ban-game/75_bach_tuyet_khong_con_ngu_ngon/` · 13 hậu kỳ (10 cảnh + 3 kết) |
+| Tập game | **GM75** · `kich-ban-game/75_bach_tuyet_phan_1_ke_that/` · 13 hậu kỳ (10 cảnh + 3 kết) |
 | Mở đầu | Cảnh chung của cả 3 phần: `S01` (thợ săn) và `S02` (lựa chọn 2). Chọn **2A** thì chơi tiếp Phần 1; **2B** sang Phần 2; **2C** sang Phần 3 |
 | Nhân vật | Bạch Tuyết (18) · Hoàng hậu Morwen · thợ săn Garrick · Aldric · Pip · hiệp sĩ Cedric (mũ giáp kín) · Gương thần (mặt sương) — chi tiết ở **Setup tác phẩm** |
 | Cờ | `dao_tho_san` (đặt ở 1B, mang sang Phần 2/3) · `biet_luat_tao` (đặt ở 3A, mở 4C) |

@@ -2,7 +2,7 @@
 
 | Thẻ phần | |
 |---|---|
-| Tập game | **GM79** · `kich-ban-game/79_bach_tuyet_tap_3_gia_ngat/` · 10 hậu kỳ (7 cảnh + 3 kết) |
+| Tập game | **GM79** · `kich-ban-game/79_bach_tuyet_phan_3_gia_ngat/` · 10 hậu kỳ (7 cảnh + 3 kết) |
 | Vào từ | Phần 1, `S02`, lựa chọn **2C (Giả vờ ngất)** → `S01` của phần này (là cảnh `S03_NGHE` cũ). Mang theo cờ `dao_tho_san` nếu đã chọn 1B |
 | Nhân vật | Bạch Tuyết (18) · Hoàng hậu Morwen · thợ săn Garrick · Aldric · Pip · hiệp sĩ Cedric (mũ giáp kín) · Gương thần (mặt sương) — chi tiết ở **Setup tác phẩm** |
 | Cờ | `dao_tho_san` (mang từ Phần 1, mở 8B — đường tới kết True) |
