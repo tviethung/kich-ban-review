@@ -7,8 +7,8 @@
 | Thị trường | Cổ trang Đông Á hư cấu (phủ đệ triều đình), tên nhân vật tiếng Việt · tiền lượng bạc (không xuất hiện trong truyện; bản gốc chưa ghi thị trường) |
 | Thể loại · cơ chế | Cổ trang – Sinh tử cách biệt – Yêu sâu đậm & hy sinh/bảo toàn – Twist người giữ lệnh bài · Trước canh năm, sắc lệnh buộc người có tên khắc trên lệnh bài uống chén độc; Lục Diên lén sửa tên trên lệnh bài từ Vân Khê sang mình để giữ mạng cho cô, còn Vân Khê chọn thu chứng cứ nào trước khi trời sáng và quyết định bỏ chạy, ở lại cùng chết hay đứng ra vạch mặt kẻ dựng ván cờ |
 | Chế độ trạng thái | `free` (2 cờ) |
-| Bối cảnh chính | A: Hành lang điện cổ lúc nửa đêm (cột gỗ, đèn lồng, bàn nhỏ đặt mật thư, ngọc bội, lệnh bài và chén; dùng cho S01–S03, S04_B) · B: Bậc thềm hành lang nhìn ra sân phủ lúc rạng sáng (S04_A, S05, S06) |
-| Nhân vật | `van_khe` Vân Khê (cổ phục ngọc bích/trắng ngà, áo choàng lụa sẫm, trâm cài đơn giản) · `luc_dien` Lục Diên (võ quan/thị vệ, đen – xám khói thêu chỉ bạc) · `han_do_doc` Hàn Đô Đốc (kẻ ra lệnh / cấp trên; áo bào tím sẫm thêu kim tuyến, mũ quan; chỉ lộ diện ở S04_A, S05, S06_B) · quan ngự sử tuần sát (vai phụ không tên, xuất hiện ở kết 1) |
+| Bối cảnh chính | A: Hành lang điện cổ lúc nửa đêm (cột gỗ, đèn lồng, bàn nhỏ đặt mật thư, ngọc bội, lệnh bài và chén; dùng cho S01–S03, S04_B) · B: Bậc thềm hành lang / sân phủ / cửa hông lúc rạng sáng (S04_A, S04_C, S05, S06_A, S06_B, S07_TRUE, S07_BS, S07_BAD) |
+| Nhân vật | `van_khe` Vân Khê (cổ phục ngọc bích/trắng ngà, áo choàng lụa sẫm, trâm cài đơn giản) · `luc_dien` Lục Diên (võ quan/thị vệ, đen – xám khói thêu chỉ bạc) · `han_do_doc` Hàn Đô Đốc (kẻ ra lệnh / cấp trên; áo bào tím sẫm thêu kim tuyến, mũ quan; lộ diện ở S04_A, S05, S06_B, S07_TRUE, S07_BAD; được nhắc tên từ S02_C) · quan ngự sử tuần sát (vai phụ không tên, xuất hiện ở S07_TRUE, S07_BAD và giọng đọc án ở S07_BS) |
 | Cờ | `dau_an_la=true` · **DẤU ẤN LẠ** · đặt ở 1B, đọc ở 4A và 5A · gợi ý khóa: "Em chưa phát hiện dấu ấn lạ trên mật thư" / "You have not found the foreign seal on the letter" · `giu_the_bai=true` · **THẺ BÀI** · đặt ở 2A, đọc ở 4A và 5A · gợi ý khóa: "Em chưa cầm theo thẻ bài đã bị tráo" / "You are not carrying the swapped token" |
 | Cờ là gì? | **DẤU ẤN LẠ**: Vân Khê đã nhận ra con dấu mực đỏ ngả nâu lệch trên mật thư — dấu riêng của phủ Hàn Đô Đốc. **THẺ BÀI**: chiếc lệnh bài đã bị sửa tên, mặt sau còn số hiệu của phủ Hàn; Vân Khê đang cầm nó trong tay. Có cả hai thì mới đủ chứng cứ để vạch mặt kẻ ra lệnh trước quan ngự sử |
 | Kết cục | `END_BINH_MINH_CUNG_SONG` (True, cần cả hai cờ, chọn 4A hoặc 5A) · `END_SONG_TIEP_VIET_SU_THAT` (Bittersweet, chọn 4B hoặc 5C) · `END_SINH_TU_KHONG_ROI` (Bad / bi tráng, chọn 4C hoặc 5B) |
@@ -92,7 +92,7 @@ flowchart TD
 
 **Diễn biến:**
 
-**Shot 1 · Trung cảnh:** Vân Khê giữ chặt tay Lục Diên, không buông; ngọc bội trong tay cô còn hơi ấm từ đai lưng anh.
+**Shot 1 · Trung cảnh:** Vân Khê giữ chặt tay Lục Diên, không buông; ngọc bội trong tay cô còn hơi ấm từ đai lưng anh, nơi anh giấu nó suốt ba ngày trước khi đặt lên bàn đêm nay.
 
 **Shot 2 · Cận cảnh:** Ánh mắt anh chùng xuống vì thương xót khi thấy cô cố chấp giữ lấy ranh giới sinh tử.
 
@@ -130,7 +130,7 @@ Lục Diên khựng lại khi nhận ra cô đã chạm tới phần sự thật
 
 **Shot 1 · Trung cảnh:** Thị vệ tuần đêm dừng ở bậc thềm, ánh đèn quét nhẹ qua mặt Lục Diên.
 
-**Shot 2 · Cận cảnh:** Vân Khê kéo vạt áo choàng phủ lên mật thư; ngọc bội rơi gọn vào lòng bàn tay Lục Diên.
+**Shot 2 · Cận cảnh:** Vân Khê kéo vạt áo choàng phủ lên mật thư; ngọc bội đã nằm gọn trong lòng bàn tay Lục Diên.
 
 **Shot 3 · Cận mặt & thoại:**
 
@@ -206,9 +206,9 @@ Tiếng trống canh bốn vang ngoài sân phủ; chỉ còn một canh.
 
 Hai người bước ra bậc thềm khi ngoài sân tiếng bước chân đã tới gần.
 
-### S04_C · Chén sứ qua sân — Bậc thềm hành lang, sát canh bốn (cảnh chung)
+### S04_C · Chén sứ qua sân — Bậc thềm hành lang, sau tiếng trống canh bốn (cảnh chung)
 
-**Bối cảnh & neo không gian:** Bậc thềm hành lang nhìn ra sân phủ; một thị nô bưng khay chén sứ đậy nắp đi ngang sân về phía hành lang; xa xa cổng phủ có ánh đuốc của đoàn ngự sử.
+**Bối cảnh & neo không gian:** Bậc thềm hành lang nhìn ra sân phủ; Vân Khê và Lục Diên đứng sát nhau (ở đường 2A, Lục Diên vừa bước vội ra bên cô, Hàn Đô Đốc lùi về giữa sân), mật thư gấp trong tay áo Vân Khê; một thị nô bưng khay chén sứ đậy nắp đi ngang sân về phía hành lang; xa xa cổng phủ có ánh đuốc của đoàn ngự sử.
 
 **Ánh sáng & màu sắc:** Sương sớm xanh bạc, ánh đuốc cam xa xa; đèn lồng hành lang đang lụi dần.
 
@@ -216,7 +216,7 @@ Hai người bước ra bậc thềm khi ngoài sân tiếng bước chân đã 
 
 **Shot 1 · Trung cảnh:** Thị nô bưng khay, bước chậm giữa hai hàng thị vệ; nắp chén khẽ gõ vào khay theo nhịp chân.
 
-**Shot 2 · Cận cảnh:** Vân Khê nhìn khay rồi nhìn Lục Diên, tay nắm chặt hơn.
+**Shot 2 · Cận cảnh:** Vân Khê nhìn khay rồi nhìn Lục Diên, tay siết chặt hơn quanh mật thư trong tay áo.
 
 **Shot 3 · Cận mặt & thoại:**
 
@@ -226,7 +226,7 @@ Hai người bước ra bậc thềm khi ngoài sân tiếng bước chân đã 
 
 ### S05 · TWIST KẺ RA LỆNH & RANH GIỚI SINH TỬ — Bậc thềm hành lang nhìn ra sân phủ lúc rạng sáng
 
-**Bối cảnh & neo không gian:** Bậc thềm gỗ đá của hành lang điện cổ nhìn ra sân phủ rộng khi trời bắt đầu hửng sáng, đèn lồng vàng nhạt hòa ánh sương sớm và cửa điện mở hé phía sau; Hàn Đô Đốc đứng giữa sân với hai thị vệ; một thị nô bưng khay có chén sứ đậy nắp.
+**Bối cảnh & neo không gian:** Bậc thềm gỗ đá của hành lang điện cổ nhìn ra sân phủ rộng khi trời bắt đầu hửng sáng, đèn lồng vàng nhạt hòa ánh sương sớm và cửa điện mở hé phía sau; Hàn Đô Đốc đứng giữa sân với hai thị vệ; một thị nô bưng khay có chén sứ đậy nắp; lệnh bài nằm trong tay Vân Khê nếu cô đã đi 2A, còn không thì ở đai lưng Lục Diên.
 
 **Ánh sáng & màu sắc:** Ánh sáng rạng sáng xanh bạc hòa sắc đèn lồng vàng ấm, làm bật lên cú bẻ lái khi kẻ chủ mưu lộ diện và lằn ranh sống – chết được phơi bày.
 
@@ -234,7 +234,7 @@ Hai người bước ra bậc thềm khi ngoài sân tiếng bước chân đã 
 
 **Shot 1 · Trung cảnh:** Vân Khê và Lục Diên đứng trên bậc thềm khi sắc lệnh cuối cùng vang lên giữa sân phủ mờ sương: Hàn Đô Đốc đọc to, giọng ôn tồn.
 
-**Shot 2 · Cận cảnh:** Dấu ấn trên mật thư cho thấy chính Hàn Đô Đốc mới là người đã dựng màn kịch tráo thư để thâu tóm quyền lực, còn Lục Diên đã đổi phần độc, lệnh bài để giữ mạng cho Vân Khê.
+**Shot 2 · Cận cảnh:** Lục Diên nói rõ chính Hàn Đô Đốc dựng màn tráo thư để thâu tóm quyền lực, còn anh đã đổi tên trên lệnh bài để giữ mạng cho Vân Khê; nếu đã dò mật thư ở 1B, cô nhận ra con dấu lệch trên thư trùng với dấu trên sắc lệnh Hàn đang đọc, còn không thì cô chỉ có lời anh.
 
 **Shot 3 · Cận mặt & thoại:**
 
@@ -258,9 +258,9 @@ Hai người bước ra bậc thềm khi ngoài sân tiếng bước chân đã 
 
 **Diễn biến:**
 
-**Shot 1 · Trung cảnh:** Lục Diên dẫn Vân Khê tới cửa hông, đặt ngọc bội vào tay cô làm lệnh thông hành, kèm một gói nhỏ bọc vải chứa chứng cứ anh đã giữ.
+**Shot 1 · Trung cảnh:** Lúc Hàn Đô Đốc quay ra cổng nghênh ngự sử, Lục Diên dẫn Vân Khê tới cửa hông, đặt ngọc bội vào tay cô làm lệnh thông hành, kèm một gói nhỏ bọc vải chứa chứng cứ anh đã giữ.
 
-**Shot 2 · Cận cảnh:** Tay cô run khi nắm ngọc bội còn ấm. Trống canh bốn dứt, chỉ còn nhịp thở chờ canh năm.
+**Shot 2 · Cận cảnh:** Tay cô run khi nắm ngọc bội còn ấm. Tiếng trống canh bốn đã tắt từ lâu, chỉ còn nhịp thở chờ canh năm.
 
 **Shot 3 · Cận mặt & thoại:**
 
@@ -308,7 +308,7 @@ Quan ngự sử đã bước vào cổng phủ, đám thị vệ lặng người
 
 ### S07_TRUE · Phơi bày trước ngự sử — Sân phủ lúc rạng sáng
 
-**Bối cảnh & neo không gian:** Sân phủ rộng khi ánh đuốc của đoàn ngự sử đã vào tới giữa sân; Hàn Đô Đốc đứng cạnh thị nô bưng chén; Vân Khê đứng trước ngự sử, tay giơ lệnh bài và mật thư.
+**Bối cảnh & neo không gian:** Sân phủ rộng khi ánh đuốc của đoàn ngự sử đã vào tới giữa sân; Hàn Đô Đốc đứng cạnh thị nô bưng chén; Vân Khê đứng trước ngự sử, tay giơ lệnh bài và mật thư; Lục Diên đứng bên bậc thềm giữa hai thị vệ (ở đường 4A, anh vừa chạy theo cô ra sân).
 
 **Ánh sáng & màu sắc:** Ánh bình minh chiếu từ mái hiên xuống nền đá, ánh đuốc nhạt dần; tông xanh bạc – vàng nhạt.
 
@@ -326,7 +326,7 @@ Quan ngự sử đã bước vào cổng phủ, đám thị vệ lặng người
 
 ### S07_BS · Đi qua cánh cửa — Cửa hông sân phủ, rạng sáng
 
-**Bối cảnh & neo không gian:** Cửa hông bằng gỗ nhỏ ở góc sân phủ dưới mái hiên tối; phía sau xa xa là bậc thềm với bóng Lục Diên đang bước ra sân.
+**Bối cảnh & neo không gian:** Dù từ cửa hông (4B) hay từ bậc thềm (5C, khi Lục Diên vừa dúi ngọc bội và gói chứng cứ vào tay cô rồi đẩy cô về phía cửa hông lúc thị vệ tránh đường cho ngự sử), Vân Khê đang cầm ngọc bội và gói chứng cứ. Cửa hông bằng gỗ nhỏ ở góc sân phủ dưới mái hiên tối; phía sau xa xa là bậc thềm với bóng Lục Diên đang bước ra sân.
 
 **Ánh sáng & màu sắc:** Ánh sáng xanh bạc mỏng, hơi thở thành khói trắng; tiếng trống canh năm vang ở xa.
 
@@ -356,7 +356,7 @@ Trên bậc thềm, Lục Diên nhìn theo bóng cô, rồi quay lại nhận á
 
 **Shot 3 · Cận mặt & thoại:**
 
-**Quan ngự sử:** "Người giữ lệnh bài, uống."
+**Quan ngự sử:** "Người có tên khắc trên lệnh bài, uống."
 
 **Vân Khê:** "Thiếp uống cùng chàng."
 
@@ -409,6 +409,16 @@ Qua `S07_BAD`, đến từ 4C hoặc 5B, với bất kỳ tổ hợp cờ nào. 
 * Cách ra bậc thềm ở S02→S03: mô tả rõ (tiếng trống canh bốn, 2A một mình cầm thẻ bài, 2B hai người ra khi bước chân tới gần). Giữ nguyên lời thoại gốc ở S01, S03, S05 và các kết.
 * Sửa lỗi chữ trong bản gốc: "phủ phủ sương đêm" thành "đẫm sương đêm"; câu "vàng nhạt nhạt nhòa" của S04 không còn dùng.
 * Bỏ phần "Prompt AI" gốc. Mỗi khung ≤ 2 nhân vật có tên; S05 có 3 người có tên trong cùng cảnh nhưng dựng luân phiên.
+
+**Sửa logic (vòng kiểm tra)**
+* Thẻ tập: sửa danh sách bối cảnh B (thiếu `S04_C`, `S06_A`, `S07_*`), vai Hàn Đô Đốc (lộ diện cả ở `S07_TRUE`/`S07_BAD`, được nhắc từ `S02_C`) và ngự sử (không chỉ ở kết 1).
+* `S02_A`: ngọc bội "còn ấm từ đai lưng" nhưng đã nằm trên bàn từ `S01` → thêm anh giấu ba ngày rồi mới đặt lên bàn; `S02_C`: ngọc bội "rơi vào tay" bỏ vì đường 1B cô không cầm.
+* `S04_C`: thêm cầu nối cho đường 2A (Lục Diên bước ra bên cô, Hàn lùi về giữa sân) và mật thư trong tay áo Vân Khê, để 4A/5A có vật mà giơ; đổi "sát canh bốn" thành "sau tiếng trống canh bốn" (trống đã điểm cuối `S03`); `S06_A` bỏ "trống canh bốn dứt" lặp.
+* `S05` shot 2: không còn tự cho Vân Khê thấy dấu ấn lạ ở mọi đường (làm vô hiệu cờ `dau_an_la`); chỉ đường 1B mới nhận ra con dấu; thêm vị trí lệnh bài theo cờ `giu_the_bai`.
+* `S06_A`: thêm Hàn quay ra cổng nghênh ngự sử để Lục Diên đưa Vân Khê tới cửa hông.
+* `S07_BS`: thêm cầu nối đường 5C (ngọc bội và chứng cứ được trao trên bậc thềm) vì kết này nhận từ cả 4B lẫn 5C.
+* `S07_TRUE`: Lục Diên có mặt trong cảnh (kết 1 có thoại của anh). `S07_BAD`: "Người giữ lệnh bài" → "Người có tên khắc trên lệnh bài" (đường 2A lệnh bài ở tay Vân Khê nhưng tên khắc là Lục Diên).
+* Chưa sửa: 4C và 5B cùng dẫn tới `END_SINH_TU_KHONG_ROI` (lựa chọn gần giống nhau, giữ vì mỗi nút nằm ở nhánh S06 khác nhau).
 * Thêm 5 cảnh mới (tổng 14 cảnh + 3 kết = 17): `S02_C` (thị vệ tuần đêm báo tên Hàn Đô Đốc từ sớm, để S04_A không nhảy vai), `S04_C` (chén sứ qua sân, ánh đuốc ngự sử, bắc cầu tới S05), và 3 cảnh dẫn vào kết `S07_TRUE`, `S07_BS`, `S07_BAD`. Nút 4/5 nay trỏ vào S07, rồi mới tới kết.
 
 **Thời lượng ước tính** (mỗi cảnh ~28–35s, kết ~20–30s; mọi đường đều qua 10 cảnh trước kết; tổng 14 cảnh + 3 kết = 17):

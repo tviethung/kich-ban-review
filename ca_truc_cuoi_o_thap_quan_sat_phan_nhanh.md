@@ -123,7 +123,7 @@ Shot 2 (7s · Cận cảnh): Trên màn hình hiện lại dấu hiệu can thi�
 
 Shot 3 (8s · Trung cảnh): Nhật Khang tháo nhẹ một bên tai nghe, ánh mắt sắc bén nhìn về phía cửa ra vào.
 
-Shot 4 (10s · Cận mặt & thoại): **Nhật Khang:** "Không có thứ gì ở ngoài kia cả." — Đầu dây bên kia khựng lại: "Cậu nhận ra nhanh hơn tôi nghĩ."
+Shot 4 (10s · Cận mặt & thoại): **Nhật Khang:** "Không có thứ gì ở ngoài kia cả." — Bộ đàm vẫn mở, đầu dây bên kia khựng lại: "Cậu nhận ra nhanh hơn tôi nghĩ."
 
 **[LỰA CHỌN 2: Khóa hay đẩy ngược?]**
 * **2A** · Khóa chặt hệ thống điều khiển và giữ nguyên vị trí → `S03_A`
@@ -138,7 +138,7 @@ Shot 4 (10s · Cận mặt & thoại): **Nhật Khang:** "Không có thứ gì �
 
 Shot 1 (8s · Cận cảnh): Khang nhập mã ca; mọi lệnh điều khiển chuyển sang chế độ niêm phong, bàn phím tối đi.
 
-Shot 2 (8s · Trung cảnh): Bộ đàm gắt lên: "Mở khóa. Chỉ một phút thôi" — rồi tắt hẳn khi Khang cắt kênh phụ.
+Shot 2 (8s · Trung cảnh): Bộ đàm gắt lên: "Mở khóa. Chỉ một phút thôi" — rồi tắt hẳn khi Khang cắt kênh bộ đàm đang gọi.
 
 Shot 3 (8s · Toàn cảnh): Đồng hồ chỉ 03:30; từ cầu thang sắt vọng lên tiếng bước chân đều, chậm, đi lên từng bậc.
 
@@ -170,13 +170,13 @@ Shot 4 (8s · Cận cảnh): Khang ghi một chữ lên tờ giấy nhớ: "Hạ
 
 **Shot & góc quay:**
 
-Shot 1 (7s · Trung cảnh): Hơn một tiếng đã trôi; tiếng động ngoài hành lang (bước chân hoặc tiếng bíp) bất ngờ tắt hẳn, khiến Khang càng không dám rời mắt khỏi bàn.
+Shot 1 (7s · Trung cảnh): Gần một tiếng đã trôi; tiếng động ngoài hành lang (bước chân hoặc tiếng bíp) bất ngờ tắt hẳn, khiến Khang càng không dám rời mắt khỏi bàn.
 
 Shot 2 (8s · Cận cảnh): Trên màn radar vịnh Đá Chìm, một chấm sáng không số hiệu, đã tắt định danh, đang tiến chậm vào vịnh.
 
 Shot 3 (8s · Cận cảnh): Khang lật sổ trực: ô "an toàn – đã kiểm tra" của vịnh Đá Chìm còn trống, chờ chữ ký ca trực; anh chợt hiểu thứ bị nhắm tới là con dấu của chính mình.
 
-Shot 4 (7s · Cận mặt): Khang nhìn đồng hồ chỉ 04:20, rồi nhìn cánh cửa khép hờ; ngoài hành lang có tiếng bước chân đều dừng lại ngay sau cánh cửa.
+Shot 4 (7s · Cận mặt): Khang nhìn đồng hồ chỉ 04:20, rồi nhìn cánh cửa khép hờ; ngoài hành lang im phăng phắc, nặng như có ai đang đứng đợi sau cánh cửa.
 
 → `S04`.
 
@@ -187,7 +187,7 @@ Shot 4 (7s · Cận mặt): Khang nhìn đồng hồ chỉ 04:20, rồi nhìn c�
 
 **Shot & góc quay:**
 
-Shot 1 (7s · Trung cảnh): Cửa phòng điều khiển mở ra; Vĩnh xuất hiện ở lối đi với vẻ điềm tĩnh, tay cầm hộp điều khiển phụ có ăng-ten ngắn.
+Shot 1 (7s · Trung cảnh): Cửa phòng điều khiển mở ra; Vĩnh xuất hiện ở lối đi với vẻ điềm tĩnh, tay cầm hộp điều khiển phụ có ăng-ten ngắn; trước khi ra cửa Khang đã kẹp bộ ghi dự phòng vào thắt lưng và nhét nắm dây rút từ hộp dụng cụ vào túi áo.
 
 Shot 2 (8s · Cận cảnh): Gương mặt Nhật Khang đanh lại khi ghép nối toàn bộ lý do của ca trực bất thường này: giọng bộ đàm chính là giọng người đứng trước mặt.
 
@@ -229,7 +229,7 @@ Shot 2 (9s · Trung cảnh): Khang kéo dài câu chuyện, hỏi "một phút �
 
 Shot 3 (9s · Cận mặt & thoại): **Vĩnh:** "Năm giờ rưỡi có tàu vào vịnh Đá Chìm. Chỉ cần dấu 'an toàn' trên sổ trực. Ông Hạ lo phần còn lại."
 
-Shot 4 (8s · Trung cảnh): Vĩnh nhận ra đèn đỏ, lao vào Khang; Khang né, ghì anh ta vào tay vịn và siết dây rút. Hộp phụ vẫn kêu bíp yếu trên sàn.
+Shot 4 (8s · Trung cảnh): Vĩnh nhận ra đèn đỏ, lao vào Khang; Khang né, ghì anh ta vào tay vịn và siết dây rút. Hộp phụ vẫn kêu bíp yếu trên sàn; Khang đạp tháo nắp, giật dây nguồn cho tới khi đèn đỏ tắt hẳn.
 
 → `S06`.
 
@@ -282,9 +282,9 @@ Shot 1 (7s · Cận mặt & thoại): **Nhật Khang:** "Ai đã ra lệnh cho V
 
 Shot 2 (7s · Cận cảnh): Đầu dây bên kia im lặng; trên màn hình, đồng hồ cuộc gọi đếm: một, hai, ba giây.
 
-Shot 3 (7s · Cận mặt & thoại): **Ông Hạ (qua máy):** "Cậu mệt rồi, Khang. Về nghỉ đi."
+Shot 3 (7s · Cận mặt & thoại): **Ông Hạ (qua máy):** "Cậu mệt rồi, Khang. Về nghỉ đi." — rồi cúp máy.
 
-Shot 4 (7s · Cận cảnh): Khang liếc xuống những gì anh có trong tay: bộ ghi dự phòng ở thắt lưng nếu đã đi 3B, tờ giấy nhớ "2 giây" nếu đã đi 2B, hoặc chỉ mặt bàn trống.
+Shot 4 (7s · Cận cảnh): Khang liếc xuống những gì anh có trong tay và nhắc đúng thứ đó với đầu dây đã cúp: bộ ghi dự phòng ở thắt lưng nếu đã đi 3B ("Tôi đã ghi lại hết"), tờ giấy nhớ "2 giây" nếu đã đi 2B, hoặc chỉ mặt bàn trống.
 
 → Kiểm tra: đã bật ghi âm (đi 3B) hoặc đã đẩy ngược tín hiệu (đi 2B): có → `END_DAU_MOI_BI_MAT`; không → `END_CA_TRUC_IM_LANG`.
 
@@ -295,7 +295,7 @@ Shot 4 (7s · Cận cảnh): Khang liếc xuống những gì anh có trong tay:
 
 **Shot & góc quay:**
 
-Shot 1 (7s · Cận cảnh): Khang cắm thẻ niêm phong có dòng "CAN THIỆP THỦ CÔNG · MÃ CA 07" vào cổng riêng của thanh tra.
+Shot 1 (7s · Cận cảnh): Khang cắm thẻ niêm phong có dòng "CAN THIỆP THỦ CÔNG · MÃ CA 07" vào cổng riêng của thanh tra; nếu đã đi 3B, anh gửi kèm tệp ghi âm lấy từ bộ ghi dự phòng.
 
 Shot 2 (7s · Cận cảnh): Thanh tiến độ chạy từng nấc; điện thoại trung tâm vẫn reo, Khang không nhấc máy.
 
@@ -332,6 +332,15 @@ Khang giữ được trạm đêm nay nhưng dòng "có can thiệp" không bao 
 * Thêm 4 cảnh mới (14 cảnh + 3 kết = 17): `S03` (cầu nối trung lập trước twist: radar thấy tàu không số, sổ trực chờ chữ ký của Khang, để mục đích và con dấu có trước khi Vĩnh nói) và `S07_A`/`S07_B`/`S07_C` (mỗi lựa chọn 4 có cảnh hệ quả riêng dẫn vào kết cục); không còn nút nào nhảy thẳng từ lựa chọn vào kết.
 * Thêm mốc thời gian (01:40 → 02:10 → 03:30 → 04:20 → 05:10 → 06:05 → 06:10) để S04 nằm đúng trước giờ tàu cập vịnh; bỏ phần Prompt AI (Mức 1 không có prompt).
 * Khang ở S04 vẫn đứng ngưỡng cửa phòng điều khiển (không rời bàn), khớp câu thoại "Tiếc là tôi chưa bao giờ rời đi".
+
+**Sửa logic (vòng kiểm tra)**
+* `S02`: "đầu dây khựng lại" thêm "bộ đàm vẫn mở" để đúng cả đường 1A (Khang chưa đáp máy).
+* `S03_A`: bỏ "cắt kênh phụ" (đường 1A chưa thấy nhãn KÊNH PHỤ) → "cắt kênh bộ đàm đang gọi".
+* `S03`: "Hơn một tiếng" (03:30→04:20) sửa "Gần một tiếng"; shot 4 bỏ "bước chân" (đường 2B chỉ có tiếng bíp) → im lặng như có người đứng đợi.
+* `S04`: Khang kẹp bộ ghi dự phòng và nhét dây rút vào túi trước khi ra cửa, để dây rút ở `S05_A` và bộ ghi ở `S05_B` có nguồn trên cả hai đường.
+* `S05_B`: Khang tháo nguồn hộp phụ sau khi trói Vĩnh, khớp `S06` (hộp phụ "đã vô hiệu hóa", chấm radar lùi).
+* `S07_B`: Hạ cúp máy; Khang nhắc đúng thứ anh có (ghi âm / giấy nhớ), khớp mô tả kết `END_DAU_MOI_BI_MAT`.
+* `S07_C`: nếu đã đi 3B, gửi kèm tệp ghi âm, khớp kết True ("nhật ký và ghi âm cùng một đường truyền").
 
 **Kiểm tra tổ hợp cờ ở lựa chọn có khóa (LỰA CHỌN 4)**
 * CÓ NHẬT KÝ = không: mở 4A, 4B (2 nút), 4C khóa có lý do.

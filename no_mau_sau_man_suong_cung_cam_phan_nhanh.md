@@ -46,13 +46,13 @@ flowchart TD
 ---
 
 ### S01 · Hành lang cung cấm lúc nửa đêm — Tề Minh gieo kẽ hở sổ trực (~40s)
-**Bối cảnh & neo không gian:** Hành lang cung điện gỗ cổ phủ sương đêm, cột son/gỗ sẫm, đèn lồng vàng ấm treo dọc lối đi, bàn nhỏ đặt hồ sơ cũ và chiếc trâm cài (trâm của mẹ Vân Chi, thu làm vật chứng, nằm trong túi gấm niêm phong bằng sáp đỏ). Cuối hành lang là bình phong gỗ, sau bình phong là cánh cửa mật đạo; Tiêu Dực đứng quay lưng ở cửa sổ cuối hành lang.
+**Bối cảnh & neo không gian:** Hành lang cung điện gỗ cổ phủ sương đêm, cột son/gỗ sẫm, đèn lồng vàng ấm treo dọc lối đi, bàn nhỏ đặt hồ sơ cũ và chiếc trâm cài (trâm của mẹ Vân Chi, thu làm vật chứng, nằm trong túi gấm niêm phong bằng sáp đỏ). Cuối hành lang là bình phong gỗ, sau bình phong là cánh cửa mật đạo; Tiêu Dực đứng quay lưng ở cửa sổ phía đầu hành lang (xa bình phong).
 
 **Ánh sáng & màu sắc:** Ánh đèn lồng vàng trầm hòa sắc sương đêm xanh xám; sắc đỏ nổi bật của Vân Chi tương phản rõ rệt giữa không gian cung đình trầm tối.
 
 **Shot & góc quay:**
 
-Shot 1 (Toàn cảnh): Hành lang cung cấm lúc nửa đêm; Vân Chi đứng gần bàn nhỏ, Tề Minh đứng gần cột gỗ nhưng chủ động bước nửa nhịp lên phía bàn; Tiêu Dực chỉ là bóng quay lưng ở cuối hành lang.
+Shot 1 (Toàn cảnh): Hành lang cung cấm lúc nửa đêm; Vân Chi đứng gần bàn nhỏ, Tề Minh đứng gần cột gỗ nhưng chủ động bước nửa nhịp lên phía bàn; Tiêu Dực chỉ là bóng quay lưng ở đầu hành lang, phía cửa sổ.
 
 Shot 2 (Trung cảnh): Tề Minh liếc nhìn cuốn hồ sơ cũ rồi nhìn Vân Chi, chỉ ra chi tiết thời gian trên bản án không khớp với sổ trực đêm năm xưa.
 
@@ -153,6 +153,8 @@ Shot 3 (Cận cảnh): Tiêu Dực quay mặt đi, bàn tay đặt lên án — 
 ### S03 · Bên bàn hồ sơ giữa sương đêm — Tề Minh trao mảnh chứng cứ then chốt (~35s)
 **Bối cảnh & neo không gian:** Bàn nhỏ đặt hồ sơ cũ và túi gấm đựng chiếc trâm cài, cột gỗ sẫm, đèn lồng vàng ấm và sân cung sương đêm phía sau.
 
+**Cầu nối theo tuyến:** từ `S02_A`/`S02_A2`, Vân Chi và Tề Minh rời bình phong về bàn, Tiêu Dực từ đầu hành lang bước lại vì nghe động; từ `S02_B` (3A), Tiêu Dực vừa tự đọc hết dòng chữ mờ, tay vẫn giữ sổ trực, Tề Minh bước ra khỏi cột gỗ; từ `S02_B2`, Tiêu Dực đã thôi ngăn cản.
+
 **Ánh sáng & màu sắc:** Ánh đèn lồng vàng ấm chiếu rõ nét mặt kiên cường của Vân Chi, sự thận trọng của Tiêu Dực và nỗi dằn vặt của Tề Minh.
 
 **Shot & góc quay:**
@@ -168,7 +170,7 @@ Shot 3 (Cận mặt & thoại):
 **Vân Chi:** "Dấu triện này... ta đã thấy nó một lần, trên túi niêm phong hồ sơ vụ án cha mẹ ta. Ta cần biết nó là của ai."
 
 **[LỰA CHỌN 4: Cầm chứng cứ thế nào?]**
-* **4A** · Cầm mảnh thẻ bài và hồ sơ bước ra bậc thềm, buộc sự thật ra ánh sáng; Tề Minh đi cùng làm người chứng → `S04_A` (đặt cờ `loi_te_minh`)
+* **4A** · Cầm mảnh thẻ bài, hồ sơ và túi gấm đựng trâm bước ra bậc thềm, buộc sự thật ra ánh sáng; Tề Minh đi cùng làm người chứng → `S04_A` (đặt cờ `loi_te_minh`)
 * **4B** · Giữ mảnh thẻ bài trên tay, nhìn thẳng Tiêu Dực để xem anh chọn huyết thống hay sự thật → `S04_B` (đặt cờ `tieu_duc_ngo`)
 
 ### S04_A · Tề Minh kể lại đêm trực — Bậc thềm hành lang gần sáng (~35s)
@@ -191,7 +193,7 @@ Shot 2 (Cận mặt & thoại):
 → `S05`.
 
 ### S04_B · Một khắc cho Tiêu Dực — Bậc thềm hành lang gần sáng (~35s)
-**Bối cảnh & neo không gian:** Bậc thềm gỗ cổ nhìn ra sân cung, bàn đá nhỏ đặt mảnh thẻ bài; Tề Minh đứng xa ở cột gỗ, ngoài khung hình.
+**Bối cảnh & neo không gian:** Bậc thềm gỗ cổ nhìn ra sân cung, bàn đá nhỏ đặt hồ sơ và túi gấm đựng trâm; Tề Minh đứng xa ở cột gỗ, ngoài khung hình.
 
 **Ánh sáng & màu sắc:** Sương mỏng tan dần, ánh sáng xanh bạc phủ lên mảnh thẻ bài.
 
@@ -224,7 +226,7 @@ Shot 2 (Cận mặt & thoại):
 
 **Vân Chi:** "Nợ máu của cha mẹ ta không thể lấy danh dự của một dòng họ ra che giấu."
 
-**Tiêu Dực (giọng trầm đanh, dứt khoát):** "Nếu phụ thân ta đã phạm tội... ta sẽ không dùng quyền lực của mình để bao che cho sai lầm ấy nữa."
+**Tiêu Dực (giọng trầm đanh, dứt khoát):** "Nếu phụ thân ta đã phạm tội... ta sẽ không dùng quyền lực của mình để bao che. Còn phơi bày thế nào, ta chưa dám hứa."
 
 Shot 3 (Lia máy ngang): Tề Minh gật đầu trầm mặc bên cạnh, còn Vân Chi và Tiêu Dực đứng ngang hàng trước ánh bình minh đang lên.
 
@@ -266,9 +268,9 @@ Shot 2 (Cận mặt): Vân Chi đứng hiên ngang giữa sân cung, ánh mắt 
 
 **Shot & góc quay:**
 
-Shot 1 (Trung cảnh): Vân Chi bước tới cổng với hồ sơ và mảnh thẻ bài trong tay; một viên quan chặn lại, giọng cao: "Theo lệnh phủ Thái phó, mọi hồ sơ cũ phải nộp lại."
+Shot 1 (Trung cảnh): Vân Chi bỏ lại Tiêu Dực và Tề Minh trên bậc thềm, một mình bước tới cổng với hồ sơ, mảnh thẻ bài và túi gấm đựng trâm trong tay; một viên quan chặn lại, giọng cao: "Theo lệnh phủ Thái phó, mọi hồ sơ cũ phải nộp lại."
 
-Shot 2 (Cận cảnh): Vệ binh giật hồ sơ và mảnh thẻ bài khỏi tay nàng; chiếc trâm rơi xuống nền đá.
+Shot 2 (Cận cảnh): Vệ binh giật hồ sơ và mảnh thẻ bài khỏi tay nàng; túi gấm đựng trâm rơi xuống nền đá.
 
 Shot 3 (Toàn cảnh): Vân Chi đứng một mình trước cổng đóng; phía xa, bóng Tề Minh khuất sau góc tường.
 
@@ -355,3 +357,10 @@ Một mình mang chứng cứ vào cung, Vân Chi bị chặn ở cổng; hồ s
 **Kiểm tra tổ hợp cờ ở LỰA CHỌN 5:** (`loi_te_minh`, `tieu_duc_ngo`) = (1,0): mở 5B, 5C · (0,1): mở 5A, 5C · (1,1): mở cả 3 · (0,0): không thể xảy ra.
 
 **Lựa chọn yếu nhất:** 2B (chỉ lấy dấu vết, không ràng buộc Tề Minh) — chỉ khác 2A ở chỗ không đặt cờ; khác biệt thật nằm ở LỰA CHỌN 4.
+
+**Sửa logic (vòng kiểm tra)**
+* `S01`/`S02_A`: Tiêu Dực đứng ở cửa sổ "cuối" hành lang trùng chỗ bình phong/mật đạo nhưng `S02_A` lại để anh ở "đầu" hành lang → thống nhất: bình phong ở cuối, Tiêu Dực ở đầu hành lang.
+* `S03`: thêm "Cầu nối theo tuyến" (ai đứng đâu khi vào cảnh; 3A có Tiêu Dực tự đọc hết dòng mờ để cờ `tieu_duc_ngo` có hình ảnh).
+* `S05`: câu của Tiêu Dực không còn cam kết "không bao che" tuyệt đối/dứt khoát — mâu thuẫn với lựa chọn 5A bị khóa "chưa tự đối mặt" trên tuyến không có cờ; nay chỉ hứa không bao che, chưa hứa phơi bày.
+* Túi gấm đựng trâm: 4A mang theo, `S04_B` đặt trên bàn đá, `S06_C` rơi xuống nền đá (trước đó trâm "xuất hiện" ở `S05`/`S06_C` mà không có đường đi).
+* `S06_C`: thêm câu nối Vân Chi bỏ Tiêu Dực/Tề Minh lại trên bậc thềm để một mình ra cổng.

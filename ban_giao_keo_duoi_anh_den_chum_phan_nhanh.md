@@ -8,7 +8,7 @@
 | Thể loại · cơ chế | Quý tộc châu Âu · Hôn nhân lợi ích · Twist người đứng sau. Elena làm hôn thê danh nghĩa của tử tước Adrian để cứu xưởng đồng hồ gia đình; đêm đính hôn lộ ra Adrian chủ động gánh món nợ để có cớ đưa cô vào phủ, vì chiếc hộp cơ khí gia truyền chỉ tay thợ nhà cô mở được. Cái giá: tin Adrian quá sớm hay giữ khoảng cách quá lâu |
 | Chế độ trạng thái | `free` |
 | Bối cảnh chính | A: Phòng tiệc lớn (đèn chùm pha lê, bàn tiệc dài, cửa đôi gỗ) · B: Phòng cơ khí kín cửa (bàn gỗ, đèn bàn đồng) · C: Ban công đá nhìn ra vườn đêm · D: Bậc thềm đá trước sảnh dinh thự (buổi sáng) |
-| Nhân vật | `elena` Elena (hôn thê danh nghĩa, thợ chế tác; váy nhung xanh đậm/kem, vòng cổ mảnh) · `adrian` Adrian (tử tước trẻ, lạnh lùng; vest dạ tối màu, khuy măng sét kim loại) · `nu_khach_quy_toc` Nữ khách quý tộc (đầm lụa sáng màu, trang sức nổi bật; chỉ xuất hiện ở S01, S02_B) |
+| Nhân vật | `elena` Elena (hôn thê danh nghĩa, thợ chế tác; váy nhung xanh đậm/kem, vòng cổ mảnh) · `adrian` Adrian (tử tước trẻ, lạnh lùng; vest dạ tối màu, khuy măng sét kim loại) · `nu_khach_quy_toc` Nữ khách quý tộc (đầm lụa sáng màu, trang sức nổi bật; chỉ xuất hiện ở S01, S02_A, S02_B) |
 | Đạo cụ neo xuyên truyện | Chiếc hộp cơ khí bằng đồng mờ cỡ hai bàn tay, khóa ba lớp (một hộp duy nhất từ S01 đến S07) |
 | Cờ | `hieu_chiec_hop=true` (HIỂU CHIẾC HỘP): đặt ở 2B, đọc ở 3C và ở ô kiểm tra kết cục — gợi ý khóa: "Cô chưa nhìn thấy dấu thợ bên trong hộp" / "You haven't seen the maker's mark inside the box" · `giu_giay_xoa_no=true` (GIỮ GIẤY XÓA NỢ): đặt ở 3A, đọc ở ô kiểm tra kết cục |
 | Cờ là gì? | HIỂU CHIẾC HỘP = Elena đã tự mở lớp thứ hai và nhận ra dấu thợ của ông nội mình khắc bên trong. GIỮ GIẤY XÓA NỢ = Elena đã cầm tờ xác nhận xóa nợ và chọn tin Adrian một lần |
@@ -118,7 +118,7 @@ Nhân vật & tạo hình: Elena (váy dạ hội nhung xanh đậm/kem, vòng c
 
 **ADRIAN:** "Tôi cần đúng đôi tay đó. Đi với tôi."
 
-Adrian cầm chiếc hộp từ bàn tiệc, dẫn cô qua cửa đôi.
+Elena cài lại móc vòng cổ; Adrian cầm chiếc hộp từ bàn tiệc, dẫn cô qua cửa đôi.
 
 ### S03 · Căn phòng cơ khí kín cửa — Cánh đông dinh thự (30s)
 
@@ -178,7 +178,9 @@ Adrian cầm chiếc hộp từ bàn tiệc, dẫn cô qua cửa đôi.
 
 **ELENA:** "Dấu của ông nội tôi... Anh đã thấy nó từ trước?"
 
-**ADRIAN:** "Ba năm tôi đi tìm người biết đọc dấu này. Lớp cuối không mở được bằng sức, chỉ mở được bằng tay thợ."
+**ADRIAN:** "Ba năm tôi đi tìm người biết đọc dấu này. Hộp giữ chìa quỹ bảo chứng của hội thợ, bị hội đồng khóa từ ba năm trước. Lớp cuối không mở được bằng sức, chỉ mở được bằng tay thợ."
+
+Adrian khép nắp lớp hai lại. "Phần còn lại, mời cô ra ban công."
 
 ### S05 · Ban công đá — Nhìn ra khu vườn đêm (30s)
 
@@ -188,7 +190,7 @@ Adrian cầm chiếc hộp từ bàn tiệc, dẫn cô qua cửa đôi.
 
 **Shot & góc quay:**
 
-**Shot 1 (7s · Trung cảnh):** Elena bước ra ban công hít thở; Adrian đi theo, giữ khoảng cách chừng mực.
+**Shot 1 (7s · Trung cảnh):** Elena bước ra ban công hít thở; Adrian đi theo, chiếc hộp kẹp dưới tay, giữ khoảng cách chừng mực.
 
 **Shot 2 (9s · Cận vật thể):** Adrian lấy từ áo một tờ giấy gấp: bản xác nhận xóa nợ của xưởng, ngày ký sớm hơn cả lễ đính hôn.
 
@@ -219,7 +221,7 @@ Elena nhìn anh lặng đi một nhịp.
 
 **ELENA:** "Anh không đòi gì cho tờ giấy này?"
 
-**ADRIAN:** "Chỉ một việc. Mở nốt lớp cuối cùng, nếu cô muốn."
+**ADRIAN:** "Chỉ một việc. Mở chiếc hộp đến lớp cuối cùng, nếu cô muốn."
 
 ### S06_B · Điều kiện của Elena — Ban công đá (30s)
 
@@ -261,13 +263,13 @@ Tờ giấy nằm yên trên đá; Elena chưa chạm vào.
 
 ### S07 · Nắng sớm trên bậc thềm — Buổi sáng hôm sau (30s)
 
-**Bối cảnh & neo không gian:** Bậc thềm đá trước sảnh lớn nhìn ra con đường lát sỏi và khu vườn buổi sớm; chiếc hộp đồng nằm trên hai tay Elena, lớp cuối vẫn khóa.
+**Bối cảnh & neo không gian:** Bậc thềm đá trước sảnh lớn nhìn ra con đường lát sỏi và khu vườn buổi sớm; chiếc hộp đồng nằm trong tay Adrian, lớp cuối vẫn khóa.
 
 **Ánh sáng & màu sắc:** Nắng sớm vàng nhạt trong trẻo xóa đi sắc trầm nặng của đêm dạ tiệc.
 
 **Shot & góc quay:**
 
-**Shot 1 (8s · Toàn cảnh):** Nắng ban mai rọi bậc thềm; Elena và Adrian cùng bước ra từ sảnh lớn.
+**Shot 1 (8s · Toàn cảnh):** Sau một đêm gần như không ngủ, nắng ban mai rọi bậc thềm; Elena và Adrian cùng bước ra từ sảnh lớn.
 
 **Shot 2 (9s · Trung cảnh):** Hai người dừng lại bên bậc thềm; Adrian đặt chiếc hộp vào tay Elena, anh không nói gì thêm.
 
@@ -285,7 +287,7 @@ Tờ giấy nằm yên trên đá; Elena chưa chạm vào.
 
 **Shot & góc quay:**
 
-**Shot 1 (9s · Cận vật thể):** Bàn tay Adrian đỡ đáy hộp, bàn tay Elena đặt lên vòng quay cuối.
+**Shot 1 (9s · Cận vật thể):** Bàn tay Adrian đỡ đáy hộp. Elena lướt qua lớp thứ hai (đã mở: tấm khắc dấu thợ quen thuộc; chưa mở: cô chỉ kịp xoay vội cho nó bật ra, không nhìn kỹ) rồi đặt tay lên vòng quay cuối.
 
 **Shot 2 (9s · Cận cảnh):** Elena nhắm mắt nửa giây, xoay một nấc; tiếng lách cách rất khẽ.
 
@@ -325,11 +327,11 @@ Cách đạt: chọn 4A khi đã có cả HIỂU CHIẾC HỘP (đi 2B) và GI�
 
 #### END_BI_MAT_MO_CUA · ENDING 2 – Bí Mật Mở Cửa *(Bittersweet)*
 
-Cách đạt: chọn 4A khi chỉ có một trong hai cờ. Lớp cuối xoay mở nhờ tay Elena, bí mật của chiếc hộp kéo cả hai vào một hành trình lớn hơn — nhưng còn một nửa sự thật chưa được nói ra giữa họ. · Chơi lại: từ `S03` (chọn 2B) hoặc từ `S05` (chọn 3A) để có đủ cả hai cờ.
+Cách đạt: chọn 4A khi chỉ có một trong hai cờ. Lớp cuối xoay mở nhờ tay Elena, bí mật của chiếc hộp kéo cả hai vào một hành trình lớn hơn — nhưng còn một nửa sự thật chưa được nói ra giữa họ. · Chơi lại: từ `S03` chọn 2B rồi 3A ở `S05` để có đủ cả hai cờ.
 
 #### END_HOP_DONG_LANH · ENDING 3 – Hợp Đồng Lạnh *(Bad, thêm mới)*
 
-Cách đạt: chọn 4B ở `S07` (qua `S08_B`), hoặc chọn 4A (qua `S08_A`) khi không có cờ nào. Lớp cuối của hộp vẫn khóa (không nhúc nhích, hoặc cô trả lại nó chưa mở); hôn ước chỉ còn là chữ trên giấy, hai người đứng cạnh nhau như hai bên ký hợp đồng. · Chơi lại: từ `S03`, chọn 2B rồi 3A hoặc 3C.
+Cách đạt: chọn 4B ở `S07` (qua `S08_B`), hoặc chọn 4A (qua `S08_A`) khi không có cờ nào. Lớp cuối của hộp vẫn khóa (không nhúc nhích, hoặc cô trả lại nó chưa mở); hôn ước chỉ còn là chữ trên giấy, hai người đứng cạnh nhau như hai bên ký hợp đồng. · Chơi lại: từ `S03`, chọn 2B, rồi 3A ở `S05` và 4A ở `S07`.
 
 ---
 
@@ -355,3 +357,12 @@ Cách đạt: chọn 4B ở `S07` (qua `S08_B`), hoặc chọn 4A (qua `S08_A`) 
 **Lệch chuẩn khác:**
 * 4B luôn ra kết Bad dù có đủ cờ (ý đồ: chọn giữ khoảng cách sau khi biết hết sự thật vẫn là hợp đồng lạnh).
 * Bốn bối cảnh chính A–D, mỗi cảnh một địa điểm riêng (giữ từ bản gốc).
+
+**Sửa logic (vòng kiểm tra):**
+* `S04_B`: thêm lời Adrian nói rõ hộp giữ chìa quỹ bảo chứng (tuyến 2B không nghe `S04_A`, nhưng kết 1 nhắc "chìa quỹ") và câu mời ra ban công để `S05` nối được.
+* `S05`: Adrian mang hộp theo ra ban công (trước đó hộp biến mất giữa `S03` và `S07`).
+* `S06_A`: "mở nốt lớp cuối" → "mở chiếc hộp đến lớp cuối" (tuyến 2A chưa mở lớp hai).
+* `S07`: sửa mâu thuẫn hộp "trên tay Elena" vs Adrian đặt hộp vào tay cô; thêm cầu nối "sau một đêm không ngủ" từ ban công đêm sang buổi sáng.
+* `S08_A`: thêm dòng lớp hai trung tính theo cờ 2B (tuyến 2A không có lớp hai đã mở, cờ vẫn giữ nghĩa).
+* `S02_B`: Elena cài lại móc vòng cổ sau khi dùng làm dụng cụ sửa đồng hồ.
+* Thẻ tập: nữ khách cũng xuất hiện ở `S02_A`. Sửa gợi ý chơi lại của kết 2, kết 3 (cũ chỉ sai đường).

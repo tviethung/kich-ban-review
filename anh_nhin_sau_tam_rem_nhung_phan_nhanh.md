@@ -8,7 +8,7 @@
 | Thể loại · cơ chế | Tổng tài châu Âu – Tình cảm sâu nặng & bí mật – Ghen tuông, ép sát & bẻ lái · Clara muốn giữ khoảng cách với người đã bỏ đi không lời từ biệt; Julian phải để cô tự nhìn thấy sự thật chứ không thể ép. Cái giá: mở lòng quá sớm thì Clara sợ bị bỏ rơi lần nữa, đóng lòng thì cả hai mất đi cơ hội thứ hai |
 | Chế độ trạng thái | `free` (2 cờ) |
 | Bối cảnh chính | A: Xưởng phục chế tranh bên cửa sổ lớn, có tấm rèm nhung xanh thẫm ở góc phòng (S01, S02_A, S02_A2, S02_B, S02_B2, S02_B3, S04_C, S07_C) · B: Ban công đá nhìn ra thung lũng lúc hoàng hôn (S03, S04_A, S04_B) · C: Hiên vườn / sân lát đá cạnh cửa kính xưởng và cổng vườn, chạng vạng (S05, S06_A, S06_B) |
-| Nhân vật | `clara` Clara (nhà phục chế tranh, váy lụa ngà, tóc búi lỏng) · `julian` Julian (tổng tài tập đoàn nghệ thuật, vest tối/sơ mi mở cổ, đồng hồ kim loại) · `marco` Marco (quản lý phòng tranh ở thị trấn, xuất hiện thoáng qua ở S01 qua tin nhắn, S02_B ở cửa và S05 ở cổng vườn) |
+| Nhân vật | `clara` Clara (nhà phục chế tranh, váy lụa ngà, tóc búi lỏng) · `julian` Julian (tổng tài tập đoàn nghệ thuật, vest tối/sơ mi mở cổ, đồng hồ kim loại) · `marco` Marco (quản lý phòng tranh ở thị trấn, xuất hiện thoáng qua ở S01 qua tin nhắn, S02_B ở cửa, S05 và S06_B ở cổng vườn) |
 | Cờ | `thay_sau_rem=true` (**THẤY SAU TẤM RÈM**): đặt ở 2A hoặc 3A; đọc ở 4C và ô Kiểm tra cuối truyện — gợi ý khóa: "Cô chưa từng nhìn thấy chỗ anh đứng; cô chưa biết mình sắp mở ra điều gì" / "She has not yet seen where he stood" · `tin_julian=true` (**TIN JULIAN**): đặt ở 4A hoặc 5A; đọc ở ô Kiểm tra cuối truyện |
 | Cờ là gì? | **THẤY SAU TẤM RÈM** = Clara đã tận mắt thấy ngách sau tấm rèm nhung: chiếc ghế nhìn ra bàn làm việc của cô và xấp biên lai mua lại các phòng tranh. **TIN JULIAN** = Clara chủ động chạm tay anh (4A) hoặc mời anh ở lại thay vì tiễn anh đi (5A). Có cả hai thì mới là "hội ngộ"; thiếu một vẫn là "được tha thứ"; không có cờ nào thì tấm rèm khép lại |
 | Kết cục | `END_HOI_NGO_GIUA_NANG_CHIEU` (True, đủ 2 cờ) · `END_BI_MAT_DUOC_THA_THU` (Bittersweet, đúng 1 cờ) · `END_TAM_REM_KHEP_LAI` (Bad, không có cờ nào) |
@@ -66,7 +66,7 @@ flowchart TD
 
 **Shot 1 (8s · Toàn cảnh):** Ánh chiều vàng phủ lên xưởng phục chế; Clara chăm chú lau bụi trên bức tranh cổ đặt trên giá vẽ. Điện thoại cạnh bàn sáng lên: "Marco · Tối nay tám giờ nhé?"
 
-**Shot 2 (11s · Trung cảnh):** Cửa gỗ phía sau mở ra; Julian bước vào, bước chân khựng lại khi nhận ra gương mặt trên bức tranh và người đang đứng trước nó. Ánh mắt anh lướt nhanh qua tấm rèm nhung xanh thẫm ở góc phòng rồi quay lại.
+**Shot 2 (11s · Trung cảnh):** Cửa gỗ phía sau mở ra; Julian bước vào, tay cầm một chiếc hồ sơ lưu trữ màu nâu, bước chân khựng lại khi nhận ra gương mặt trên bức tranh và người đang đứng trước nó. Ánh mắt anh lướt nhanh qua tấm rèm nhung xanh thẫm ở góc phòng rồi quay lại.
 
 **Shot 3 (10s · Cận cảnh):** Bàn tay cầm cọ của Clara khựng giữa không trung khi cảm nhận được ánh nhìn quen thuộc phía sau.
 
@@ -170,7 +170,7 @@ flowchart TD
 → `S03`
 
 ### S03 · TWIST BỨC HỌA & SỰ THẬT — Ban công đá nhìn ra thung lũng lúc hoàng hôn (40s)
-**Bối cảnh & neo không gian:** Ban công đá có lan can sắt mảnh nhìn ra thung lũng ánh hoàng hôn tím hồng – cam nhạt, cửa kính mở ra xưởng phía sau. Julian mang theo một chiếc hồ sơ lưu trữ.
+**Bối cảnh & neo không gian:** Ban công đá có lan can sắt mảnh nhìn ra thung lũng ánh hoàng hôn tím hồng – cam nhạt, cửa kính mở ra xưởng phía sau. Julian vẫn cầm chiếc hồ sơ lưu trữ mang từ xưởng ra.
 
 **Ánh sáng & màu sắc:** Ánh hoàng hôn chuyển sắc ấm – tím dịu, tạo khoảng lặng sâu lắng khi bí mật được mở ra.
 
@@ -257,7 +257,7 @@ flowchart TD
 
 **Shot 2 (10s · Trung cảnh):** Clara mỉm cười nhẹ, không còn vẻ phòng bị gay gắt như lúc đầu.
 
-**Shot 3 (10s · Cận cảnh):** Ánh mắt Julian dõi theo Clara đầy trân trọng và dịu dàng; ở cổng vườn xa xa, Marco nhìn họ một thoáng rồi lặng lẽ quay đi.
+**Shot 3 (10s · Cận cảnh):** Ánh mắt Julian dõi theo Clara đầy trân trọng và dịu dàng; ở cổng vườn xa xa, Marco — người đã nhắn hẹn ăn tối — đến đón sớm, nhìn họ một thoáng rồi lặng lẽ lùi ra sau hàng rào, chưa bỏ đi.
 
 **Shot 4 (10s · Toàn cảnh chậm):** Khung hình giữ ổn định trong không khí yên bình; chỉ còn hai ly đồ uống và khoảng trống bên cạnh.
 
@@ -278,7 +278,7 @@ flowchart TD
 
 **Shot 3 (10s · Cận mặt):** Julian nhìn ly, nhìn cô; lần đầu tối nay đôi vai anh thả lỏng.
 
-**Shot 4 (10s · Toàn cảnh):** Hai người ngồi xuống, giữa họ chỉ còn một khoảng bàn nhỏ; trong xưởng, đèn vẫn sáng.
+**Shot 4 (10s · Toàn cảnh):** Hai người ngồi xuống, giữa họ chỉ còn một khoảng bàn nhỏ; trong xưởng, đèn vẫn sáng; ngoài cổng vườn, bóng Marco lặng lẽ khuất đi.
 
 → `K`
 
@@ -300,7 +300,7 @@ flowchart TD
 → `K`
 
 ### S07_C · Xưởng đêm — Chiếc hộp gỗ (40s)
-**Bối cảnh & neo không gian:** Xưởng phục chế về đêm, đèn bàn vàng nhỏ; bức chân dung đã hoàn tất đặt trên giá, tấm rèm nhung ở góc phòng vẫn khép.
+**Bối cảnh & neo không gian:** Xưởng phục chế về đêm, đèn bàn vàng nhỏ; bức chân dung gần hoàn tất đặt trên giá, chiếc hộp gỗ mở sẵn trên bàn, tấm rèm nhung ở góc phòng vẫn khép.
 
 **Ánh sáng & màu sắc:** Ánh đèn bàn vàng cô độc, nền xưởng xanh đen; tông ngà – xanh thẫm.
 
@@ -320,17 +320,17 @@ flowchart TD
 
 #### END_HOI_NGO_GIUA_NANG_CHIEU · ENDING 1 – Hội Ngộ Giữa Nắng Chiều *(True)*
 **Điều kiện:** có cả hai cờ `thay_sau_rem` (2A hoặc 3A) và `tin_julian` (4A hoặc 5A).
-Hiểu lầm khép lại, cả hai cho nhau cơ hội bắt đầu lại từ sự thấu hiểu. Clara kéo tấm rèm nhung mở hẳn, ánh đèn hiên tràn vào ngách nơi anh từng đứng một mình; hôm sau, ở góc đó có thêm một chiếc ghế thứ hai.
+Hiểu lầm khép lại, cả hai cho nhau cơ hội bắt đầu lại từ sự thấu hiểu. Hôm sau, Clara kéo tấm rèm nhung mở hẳn, ánh nắng tràn vào ngách nơi anh từng đứng một mình; ở góc đó có thêm một chiếc ghế thứ hai.
 *Chơi lại:* từ LỰA CHỌN 2 hoặc 3 chọn phương án mở rèm (2A / 3A), rồi 5A ở LỰA CHỌN 5.
 
 #### END_BI_MAT_DUOC_THA_THU · ENDING 2 – Bí Mật Được Tha Thứ *(Bittersweet)*
 **Điều kiện:** có đúng một trong hai cờ (đã thấy sau tấm rèm nhưng chưa tin Julian, hoặc đã tin Julian nhưng chưa mở rèm).
-Lời thú nhận muộn màng mở ra một chương mới. Clara chọn không trừng phạt anh vì bí mật đó; họ chưa trở lại như xưa, nhưng cánh cửa kính xưởng không còn bị khóa.
+Lời thú nhận muộn màng mở ra một chương mới. Clara chọn không trừng phạt anh vì bí mật đó; họ chưa trở lại như xưa, nhưng cánh cửa xưởng không còn khép chặt.
 *Chơi lại:* từ LỰA CHỌN 2 hoặc 3 để mở rèm, và 4A hoặc 5A để đủ 2 cờ.
 
 #### END_TAM_REM_KHEP_LAI · ENDING 3 – Tấm Rèm Khép Lại *(Bad)*
 **Điều kiện:** không có cờ nào (đã chọn 2B hoặc 3B, rồi 4B và 5B).
-Clara hoàn tất bức chân dung một mình và gửi trả anh trong một chiếc hộp gỗ. Tấm rèm nhung vẫn khép; người đứng sau nó từ nay chỉ còn là một cái tên trên biên lai.
+Clara hoàn tất bức chân dung một mình và gửi trả anh trong một chiếc hộp gỗ. Tấm rèm nhung vẫn khép; người đứng sau nó từ nay chỉ còn là một cái tên trong tập hồ sơ.
 *Chơi lại:* từ LỰA CHỌN 2 hoặc 3 chọn mở rèm (2A / 3A).
 
 ---
@@ -347,6 +347,14 @@ Clara hoàn tất bức chân dung một mình và gửi trả anh trong một c
 * Thêm LỰA CHỌN 5 ở hiên vườn (mời ở lại / tiễn) để cờ `tin_julian` có thêm nơi đặt; thêm kết `END_TAM_REM_KHEP_LAI` (Bad).
 * Thêm cảnh hệ quả cho từng nhánh rẽ: `S02_A2` (2A: ngách sau rèm), `S02_B2` (3A: Julian kéo rèm), `S02_B3` (3B: hợp đồng che bối rối); thêm `S06_A` (5A: ly thứ hai) và `S06_B` (5B: tiễn ra cổng, Marco) để hai lựa chọn cuối có cảnh riêng; thêm `S07_C` (xưởng đêm, chiếc hộp gỗ) làm cảnh dẫn vào `END_TAM_REM_KHEP_LAI`.
 * Bỏ khối "Prompt AI"; mỗi cảnh ≈ 40s thay vì 25s. Marco chỉ có thoại ngắn.
+
+**Sửa logic (vòng kiểm tra)**
+* `S01`: Julian cầm sẵn hồ sơ lưu trữ (trước đây `S03` mở hồ sơ mà không rõ lấy từ đâu); `S03` ghi lại "vẫn cầm hồ sơ mang từ xưởng ra".
+* `S05`: Marco được giới thiệu là người đã nhắn hẹn ăn tối, đến đón sớm và đứng lại sau hàng rào (khớp `S06_B`, và người chơi đường 1A chưa từng thấy Marco vẫn hiểu anh là ai); `S06_A` thêm bóng Marco rời đi để không treo nhân vật.
+* `S07_C`: bức chân dung "gần hoàn tất" (trước ghi "đã hoàn tất" nhưng shot 1 còn chấm nét cuối); hộp gỗ có sẵn trên bàn.
+* `END_TAM_REM_KHEP_LAI`: bỏ "tên trên biên lai" (đường Bad không có cờ `thay_sau_rem` nên chưa từng thấy biên lai) → "tên trong tập hồ sơ".
+* `END_HOI_NGO_GIUA_NANG_CHIEU`: bỏ "ánh đèn hiên tràn vào ngách" (rèm ở xưởng, hai người đang ở hiên) → "hôm sau … ánh nắng tràn vào ngách"; `END_BI_MAT_DUOC_THA_THU`: bỏ "cửa kính xưởng không còn bị khóa" (chưa có chi tiết khóa nào).
+* Thẻ tập: thêm `S06_B` vào danh sách cảnh Marco xuất hiện.
 
 **Thời lượng ước tính** (cảnh ≈ 40s, kết ≈ 22s): ngắn nhất ≈ 262s (2B: S01, S02_A, S03, S04_x, S05, S06_x + kết, không phải Bad) · trung vị ≈ 302s (thêm một cảnh hệ quả ở S02 hoặc cảnh S07_C) · dài nhất ≈ 342s (đường Bad qua 3B: S01, S02_B, S02_B3, S03, S04_x, S05, S06_B, S07_C).
 

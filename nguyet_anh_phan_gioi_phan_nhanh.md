@@ -7,9 +7,9 @@
 | Thị trường | Tiên hiệp (Hán Việt) · không có tiền tệ; (bản gốc chưa ghi thị trường) |
 | Thể loại · cơ chế | Tiên giới – Ma giới – Giao chiến & giải oan ma giới · 1 nam chính tu tiên, 1 nữ chính ma giới, 1 nữ phụ tiên giới, có phát triển tình cảm · Lục Khải đứng giữa Mộ Ly và Lạc Thanh, tìm sự thật về cấm trận; cái giá là phải có đủ bằng chứng mới giải oan được, còn một mình làm chứng thì chỉ giữ được danh dự |
 | Chế độ trạng thái | `free` (2 cờ) |
-| Bối cảnh chính | A: Hành lang Vấn Giới Đài lúc nửa đêm (S01, S02) · B: Bậc thềm hành lang nhìn ra biển sương lúc rạng sáng (S03, S05) · C: Đài Phán Quyết lát đá ở đầu bậc thềm, buổi sớm (S06, S06) |
+| Bối cảnh chính | A: Hành lang Vấn Giới Đài lúc nửa đêm (S01, S02) · B: Bậc thềm hành lang nhìn ra biển sương lúc rạng sáng (S03–S05) · C: Đài Phán Quyết lát đá ở đầu bậc thềm, buổi sớm (S06, S07) |
 | Nhân vật | `luc_khai` Lục Khải (nam chính, tu tiên; cổ phục đen huyền – xám khói, cổ kiếm bên hông) · `mo_ly` Mộ Ly (nữ chính, ma giới; ma phục đỏ thắm – đen tuyền, áo choàng lụa sẫm) · `lac_thanh` Lạc Thanh (nữ phụ, tiên giới; tiên phục trắng ngà – xanh băng, trâm ngọc, tay áo giữ ngọc giản bạc). Vai phụ không tên: Chấp Pháp Trưởng Lão và đoàn chấp pháp tiên môn (không lên khung cùng hai nhân vật có tên trong cùng cú máy) |
-| Cờ | `da_kiem_chung=true` · **ĐÃ KIỂM CHỨNG CỔ NGỌC**: Lục Khải đã tận mắt thấy ấn cấm trận của chưởng môn trên cổ ngọc — đặt ở 1A, 2A hoặc 4A, đọc ở 5A — gợi ý khóa: "Chưa tận mắt kiểm chứng cổ ngọc" / "The jade shard has not been verified" <br> `mat_luc_lo=true` · **MẬT LỤC ĐÃ LỘ**: ngọc giản mật lục của Lạc Thanh đã bị lộ ra — đặt ở 1B, 2B hoặc 3A, đọc ở 5A — gợi ý khóa: "Mật lục vẫn nằm trong tay áo Lạc Thanh" / "The secret record is still hidden" |
+| Cờ | `da_kiem_chung=true` · **ĐÃ KIỂM CHỨNG CỔ NGỌC**: Lục Khải đã tận mắt thấy ấn cấm trận của chưởng môn trên cổ ngọc — đặt ở 1A, 2A hoặc 4A, đọc ở 5A — gợi ý khóa: "Chưa tận mắt kiểm chứng cổ ngọc" / "The jade shard has not been verified" <br> `mat_luc_lo=true` · **MẬT LỤC ĐÃ LỘ**: ngọc giản mật lục của Lạc Thanh đã bị lộ ra (thoáng thấy ở 1B, buộc mở ra ở 2B, nàng tự nói nốt ở 3A) — đặt ở 1B, 2B hoặc 3A, đọc ở 5A — gợi ý khóa: "Mật lục vẫn nằm trong tay áo Lạc Thanh" / "The secret record is still hidden" |
 | Cờ là gì? | ĐÃ KIỂM CHỨNG CỔ NGỌC = bằng chứng vật: ấn của người đứng đầu tiên môn trên cấm trận. MẬT LỤC ĐÃ LỘ = bằng chứng lời: bản ghi của tiên môn chứng minh ma giới vô tội. Muốn giải oan trọn vẹn trước chấp pháp cần cả hai |
 | Kết cục | `END_GIAI_OAN_MA_GIOI` (True, cần cả hai cờ, chọn 5A) · `END_KIEM_TAM_THIEN_HA` (Bittersweet, chọn 5B) · `END_KIEM_PHA_CAM_TRAN` (Bad, chọn 5C) |
 
@@ -67,7 +67,7 @@ Tại hành lang Vấn Giới Đài nằm giữa ranh giới tiên giới và ma
 
 **Shot 2 (7s · Trung cảnh — Giao chiến mở màn):** Mộ Ly lướt tới tung chưởng/kiếm thế ép sát, Lục Khải rút kiếm đỡ đòn giữa luồng kình lực va chạm mạnh.
 
-**Shot 3 (5s · Cận cảnh):** Lạc Thanh giơ pháp quyết phản kích; tay áo kia siết chặt một cuộn ngọc giản bạc.
+**Shot 3 (5s · Cận cảnh):** Lạc Thanh giơ pháp quyết phản kích; tay áo kia siết chặt một cuộn ngọc giản bạc (mật lục tiên môn).
 
 **Shot 4 (6s · Cận cảnh):** Mảnh cổ ngọc khắc vết nứt trận pháp và thanh kiếm rung nhẹ trên bệ đá dưới ánh đèn lồng vàng ấm.
 
@@ -92,7 +92,7 @@ Tại hành lang Vấn Giới Đài nằm giữa ranh giới tiên giới và ma
 
 **Shot 1 (7s · Trung cảnh):** Lục Khải hất ngược thế công của cả hai, chạm tay lên cổ ngọc; ánh sáng cổ ngọc chiếu rõ vết nứt cấm trận, bên trong khắc một ấn lạ: ấn của chưởng môn tiên môn.
 
-**Shot 2 (6s · Trung cảnh):** Vết nứt bùng lên luồng dư chấn bất ngờ; Lục Khải lướt tới chắn trước Mộ Ly, thân kiếm gạt luồng khí trong khi tay kia khẽ giữ nhịp bước của cô để không bị đẩy lùi; ánh mắt hai người chạm nhau trong tích tắc.
+**Shot 2 (6s · Trung cảnh):** Vết nứt bùng lên luồng dư chấn bất ngờ; Lục Khải lướt tới chắn trước Mộ Ly, thân kiếm gạt luồng khí trong khi tay kia khẽ giữ nhịp bước của cô để không bị đẩy lùi; trong lòng bàn tay Mộ Ly chớp lên một đốm sáng bạc nhỏ (tia nguyên khí nàng đã giữ lại), nàng vội nắm tay lại; ánh mắt hai người chạm nhau trong tích tắc.
 
 **Shot 3 (6s · Cận cảnh):** Lạc Thanh khựng lại khi nhận ra dấu ấn quen thuộc, bàn tay siết chặt tay áo.
 
@@ -160,7 +160,7 @@ Tại hành lang Vấn Giới Đài nằm giữa ranh giới tiên giới và ma
 
 **Shot & góc quay:**
 
-**Shot 1 (6s · Trung cảnh):** Lục Khải và Mộ Ly bước ra bậc thềm kề sát nhau, Lục Khải xoay mũi kiếm về phía Lạc Thanh đang bước theo (Lạc Thanh ngoài khung).
+**Shot 1 (6s · Trung cảnh):** Lục Khải (tay kia ôm mảnh cổ ngọc mang từ bệ đá) và Mộ Ly bước ra bậc thềm kề sát nhau, Lục Khải xoay mũi kiếm về phía Lạc Thanh đang bước theo (Lạc Thanh ngoài khung).
 
 **Shot 2 (9s · Cận cảnh):** Lạc Thanh mở cuộn ngọc giản bạc dưới rạng sáng: những dòng chữ ghi cấm trận do chưởng môn lập, linh mạch bị phong, ma giới bị gán tội, và một dòng ghi nhận Mộ Ly đã giữ lại nguyên khí cứu sinh linh hai giới.
 
@@ -170,7 +170,7 @@ Tại hành lang Vấn Giới Đài nằm giữa ranh giới tiên giới và ma
 
 **MỘ LY (ánh mắt chùng xuống, đầy tin cậy):** "Giữa ranh giới hai giới này... có lẽ đây là lần đầu tiên ta cảm thấy mình không còn đơn độc."
 
-**Shot 4 (8s · Lia máy ngang):** Lạc Thanh khẽ cúi mắt thừa nhận phần sự thật mình từng giữ kín, khép lại cuộc giao tranh mù quáng của đêm dài trước ánh bình minh.
+**Shot 4 (8s · Lia máy ngang):** Lạc Thanh khẽ cúi mắt thừa nhận phần sự thật mình từng giữ kín, đặt cuộn mật lục vào tay Lục Khải, khép lại cuộc giao tranh mù quáng của đêm dài trước ánh bình minh.
 
 **[LỰA CHỌN 4: mật lục đã mở]**
 
@@ -279,7 +279,7 @@ Tại hành lang Vấn Giới Đài nằm giữa ranh giới tiên giới và ma
 
 ### S06 · Đài Phán Quyết — Chấp Pháp Trưởng Lão đòi giao người (≈35s)
 
-**Bối cảnh & neo không gian:** Đài Phán Quyết lát đá ở đầu bậc thềm, cờ tiên môn phấp phới, Chấp Pháp Trưởng Lão đứng giữa đài, sau lưng là đoàn chấp pháp.
+**Bối cảnh & neo không gian:** Đoàn chấp pháp dẫn Lục Khải, Mộ Ly và Lạc Thanh từ bậc thềm lên Đài Phán Quyết (Lục Khải vẫn giữ cổ ngọc và kiếm); đài lát đá ở đầu bậc thềm, cờ tiên môn phấp phới, Chấp Pháp Trưởng Lão đứng giữa đài, sau lưng là đoàn chấp pháp.
 
 **Ánh sáng & màu sắc:** Ánh sáng sớm vàng nhạt, bóng cờ phủ lên đá lát.
 
@@ -313,7 +313,7 @@ Tại hành lang Vấn Giới Đài nằm giữa ranh giới tiên giới và ma
 
 **Shot 1 (7s · Toàn cảnh):** Ánh sáng đầu ngày rọi xuống đài; sương đêm tan dần để lộ khoảng trời rộng mở giữa hai giới.
 
-**Shot 2 (7s · Trung cảnh):** Lạc Thanh đặt cuộn mật lục trước Chấp Pháp Trưởng Lão; ông ngả người lùi một bước. Ấn chưởng môn vỡ.
+**Shot 2 (7s · Trung cảnh):** Cuộn mật lục đã lộ trước mắt hai người, Lạc Thanh không còn giấu được nữa: nàng bước lên đặt cuộn trước Chấp Pháp Trưởng Lão (đi 4B: Mộ Ly trao cuộn lại cho nàng trước); ông ngả người lùi một bước. Ấn chưởng môn vỡ.
 
 **Shot 3 (7s · Cận cảnh):** Mộ Ly thả đốm sáng bạc trong lòng bàn tay vào cổ ngọc, vết nứt khép lại, linh mạch lặng xuống.
 
@@ -333,7 +333,7 @@ Tại hành lang Vấn Giới Đài nằm giữa ranh giới tiên giới và ma
 
 **Shot 1 (7s · Toàn cảnh):** Đài Phán Quyết, Lục Khải đứng một mình trước vòng chấp pháp, ánh nắng sớm rọi xuống.
 
-**Shot 2 (7s · Trung cảnh):** Mộ Ly lùi về cổng giới, ánh mắt chạm Lục Khải lần cuối trước khi sương khép lại.
+**Shot 2 (7s · Trung cảnh):** Lục Khải bước chắn ngang giữa chấp pháp và Mộ Ly, mở đường lui cho nàng; Mộ Ly lùi về cổng giới, ánh mắt chạm Lục Khải lần cuối trước khi sương khép lại.
 
 **Shot 3 (6s · Cận cảnh):** Ánh mắt sâu thẳm, vững vàng và sáng tỏ của Lục Khải.
 
@@ -379,7 +379,7 @@ Tại hành lang Vấn Giới Đài nằm giữa ranh giới tiên giới và ma
 
 #### END_KIEM_PHA_CAM_TRAN · ENDING 3 – Kiếm Phá Cấm Trận *(Bad)*
 
-*Cách đạt:* `S06` → chọn 5C (mở với mọi tổ hợp cờ) → `S07_C`. *Gợi ý chơi lại:* từ `S06`, chọn 5A hoặc 5B.
+*Cách đạt:* `S06` → chọn 5C (mở với mọi tổ hợp cờ) → `S07_C`. *Gợi ý chơi lại:* từ `S06`, chọn 5B (hoặc 5A nếu đã đủ hai cờ).
 
 **Lời dẫn (VO / Dòng kết):** "Có những xiềng xích phải gỡ bằng sự thật; chém bằng kiếm chỉ khiến lời vu oan vang to hơn."
 
@@ -401,3 +401,15 @@ Tại hành lang Vấn Giới Đài nằm giữa ranh giới tiên giới và ma
 **Điểm lệch:** chỉ một lựa chọn cuối (5A) đọc cờ, 5B/5C mở với mọi tổ hợp; tổ hợp "không có cờ" không thể đạt `S06`.
 
 **Lựa chọn yếu nhất:** LỰA CHỌN 3 / LỰA CHỌN 4 — chỉ khác nhau ở cờ nhặt thêm, cùng dẫn về `S05`.
+
+**Sửa logic (vòng kiểm tra):**
+
+* Thẻ tập: sửa bối cảnh C `(S06, S06)` → `(S06, S07)`, bối cảnh B gồm `S04`; làm rõ cờ `mat_luc_lo` đặt bằng ba cách khác nhau (1B thoáng thấy, 2B buộc mở, 3A nàng tự nói).
+* `S02_A`: đốm sáng bạc của Mộ Ly xuất hiện lần đầu (trước đây đường 1A không bao giờ thấy, `S07_A` lại dùng nó).
+* `S01`: ngọc giản gọi là "mật lục", để lựa chọn 2B và 5A không dùng từ chưa từng xuất hiện.
+* `S03_B`: Lục Khải mang cổ ngọc theo (4A cần nó); Lạc Thanh đặt mật lục vào tay Lục Khải (4B/4A cần anh cầm).
+* `S06`: thêm câu nối bậc thềm → Đài Phán Quyết (ai đưa ai, ai giữ cổ ngọc).
+* `S07_A`: Lạc Thanh đặt mật lục có lý do trên mọi đường cờ (nó đã lộ; đi 1B-2A-3B nàng chưa tự mở); đi 4B Mộ Ly đang giữ cuộn nên trao lại.
+* `S07_B`: Lục Khải chắn đường để Mộ Ly lui về cổng giới (trước đây Mộ Ly tự biến mất khỏi vòng chấp pháp).
+* `END_KIEM_PHA_CAM_TRAN`: gợi ý chơi lại không còn gợi 5A khi 5A đang khóa.
+* Đã rà mọi tổ hợp cờ ở `S06`: 1A-2A-3B và 1B-2B-4B chỉ mở 5B, 5C (đủ 2 lựa chọn); các tổ hợp còn lại mở cả 3. Chưa sửa: LỰA CHỌN 3/4 vẫn chỉ khác ở cờ; 5C chém "ấn chưởng môn" ở bậc thềm/đài chưa nói rõ ấn nằm ở đâu.

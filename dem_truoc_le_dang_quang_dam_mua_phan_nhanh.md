@@ -8,10 +8,10 @@
 | Thể loại · cơ chế | Cung đấu / Trùng sinh · Ép sát thời khắc · Twist người đứng sau. Còn một canh giờ trước lễ đăng quang, hoàng hậu trọng sinh Lạc Thanh bị nhiếp chính vương Triệu Hoài bao vây nội điện, ép ký chiếu nhượng quyền binh để đổi mạng em trai Lạc Minh đang bị giữ làm con tin; thực ra từ chiều Lạc Thanh đã bí mật đổi chỗ con tin và gài cấm vệ sau rèm nội điện. Cái giá: vạch mặt Hoài bằng cách nào, và lấy ngôi vị bằng ánh sáng hay bằng máu |
 | Chế độ trạng thái | `free` |
 | Bối cảnh chính | A: Nội điện gần canh tư (bàn chính án, giá nến đồng, bức rèm lụa đỏ sẫm sau bàn, cửa gỗ đôi, cửa sổ mưa) · B: Hành lang cột đỏ & cửa điện, đèn lồng (hửng sáng) · C: Chính điện/bệ cao lúc bình minh |
-| Nhân vật | `lac_thanh` Lạc Thanh (hoàng hậu trọng sinh; cổ phục đen – đỏ sẫm thêu chỉ vàng, trâm bạc) · `trieu_hoai` Triệu Hoài (nhiếp chính vương; áo giáp/cổ phục đen trầm, binh phù hổ đeo bên hông) · `lac_minh` Lạc Minh (em trai Lạc Thanh, vai phụ, chỉ xuất hiện từ S05, đeo nửa ngọc bội) · Cận vệ/Hộ vệ, Cấm vệ quân (vai phụ không đặt ID) |
-| Đạo cụ neo | Chiếu thư (S01–S04) · trâm bạc (hiệu lệnh) · ngọc bội nứt đôi (một nửa trong tay áo Lạc Thanh, một nửa trên cổ Lạc Minh) · binh phù hổ trên đai Hoài (S01 → S06_B) |
-| Cờ | `hoai_lo_khong_co_con_tin=true` (HOÀI LỘ KHÔNG CÓ CON TIN): đặt ở 1C, đọc ở 2C — gợi ý khóa: "Hoài vẫn tin mình nắm con tin nên chưa chịu nói" / "Zhao Huai still believes he holds the hostage and won't talk" · `nam_danh_sach_dong_pham=true` (NẮM DANH SÁCH ĐỒNG PHẠM): đặt ở 2C, đọc ở 3A và ở ô kiểm tra kết cục — gợi ý khóa 3A: "Chưa có tên đồng phạm nào để bắt" / "No accomplice names yet" |
-| Cờ là gì? | HOÀI LỘ KHÔNG CÓ CON TIN = Lạc Thanh đã khiến Hoài tự để lộ y không nắm con tin trong tay. NẮM DANH SÁCH ĐỒNG PHẠM = chính miệng Hoài đã đọc tên đồng phạm và có người ghi lại sau rèm |
+| Nhân vật | `lac_thanh` Lạc Thanh (hoàng hậu trọng sinh; cổ phục đen – đỏ sẫm thêu chỉ vàng, trâm bạc) · `trieu_hoai` Triệu Hoài (nhiếp chính vương; áo giáp/cổ phục đen trầm, binh phù hổ đeo bên hông) · `lac_minh` Lạc Minh (em trai Lạc Thanh, vai phụ, chỉ xuất hiện từ S05, đeo nửa ngọc bội) · Cận vệ/Hộ vệ, Cấm vệ quân, Thư lại ẩn sau rèm (vai phụ không đặt ID) |
+| Đạo cụ neo | Chiếu thư (S01–S04) · trâm bạc (hiệu lệnh) · ngọc bội nứt đôi (một nửa trong tay áo Lạc Thanh, một nửa trên cổ Lạc Minh) · binh phù hổ trên đai Hoài (S01 → bị tháo ở S06_A/B/C) |
+| Cờ | `hoai_lo_khong_co_con_tin=true` (HOÀI LỘ KHÔNG CÓ CON TIN): đặt ở 1C, đọc ở 2C — gợi ý khóa: "Hoài chưa bị lung lay đủ để tự đọc tên đồng phạm" / "Zhao Huai isn't rattled enough yet to name his accomplices" · `nam_danh_sach_dong_pham=true` (NẮM DANH SÁCH ĐỒNG PHẠM): đặt ở 2C, đọc ở 3A và ở ô kiểm tra kết cục — gợi ý khóa 3A: "Chưa có tên đồng phạm nào để bắt" / "No accomplice names yet" |
+| Cờ là gì? | HOÀI LỘ KHÔNG CÓ CON TIN = ở `S02_C` Hoài vấp trước câu hỏi mật ngữ, lộ ra y không nắm con tin thật nên đã nao núng; chỉ khi đó mới ép được y đọc tên đồng phạm ở 2C (ai không đi 1C thì Hoài chỉ nhận tin xấu ở `S03` và vẫn giữ kín danh sách). NẮM DANH SÁCH ĐỒNG PHẠM = chính miệng Hoài đã đọc tên đồng phạm và có người ghi lại sau rèm |
 | Kết cục | `END_DANG_QUANG_NGHICH_THIEN` (True, chọn 4A khi có NẮM DANH SÁCH) · `END_KHUC_KHAI_HOAN_LANH` (Bittersweet, chọn 4B) · `END_BINH_MINH_DAM_MAU` (Bad, thêm mới: chọn 4A khi chưa có danh sách) |
 
 ### Sơ đồ phân nhánh
@@ -102,13 +102,13 @@ Nhân vật & tạo hình: Lạc Thanh (cổ phục đen – đỏ sẫm thêu c
 
 ### S02_B · Hất chiếu thư — Nội điện (30s)
 
-**Bối cảnh & neo không gian:** Như S02_A; chiếu thư nằm lệch dưới chân bàn, hai hộ vệ của Hoài tiến lên nửa bước.
+**Bối cảnh & neo không gian:** Như S02_A; chiếu thư bị hất lệch khỏi giữa bàn, một góc rủ xuống mép bàn, hai hộ vệ của Hoài tiến lên nửa bước.
 
 **Ánh sáng & màu sắc:** Ánh nến lay dữ dội theo cơn gió từ cửa sổ.
 
 **Shot & góc quay:**
 
-**Shot 1 (8s · Trung cảnh):** Lạc Thanh hất tờ chiếu thư xuống bàn; hộ vệ rút kiếm khỏi vỏ nửa gang.
+**Shot 1 (8s · Trung cảnh):** Lạc Thanh hất tờ chiếu thư lệch khỏi mặt bàn; hộ vệ rút kiếm khỏi vỏ nửa gang.
 
 **Shot 2 (8s · Cận cảnh):** Triệu Hoài giơ tay chặn hộ vệ, mắt vẫn không rời cô; chiếc trâm bạc khẽ xoay như hiệu lệnh ngầm.
 
@@ -159,17 +159,17 @@ Nhân vật & tạo hình: Lạc Thanh (cổ phục đen – đỏ sẫm thêu c
 **[LỰA CHỌN 2: Phản đòn thế nào?]**
 * **2A** · Rút nửa ngọc bội đã chuẩn bị sẵn, đặt lên bàn để bẻ gãy lời đe dọa → `S04_A`
 * **2B** · Chủ động bước lùi tạo khoảng trống, ra hiệu cho cấm vệ sau rèm → `S04_B`
-* **2C** · Đẩy ngược thế cờ, buộc Triệu Hoài tự đọc danh sách đồng phạm (cần cờ HOÀI LỘ KHÔNG CÓ CON TIN: đi 1C; đặt cờ NẮM DANH SÁCH ĐỒNG PHẠM) → `S04_C` · *locked: "Hoài vẫn tin mình nắm con tin nên chưa chịu nói."*
+* **2C** · Đẩy ngược thế cờ, buộc Triệu Hoài tự đọc danh sách đồng phạm (cần cờ HOÀI LỘ KHÔNG CÓ CON TIN: đi 1C; đặt cờ NẮM DANH SÁCH ĐỒNG PHẠM) → `S04_C` · *locked: "Hoài chưa bị lung lay đủ để tự đọc tên đồng phạm."*
 
 ### S04_A · Nửa ngọc bội — Nội điện (30s)
 
-**Bối cảnh & neo không gian:** Như S03; Lạc Thanh đặt nửa miếng ngọc bội nứt đôi lên mặt chiếu thư.
+**Bối cảnh & neo không gian:** Như S03; Lạc Thanh đặt nửa miếng ngọc bội nứt đôi lên mặt bàn chính án, cạnh chiếu thư.
 
 **Ánh sáng & màu sắc:** Ánh nến phản chiếu trên mặt ngọc, vệt sáng trắng giữa nền đen – đỏ.
 
 **Shot & góc quay:**
 
-**Shot 1 (8s · Cận vật thể):** Nửa ngọc bội đặt lên chiếu thư; mặt vỡ khớp đúng vết nứt Hoài từng thấy trên cổ em trai cô.
+**Shot 1 (8s · Cận vật thể):** Nửa ngọc bội đặt xuống mặt bàn cạnh chiếu thư; mặt vỡ khớp đúng vết nứt Hoài từng thấy trên cổ em trai cô.
 
 **Shot 2 (10s · Cận mặt):** Hoài nhận ra đây là ngọc của Lạc Minh; bàn tay ông ta run.
 
@@ -223,7 +223,7 @@ Nhân vật & tạo hình: Lạc Thanh (cổ phục đen – đỏ sẫm thêu c
 
 **Shot 1 (7s · Trung cảnh):** Cánh cửa điện mở toang; cận vệ trung thành của Lạc Thanh dẫn Lạc Minh an toàn bước ra giữa hành lang, nửa ngọc bội còn lấp lánh trên cổ cậu.
 
-**Shot 2 (9s · Toàn cảnh):** Đội cấm vệ quân bao vây lối ra hành lang; Triệu Hoài lùi lại trong thế mất quyền kiểm soát.
+**Shot 2 (9s · Toàn cảnh):** Đội cấm vệ quân (đã ẩn sau rèm nội điện từ chiều) bao vây lối ra hành lang; Triệu Hoài lùi lại trong thế mất quyền kiểm soát.
 
 **Shot 3 (14s · Cận mặt & thoại):**
 
@@ -248,7 +248,7 @@ Nhân vật & tạo hình: Lạc Thanh (cổ phục đen – đỏ sẫm thêu c
 
 **Shot 2 (9s · Cận cảnh):** Thái phó họ Phạm bị tước kiếm giữa hành lang, gương mặt xám ngoét.
 
-**Shot 3 (11s · Cận mặt):** Hoài nhìn quan viên của mình lần lượt bị áp giải, môi mấp máy không thành tiếng.
+**Shot 3 (11s · Cận mặt):** Hoài nhìn quan viên của mình lần lượt bị áp giải, môi mấp máy không thành tiếng; cấm vệ gỡ binh phù hổ khỏi đai ông ta.
 
 ### S06_B · Binh phù hổ — Hành lang cột đỏ (30s)
 
@@ -282,7 +282,7 @@ Nhân vật & tạo hình: Lạc Thanh (cổ phục đen – đỏ sẫm thêu c
 
 **LẠC THANH:** "Ta cho ngài một cơ hội: tự nói trước triều thần. Nói thật, mạng ngài còn có chỗ mặc cả."
 
-**Shot 3 (12s · Cận cảnh):** Hoài cười nhạt, khóe mắt đỏ; ông ta gật đầu một nhịp, bàn tay buông thõng.
+**Shot 3 (12s · Cận cảnh):** Hoài cười nhạt, khóe mắt đỏ; ông ta gật đầu một nhịp, tự tháo binh phù hổ trao cho cấm vệ, hẹn sẽ khai trước triều thần.
 
 ### S07 · Ánh sáng bình minh trên bệ điện — Thời khắc đăng quang (30s)
 
@@ -292,9 +292,9 @@ Nhân vật & tạo hình: Lạc Thanh (cổ phục đen – đỏ sẫm thêu c
 
 **Shot & góc quay:**
 
-**Shot 1 (8s · Toàn cảnh):** Ánh ban mai chiếu lên bệ cao; Lạc Thanh đứng vững vàng giữa chính điện trong ánh nhìn kính phục xen sợ hãi của quan viên.
+**Shot 1 (8s · Toàn cảnh):** Cửa chính điện mở ra khi trời sáng hẳn; ánh ban mai chiếu lên bệ cao; Lạc Thanh đứng vững vàng giữa chính điện trong ánh nhìn kính phục xen sợ hãi của quan viên.
 
-**Shot 2 (9s · Trung cảnh):** Triệu Hoài đứng dưới bệ, hai cấm vệ giữ hai bên vai.
+**Shot 2 (9s · Trung cảnh):** Triệu Hoài đứng dưới bệ, hai cấm vệ giữ hai bên vai; binh phù hổ không còn trên đai ông ta.
 
 **Shot 3 (13s · Cận cảnh):** Ánh mắt Lạc Thanh sắc sảo mà bình thản đón ánh sáng đầu ngày; hàng quan viên chờ lệnh của cô.
 
@@ -314,11 +314,11 @@ Nhân vật & tạo hình: Lạc Thanh (cổ phục đen – đỏ sẫm thêu c
 
 **Shot 2 (9s · Cận vật thể):** Cô nâng ngọc tỷ khỏi khay lụa; mặt ngọc ánh lên một vệt bình minh.
 
-**Shot 3 (12s · Trung cảnh):** Hàng quan viên lần lượt cúi đầu; vài ánh mắt dưới bệ vẫn không rời cô, Hoài cười nhạt giữa hai cấm vệ.
+**Shot 3 (12s · Trung cảnh):** Hàng quan viên lần lượt cúi đầu; vài ánh mắt dưới bệ vẫn không rời cô, Hoài cười nhạt giữa hai cấm vệ, lặng thinh vì lễ đã bắt đầu trước khi ông ta kịp khai.
 
 ### S08_B · Phiên xử công khai — Chính điện (30s)
 
-**Bối cảnh & neo không gian:** Chính điện, ngai bỏ trống; Hoài quỳ giữa điện, thư lại đứng bên cạnh cuộn giấy mở, hai hàng quan viên nín thở.
+**Bối cảnh & neo không gian:** Chính điện, ngai bỏ trống; Hoài quỳ giữa điện, một thư lại của triều đình đứng bên cạnh ghi lời khai, hai hàng quan viên nín thở.
 
 **Ánh sáng & màu sắc:** Ánh bình minh vàng nhạt cắt ngang gương mặt Hoài, nền điện lạnh.
 
@@ -330,13 +330,13 @@ Nhân vật & tạo hình: Lạc Thanh (cổ phục đen – đỏ sẫm thêu c
 
 **LẠC THANH:** "Ngai vàng chờ được. Công lý trước triều thần thì không."
 
-**Shot 3 (12s · Trung cảnh):** Hoài bị buộc khai; từng cái tên đồng phạm lần lượt bị gọi ra giữa điện, sắc mặt quan viên tái dần.
+**Shot 3 (12s · Trung cảnh):** Hoài bị buộc khai (theo danh sách đã ghi nếu có, hoặc bằng chính lời khai của ông ta); từng cái tên đồng phạm lần lượt bị gọi ra giữa điện, sắc mặt quan viên tái dần.
 
 ### CÁC KẾT CỤC
 
 #### END_DANG_QUANG_NGHICH_THIEN · ENDING 1 – Đăng Quang Nghịch Thiên *(True)*
 
-Cách đạt: chọn 4A (qua `S08_A`) khi đã có cờ NẮM DANH SÁCH ĐỒNG PHẠM (đi 2C). Tên các đồng phạm đã nằm trong tay thư lại; không ai còn đứng sau lưng Hoài khi cô nhận ngọc tỷ. Lạc Thanh lật ngược toàn bộ bàn cờ đêm mưa và đón ngôi vị tối cao trong ánh bình minh. · Chơi lại: từ `S02_C` (chọn 1C) rồi chọn 2C ở `S03`.
+Cách đạt: chọn 4A (qua `S08_A`) khi đã có cờ NẮM DANH SÁCH ĐỒNG PHẠM (đi 2C). Tên các đồng phạm đã nằm trong tay thư lại; những kẻ có tên trong danh sách không dám nhúc nhích khi cô nhận ngọc tỷ. Lạc Thanh lật ngược toàn bộ bàn cờ đêm mưa và đón ngôi vị tối cao trong ánh bình minh. · Chơi lại: từ `S02_C` (chọn 1C) rồi chọn 2C ở `S03`.
 
 #### END_KHUC_KHAI_HOAN_LANH · ENDING 2 – Khúc Khải Hoàn Lạnh *(Bittersweet)*
 
@@ -368,3 +368,10 @@ Cách đạt: chọn 4A (qua `S08_A`) khi chưa có cờ NẮM DANH SÁCH ĐỒN
 **Lựa chọn yếu nhất:** 1A/1B — hai nhánh khác hành động nhưng cùng vào `S03` và không đặt cờ; chủ yếu đổi cách Hoài đánh giá Lạc Thanh.
 
 **Lệch chuẩn khác:** 4B luôn ra cùng một kết bất kể cờ (nó là lựa chọn "pháp lý thay vì ngai vàng"); `S01` có thoại 4 câu trong 13s ở shot cuối.
+
+**Sửa logic (vòng kiểm tra)**
+* Cờ `hoai_lo_khong_co_con_tin`: lý do khóa cũ ("Hoài vẫn tin mình nắm con tin") mâu thuẫn với `S03` (mọi tuyến Hoài đều nhận tin nơi giam trống) → đổi thành "chưa bị lung lay đủ để tự đọc tên" (thẻ tập, ô Cờ là gì?, lựa chọn 2C).
+* `S02_B`/`S04_A`: chiếu thư không còn "nằm dưới chân bàn" (sau 1B thì `S04_A` không còn chiếu thư trên bàn để đặt ngọc bội lên).
+* `S05`: cấm vệ (chỉ lộ ở `S04_B`) nay ghi rõ đã ẩn sau rèm từ chiều, để tuyến 2A/2C không thấy cấm vệ từ đâu ra.
+* Binh phù hổ: được tháo ở cả `S06_A` (cấm vệ gỡ), `S06_B`, `S06_C` (Hoài tự trao) để `S07` nói đúng trên mọi tuyến; `S06_C` Hoài hẹn khai trước triều thần, `S08_A` Hoài lặng thinh (không mâu thuẫn với kết Bad do chưa có danh sách).
+* `S07`: thêm câu nối hành lang → chính điện; `S08_B`: bỏ cuộn giấy/danh sách mặc định (tuyến không đi 2C không có), thư lại ghi lời khai; thẻ tập thêm vai phụ Thư lại; END_DANG_QUANG_NGHICH_THIEN: bỏ câu "không ai còn đứng sau lưng Hoài" (3B không bắt phe cánh).

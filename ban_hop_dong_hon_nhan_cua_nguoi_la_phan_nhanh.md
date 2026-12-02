@@ -97,6 +97,8 @@ Shot 3 (Cận cảnh): Cửa kính bật mở. Lục Thiên đứng đó với m
 
 Shot 4 (Trung cảnh & thoại): Đại diện lập tức thu lại vẻ cứng rắn, cúi đầu: **Đại diện:** "Ngài Lục... sao ngài lại ở đây?" — Gia Hân chết lặng nhìn sang chồng mình. **Lục Thiên:** "Lệnh hoãn tôi gửi sáng nay chưa tới chỗ anh sao?" — **Đại diện:** "Hệ thống cũ vẫn chạy theo hồ sơ cũ, thưa ngài."
 
+→ LỰA CHỌN 2.
+
 ### S02_B · Xưởng thiết kế — sau 1B (~36s)
 
 **Nhân vật:** Gia Hân · Lục Thiên · Đại diện · **Đạo cụ neo:** lệnh niêm phong
@@ -125,7 +127,7 @@ Shot 4 (Trung cảnh & thoại): Đại diện cúi đầu: **Đại diện:** "
 
 **Ánh sáng & màu sắc:** Ánh sáng tự nhiên dịu nhẹ, làm nổi bật khoảng lặng cảm xúc và sự đảo chiều mối quan hệ.
 
-Shot 1 (Trung cảnh): Lục Thiên ra lệnh trước khi Đại diện rời đi: **Lục Thiên:** "Hủy lệnh niêm phong. Hồ sơ này tôi tự xử lý." Căn xưởng trở lại yên tĩnh; Gia Hân đứng quay lưng bên cửa sổ, tờ giấy báo nợ nhàu nát trong tay.
+Shot 1 (Trung cảnh): Cả ba người đã ở trong xưởng, bên bệ cửa sổ (nếu đi từ sân vào: Lục Thiên mở cửa kính, dẫn hai người trở vào). Lục Thiên ra lệnh trước khi Đại diện rời đi: **Lục Thiên:** "Hủy lệnh niêm phong. Hồ sơ này tôi tự xử lý." Căn xưởng trở lại yên tĩnh; Gia Hân đứng quay lưng bên cửa sổ, tờ giấy báo nợ nhàu nát trong tay.
 
 Shot 2 (Trung cảnh): **Gia Hân** (không quay lại): "Kiến trúc sư tự do cần hộ khẩu thành phố — câu đó có thật không?" Lục Thiên không đáp bằng lời. Anh lấy tập hồ sơ da nâu trên kệ, tháo dây buộc, đặt bản hợp đồng hôn nhân cùng giấy xóa nợ lên bệ cửa sổ.
 
@@ -141,7 +143,7 @@ Shot 4 (Cận mặt & thoại): **Gia Hân:** "Ngay từ đầu anh đã biết?
 
 **Ánh sáng & màu sắc:** Ánh sáng tự nhiên dịu nhẹ; bóng hai người đứng cách nhau một sải tay trên sàn gỗ.
 
-Shot 1 (Trung cảnh): Lục Thiên đưa điện thoại lên tai ngay trước mặt Gia Hân, không giấu giếm: **Lục Thiên:** "Hủy lệnh niêm phong. Giữ mọi thứ nguyên trạng." Đại diện cúi chào rồi rời đi. Gia Hân vẫn im lặng, không hỏi một câu.
+Shot 1 (Trung cảnh): Cả ba người đã ở trong xưởng, bên bệ cửa sổ (nếu đi từ sân vào: Lục Thiên mở cửa kính, dẫn hai người trở vào). Lục Thiên đưa điện thoại lên tai ngay trước mặt Gia Hân, không giấu giếm: **Lục Thiên:** "Hủy lệnh niêm phong. Giữ mọi thứ nguyên trạng." Đại diện cúi chào rồi rời đi. Gia Hân vẫn im lặng, không hỏi một câu.
 
 Shot 2 (Trung cảnh): Căn xưởng yên tĩnh; Gia Hân đứng quay lưng bên cửa sổ. Lục Thiên đứng chờ rất lâu rồi tự lấy tập hồ sơ da nâu trên kệ, đặt bản hợp đồng hôn nhân cùng giấy xóa nợ lên bệ cửa sổ. **Lục Thiên:** "Em không hỏi, nên anh tự nói. Anh sợ em im lặng thế này rồi sẽ đi mất."
 
@@ -173,7 +175,7 @@ Shot 3 (Cận mặt): Anh nhìn cô đang cười trước cửa sổ, ánh mắ
 
 **Ánh sáng & màu sắc:** Nắng đã nghiêng sang chiều, vàng đậm hơn, hắt dài lên mặt bàn.
 
-Shot 1 (Trung cảnh): Nắng đã nghiêng sang chiều; hai tờ giấy vẫn nằm trên bệ cửa sổ. Gia Hân ngồi xuống bên bàn trà, đọc kỹ từng dòng của giấy xóa nợ; Lục Thiên đứng cạnh, không chạm vào cô.
+Shot 1 (Trung cảnh): Cả buổi trôi qua trong lặng lẽ, nắng đã nghiêng sang chiều; hai tờ giấy vẫn nằm trên bệ cửa sổ. Gia Hân ngồi xuống bên bàn trà, đọc kỹ từng dòng của giấy xóa nợ; Lục Thiên đứng cạnh, không chạm vào cô.
 
 Shot 2 (Cận cảnh): Lục Thiên đặt thêm giấy chuyển nhượng xưởng lên bàn — chỉ còn trống ô chữ ký nhận của cô. **Lục Thiên:** "Xưởng này vốn là của em. Khoản nợ anh đã xóa. Em chỉ cần ký nhận."
 
@@ -207,7 +209,7 @@ Shot 3 (Cận cảnh): Chiếc nhẫn cưới của cô lấp lánh trên tờ h
 
 Shot 1 (Cận cảnh): Gia Hân rút một tờ giấy trắng, tự tay viết "Giấy hẹn trả dần": số tiền gốc, mỗi tháng trích từ doanh thu xưởng. Đầu bút dừng lại ở dòng cuối cùng.
 
-Shot 2 (Trung cảnh & thoại): **Lục Thiên:** "Anh đã xóa nợ rồi." — **Gia Hân:** "Anh xóa nợ cho một người biết giấu. Em muốn trả nợ với tư cách một người dám nói."
+Shot 2 (Trung cảnh & thoại): **Lục Thiên:** "Anh đã xóa nợ rồi." — **Gia Hân:** "Anh xóa nợ cho em khi em còn đang giấu anh. Em muốn trả phần của mình bằng chính tay em, để đứng ngang hàng với anh."
 
 Shot 3 (Cận cảnh): Lục Thiên im lặng nhìn nét chữ của cô, rồi cầm bút ký tên bên dưới. **Lục Thiên:** "Anh giữ nó. Còn hợp đồng một năm của chúng ta — em muốn giữ hay chấm dứt, anh đều theo em."
 
@@ -238,7 +240,7 @@ Shot 3 (Cận mặt & thoại): Lục Thiên đặt cốc trà cạnh tay cô, k
 
 **Ánh sáng & màu sắc:** Ánh nắng vàng chiều tà dịu ngọt, tạo cảm giác bình yên và khởi đầu mới.
 
-Shot 1 (Toàn cảnh): Cửa kính xưởng mở rộng; Gia Hân và Lục Thiên cùng bước ra khoảng sân đầy nắng, bản hợp đồng còn nguyên trong tay cô.
+Shot 1 (Toàn cảnh): Chiều hôm sau, cửa kính xưởng mở rộng; Gia Hân và Lục Thiên cùng bước ra khoảng sân đầy nắng, bản hợp đồng còn nguyên trong tay cô.
 
 Shot 2 (Trung cảnh & thoại): **Gia Hân:** "Anh giấu em suốt nửa năm. Em đáng ra phải giận anh lắm." — **Lục Thiên:** "Em có quyền." — **Gia Hân:** "Nhưng em chỉ thấy tay mình run vì nhẹ nhõm."
 
@@ -254,7 +256,7 @@ Shot 4 (Toàn cảnh chậm): Gia Hân mỉm cười nhẹ nhõm, ánh mắt sá
 
 **Ánh sáng & màu sắc:** Ánh nắng vàng chiều tà dịu ngọt, tạo cảm giác bình yên và khởi đầu mới trọn vẹn.
 
-Shot 1 (Trung cảnh & thoại): Trước khi bước ra sân, Gia Hân lật tới trang điều khoản "hôn nhân có thời hạn một năm", xé làm đôi. **Gia Hân:** "Điều khoản này em không ký lại." — **Lục Thiên:** "Vậy thay bằng gì?" — **Gia Hân:** "Bằng một lời hẹn nghiêm túc: em ở lại, và lần này em là người chọn."
+Shot 1 (Trung cảnh & thoại): Chiều hôm sau, trước khi bước ra sân, Gia Hân lật tới trang điều khoản "hôn nhân có thời hạn một năm", xé làm đôi. **Gia Hân:** "Điều khoản này em không ký lại." — **Lục Thiên:** "Vậy thay bằng gì?" — **Gia Hân:** "Bằng một lời hẹn nghiêm túc: em ở lại, và lần này em là người chọn."
 
 Shot 2 (Toàn cảnh): Hai mảnh giấy rơi xuống nền gạch; cửa kính xưởng mở rộng, hai người cùng bước ra khoảng sân đầy nắng.
 
@@ -270,7 +272,7 @@ Shot 4 (Toàn cảnh chậm): Gia Hân mỉm cười nhẹ nhõm, ánh mắt sá
 
 **Ánh sáng & màu sắc:** Ánh nắng chiều xiên, vàng nhạt nhưng lạnh; tông be – nâu gỗ phai dần.
 
-Shot 1 (Cận cảnh): Gia Hân tháo chiếc nhẫn cưới khỏi ngón áp út, đặt lên bản hợp đồng trên bệ cửa sổ.
+Shot 1 (Cận cảnh): Chiều hôm sau, chiếc vali đã xếp sẵn cạnh cánh cửa gỗ phía sau. Gia Hân tháo chiếc nhẫn cưới khỏi ngón áp út, đặt lên bản hợp đồng trên bệ cửa sổ.
 
 Shot 2 (Cận mặt & thoại): **Gia Hân:** "Em cần một nơi để tự đứng vững — không có hợp đồng nào bên cạnh." — **Lục Thiên:** "Anh sẽ không ép em ở lại. Cánh cửa này luôn mở."
 
@@ -302,7 +304,7 @@ Shot 3 (Cận cảnh): Hai chữ ký nằm cạnh nhau trên nền giấy, mực
 
 Từ hôn nhân hợp đồng thành tình yêu thật sự, cùng nhau gây dựng lại xưởng thiết kế. Đèn trong xưởng sáng lên, hai bóng người đứng cạnh nhau trước bản vẽ phục dựng đang được treo lên tường.
 
-**Lời dẫn (VO):** "Có những bản hợp đồng bắt đầu bằng một lời giấu, và kết thúc bằng một lời hứa không cần chữ ký."
+**Lời dẫn (VO):** "Có những bản hợp đồng bắt đầu bằng một lời giấu, và kết thúc bằng một lời hứa không thời hạn."
 
 #### END_CHU_NO_NGOT_NGAO · ENDING 2 – Chủ Nợ Ngọt Ngào *(Bittersweet)*
 
@@ -338,10 +340,17 @@ Gia Hân kéo vali ra khỏi cổng xưởng; căn xưởng vẫn thuộc về c
 
 **Thời lượng ước tính (cảnh ~30–40s, kết ~28s):**
 * Ngắn nhất ≈ 304s: S01 40 + S02 36 + S03 36 + S04 30 + S05 36 + S06 36 + S07 32 + S08_C 30 + kết 28 (đường 4C).
-* Trung vị ≈ 315s (đường 4A: 9 cảnh + kết 2).
+* Trung vị ≈ 308s (đường 4A: 9 cảnh + kết 2).
 * Dài nhất ≈ 340s (đường True: S01 40 + S02 36 + S03_A 38 + S04 30 + S05 36 + S06 36 + S07 32 + S08_B 34 + S09 30 + kết 28).
 * Mỗi đường có 4 lựa chọn.
 
 **Kiểm tra tổ hợp cờ ở LỰA CHỌN 4:** (không cờ) → 4A, 4C mở; (`thu_nhan_no`) → 4A, 4C; (`giu_tu_trong`) → 4A, 4B, 4C; (cả hai) → 4A, 4B, 4C. Không ngõ cụt, cả 3 kết tới được từ S01.
+
+**Sửa logic (vòng kiểm tra):**
+* `S03_A`/`S03_B`: thêm câu nối — sau 1A cả ba đang ở sân, nay Lục Thiên dẫn hai người trở vào xưởng trước khi sang bệ cửa sổ. `S02_A`: thêm "→ LỰA CHỌN 2".
+* `S05`: thêm "cả buổi trôi qua lặng lẽ" để nối từ sáng sang chiều.
+* `S06_B`: câu của Gia Hân không còn nói "người dám nói" (sai nếu đi 1A, cô từng giấu); đổi thành trung tính theo đường.
+* `S08_A`/`S08_B`/`S08_C`: S07 là đêm nhưng S08 là nắng chiều → ghi rõ "chiều hôm sau"; `S08_C` ghi vali đã xếp sẵn (trước đó chưa gieo).
+* `END_HOP_DONG_TRON_DOI`: VO "lời hứa không cần chữ ký" mâu thuẫn S09 (hai người ký) → "không thời hạn". Trung vị sửa 315s → 308s theo cộng thực.
 
 **Lựa chọn yếu nhất:** LỰA CHỌN 2 — hai nhánh chỉ đổi cảnh và cảm xúc (Hân chất vấn / Hân im lặng), chưa đặt hay đọc cờ; có thể cho 2B thêm một manh mối riêng.

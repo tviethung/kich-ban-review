@@ -258,7 +258,7 @@ ALDRIC: "Gương hứa nắp này mở ra thì chúng ta được tự do." → 
 ### S05_PIP · Bối cảnh B · NỘI · GIAN CHÍNH · ĐÊM 2
 **Nhân vật:** Bạch Tuyết, Pip → Aldric (khung riêng) · **Đạo cụ neo:** vách than · chén gỗ trống
 
-Pip kéo khăn quấn cổ xuống: một vết sẹo rune bạc chạy ngang cổ họng. Anh chỉ lên mặt sau tấm ván đầu giường, nơi có bốn dòng chữ than viết từ lâu: **"BẢY CHÚNG TÔI TỪNG LÀ HIỆP SĨ CỦA VUA. / GƯƠNG BẮT CHÚNG TÔI CANH CÁC CÔ GÁI. / MÁU CÔ GIẢI ĐƯỢC LỜI NGUYỀN. / ALDRIC GIẾT VUA."** Sau lưng họ, Aldric đã ngồi dậy.
+Pip kéo khăn quấn cổ xuống: một vết sẹo rune bạc chạy ngang cổ họng. Anh chỉ lên vách gỗ cạnh giường, chỗ vệt than bị quệt, nơi có bốn dòng chữ viết từ lâu: **"BẢY CHÚNG TÔI TỪNG LÀ HIỆP SĨ CỦA VUA. / GƯƠNG BẮT CHÚNG TÔI CANH CÁC CÔ GÁI. / MÁU CÔ GIẢI ĐƯỢC LỜI NGUYỀN. / ALDRIC GIẾT VUA."** Sau lưng họ, Aldric đã ngồi dậy.
 
 ALDRIC: "Cha cô không chịu giao cô cho bà ta. Vì thế ông chết. Gương hứa với chúng ta suốt trăm năm, ta không tin nó nữa."
 
@@ -362,7 +362,7 @@ Pip quỳ xuống bên quan tài, lắc đầu. Cô cắn vào mặt đỏ. Aldr
 * **`END_THUONG_LUONG` · TWIST · THƯƠNG LƯỢNG VỚI QUỶ** *(8A, hoặc 9B)*: Nhiều tháng sau. Bạch Tuyết ngồi đầu bàn, vòng hoa trắng trên tóc, bảy người cúi đầu. Một vết sẹo mảnh nằm trong lòng bàn tay cô. Ngoài khung hình, tiếng khóa cửa vang lên. BẠCH TUYẾT (VO): "Ta có quyền lực. Nhưng không có chìa khóa." [Cắt] Phòng Gương, trăng lại tròn. GƯƠNG: "Nàng đã có bảy hiệp sĩ." · chơi lại từ `S03_NGHE` (gợi ý: "Một người ngoài rừng vẫn đang chờ tín hiệu của bạn.").
 * **`END_CHON_NGU` · TWIST · BẠCH TUYẾT CHỌN NGỦ** *(9A)*: Trăng tròn. Hiệp sĩ mũ bạc áp găng lên phong ấn, nhưng vòng ký hiệu trắng không đổi màu. Pip đứng chắn trước quan tài. ALDRIC: "Nàng đã chọn." Hắn quay đi. [Cắt] Trăm năm sau: rễ cây xuyên trần hầm, hoa dại phủ giếng trăng, bảy tượng đá nhỏ phủ rêu quây quanh quan tài; một tượng ôm mẩu than. Bên trong, cô vẫn ngủ. Chữ trên màn hình: **KHÔNG AI CÓ ĐƯỢC NÀNG. KỂ CẢ CHÍNH NÀNG.** · chơi lại từ `S04_BA_PHIA` (gợi ý: "Chạy về đối mặt cũng là một lựa chọn.").
 * **`END_NGU_BI_PHAN_BOI` · BAD · GIẤC NGỦ BỊ PHẢN BỘI** *(4A)*: Cedric nhấc nắp, dìu cô ra như dìu một ngọn đèn. Cô đứng được nhưng không bước theo ý mình: mỗi lần hắn siết găng, ánh đỏ dưới da cô lại chảy về phía hắn. [Cắt] Phòng Gương. HOÀNG HẬU: "Ngươi dẫn hắn tới?" GƯƠNG: "Ta dẫn kẻ mạnh nhất." Hình cuối: Pip đứng trong gian nhà trống, nhặt nửa quả táo đỏ trên bàn, siết chặt. Chữ trên màn hình: **CỨU RỖI CHỈ LÀ MỘT LỜI NÓI DỐI.** · chơi lại từ `S04_CUA` (gợi ý: "Người lạ biết quá nhiều về mẹ bạn.").
-* **`END_QUAN_TAI_CHO_SAN` · BAD · QUAN TÀI ĐÃ CHỜ SẴN** *(6C, hoặc 6A khi không có 1B)*: Mở thẳng bằng hình qua mặt kính quan tài: mọi khuôn mặt méo đi, nắp đã khép. Trăng tròn. Hiệp sĩ mũ bạc áp găng lên ký hiệu, ánh đỏ rời khỏi cô. Aldric đứng chờ, nhìn tay mình, vẫn nhỏ. CEDRIC: "Gương chỉ hứa với kẻ có ích. Mang quan tài đi." Ánh sáng tắt dần trên mặt cô, mắt cô vẫn mở. Chữ trên màn hình: **BẠN TỈNH. MÃI MÃI.** · chơi lại từ `S04_HAM` (gợi ý: "Chạy trốn cần một người chờ bạn ở bìa rừng.").
+* **`END_QUAN_TAI_CHO_SAN` · BAD · QUAN TÀI ĐÃ CHỜ SẴN** *(6C, hoặc 6A khi không có 1B)*: Mở thẳng bằng hình qua mặt kính quan tài: mọi khuôn mặt méo đi, nắp đã khép. Trăng tròn. Hiệp sĩ mũ bạc áp găng lên ký hiệu, ánh đỏ rời khỏi cô. Aldric quỳ dọc tường, nhìn tay mình, vẫn nhỏ. CEDRIC: "Gương chỉ hứa với kẻ có ích. Mang quan tài đi." Ánh sáng tắt dần trên mặt cô, mắt cô vẫn mở. Chữ trên màn hình: **BẠN TỈNH. MÃI MÃI.** · chơi lại từ `S04_HAM` (gợi ý: "Chạy trốn cần một người chờ bạn ở bìa rừng.").
 
 ### Ước lượng thời lượng (nhịp nhanh: cảnh ~30–32s, kết ~22s)
 | Đường | Cảnh | Ước lượng |
@@ -391,3 +391,30 @@ Ngắn nhất ~2:52–3:02, trung vị ~3:00, dài nhất ~3:34. Footage độc 
 * **Đạo cụ đổi trạng thái:** quả táo (nguyên → cắn mặt nhạt / mặt đỏ; nửa đỏ bị bóp vào chén) · hộp gỗ mun (tim nai → mở trống → có chữ "TA SẼ ĐẾN") · quan tài kính (trống → khép ký hiệu đỏ → khép ký hiệu trắng → vỡ) · Gương (sương + mặt già → vỡ, khung trống) · dao săn (tay Garrick → cắm thân sồi → tay cô / Pip) · chén gỗ (trống → ánh đỏ).
 * **Khóa chữ trên hình:** "TÁO: ĐỎ = NGỦ · NHẠT = NGUYỀN", "ĐỪNG TIN ALDRIC", 4 dòng chữ than ở `S05_PIP`, "ĐI.", "TRĂNG TRÒN. GƯƠNG + QUAN TÀI. CÙNG LÚC.", "TA SẼ ĐẾN.", "ĐÁNG". Toàn bộ là chữ ghép ở hậu kỳ, không để model sinh chữ. Lên Mức 3 phải quyết định chữ tiếng Anh hay tiếng Việt.
 * **Góc máy:** `cinematic_storyteller` (ngôi 3, Bạch Tuyết xuất hiện trên hình, VO nội tâm miệng khép). Style `2_5d_stylized_semi_real`, theo "2.5D semi-realistic" của bản nguồn.
+* **Hình dùng lại giữa các cảnh (cho Mức 3, ước lượng tiết kiệm ~120–150s footage):** chỉ áp dụng cho những khung không có mặt nhân vật thay đổi trạng thái theo tuyến. Bảng chi tiết nằm ở mục "Hình dùng lại" bên dưới.
+
+### Hình dùng lại (gen 1 lần, dựng nhiều nơi)
+| # | Hình | Dùng ở | Điều kiện để dùng chung |
+|---|---|---|---|
+| R1 | Nghi lễ trăng tròn: Cedric bước xuống cầu thang hầm · găng áp lên phong ấn **đỏ** · ánh đỏ chảy lên găng · Aldric nhìn hai bàn tay vẫn nhỏ | `S06_NGHI_THUC`, `END_QUAN_TAI_CHO_SAN` | Cùng một sự kiện trên 2 tuyến. Chỉ quay riêng mặt Bạch Tuyết (mắt mở sau giấc ngủ / nhìn qua kính) |
+| R2 | Trăng tròn rơi vào giếng trăng (không người) | `S06_NGHI_THUC`, `END_QUAN_TAI_CHO_SAN`, `S05_PHA`, `END_CHON_NGU` | Không có quan tài trong khung (quan tài đổi trạng thái theo tuyến) |
+| R3 | Mặt Gương già nói (sương, giọng vang, không khớp môi) | `S02`, `S05_PHA` (trước khi vỡ), `END_NGU_BI_PHAN_BOI`, `END_HOANG_HAU_MOI`, `END_MAU_CHO_BAY_NGUOI`, `END_CHAY_CUNG_THO_SAN`, `END_THUONG_LUONG` | Dựng mặt mờ trong sương, môi không rõ, để thay lời thoại ở hậu kỳ. Riêng cú "hiện mặt cô gái khác" (`END_CHAY`) và "đồng tử Bạch Tuyết trong gương" (`END_HOANG_HAU_MOI`) gen riêng |
+| R4 | Hoàng hậu (dạng 35) gào lên trước Gương | `END_MAU_CHO_BAY_NGUOI`, `END_CHAY_CUNG_THO_SAN` | Không thoại, chỉ tiếng thét |
+| R5 | Insert vòng ký hiệu trên nắp quan tài sáng **đỏ** (không mặt) | `S05_TAO_DO`, `S05_DOI_CHAT`, `S06_NGHI_THUC`, `END_QUAN_TAI_CHO_SAN` | Bản ký hiệu **trắng** (`S05_LOI_HUA`, `END_CHON_NGU`) phải gen riêng |
+| R6 | Toàn cảnh hầm: 7 hộp gỗ nhỏ + quan tài kính **trống** dưới giếng trăng | `S04_HAM`, `S05_HAM`, `S06_BI_GIAM` (mở cảnh) | Quan tài trống, không người trong khung |
+| R7 | Đèn lồng soi vào hốc sâu: quan tài kính mờ, bóng các cô gái, lõi táo khô | `S05_HAM`, `S05_SU_THAT` | Chỉ có ánh đèn, không thấy người cầm |
+| R8 | Cây sồi rỗng có dấu móc câu (không người) | `S01` (cài trước), `S05_CHAY`, `S06_THO_SAN`, `S04_KE_HOACH` | Gen 2 bản: ban ngày (`S01`) và ban đêm (3 cảnh còn lại) |
+| R9 | Insert con dao cắm trên thân sồi còn rung (không tay) | `S06_THO_SAN`, `S04_KE_HOACH` | Cùng dao, cùng vết cắm |
+| R10 | Đèn lồng lắc lư giữa rừng nấm phát quang (bóng người lùn xa, không mặt) | `S05_CHAY`, `S06_THO_SAN`, `S04_BA_PHIA`, `S05_LOI_HUA` | Không có trăng trong khung (`S04_BA_PHIA` là đêm 1, `S05_CHAY` là đêm trăng tròn) |
+| R11 | Bạch Tuyết chạy chân trần qua rừng nấm, ngoái lại | `S05_CHAY`, `S04_BA_PHIA` | Mức 3 phải khóa cùng phục trang (áo choàng đỏ, chân trần, gấu váy rách) và không có trăng |
+| R12 | Bạch Tuyết nằm trên hai giường kê sát, mắt hé, hoa trắng trên gối | `S03_TIN`, `S03_NGHE` | Cùng chăn, cùng giờ tối, **không có hoa trong khung** (hoa chỉ có ở `S03_TIN`, quay insert riêng) |
+| R13 | Bóng bảy người lùn chụm đầu quanh lò in trên tường | `S03_TIN`, `S03_NGHE` | Chỉ có bóng, thoại ngoài khung |
+| R14 | Insert bàn tay Pip viết than lên lòng bàn tay cô | `S06_BI_GIAM` ("ĐI."), `END_PHA_HUY` ("ĐÁNG") | Chữ ghép hậu kỳ. Lưu ý ở `END_PHA_HUY` tay Pip là tay già (vì vậy hoặc chỉ quay tay cô, hoặc gen riêng) |
+| R15 | Vách gỗ chữ than bị quệt | `S03_GIAU`, `S05_PIP` | Một tấm nền, khác chữ ghép hậu kỳ (đã sửa `S05_PIP` dùng cùng vách) |
+| R16 | Insert chìa sắt được tháo khỏi đai Aldric | `S05_HAM`, `S04_MAC_CA` | Chỉ tay + đai, không mặt |
+| R17 | Insert quả táo hai mặt trong giỏ liễu | `S04_CUA`, `S04_BA_PHIA` | Táo nguyên, không tay |
+
+**Không được dùng chung (dễ nhầm):** phong ấn đỏ ↔ trắng · quan tài trống ↔ có người ↔ vỡ · táo nguyên ↔ cắn mặt nhạt ↔ cắn mặt đỏ · Hoàng hậu trẻ ↔ bà lão ↔ già · người lùn dạng lùn ↔ dạng người ↔ dạng già · sân sau 1 mộ (`END_LIEN_MINH`) ↔ 7 mộ (`END_PHA_HUY`) chỉ dùng chung ảnh nền, không dùng chung clip.
+
+**Cảnh nối lựa chọn:** khung cuối của cảnh đặt câu hỏi = khung đầu của mọi nhánh (AGENTS §3.6), nên các cảnh `S03_*`, `S04_CUA`, `S04_HAM`, `S05_PIP`, `S04_BA_PHIA` dùng chung khung đầu với cảnh kế tiếp, không gen thêm.
+

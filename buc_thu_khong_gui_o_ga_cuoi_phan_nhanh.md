@@ -32,7 +32,7 @@ flowchart TD
     S04 --> S05["S05 · C: Sân ga cuối lúc rạng sáng, Mathieu mang lá thư thứ năm"]
     S05 --> C5{"LỰA CHỌN 5: ở lại hay lên tàu?"}
     C5 -->|"5A · Nắm tay Mathieu, ở lại (cần cờ BIẾT THỎA THUẬN: đi 2A hoặc 4A; và cờ ĐÃ ĐỌC THƯ: đi 2B hoặc 3A)"| S06_HAPPY["S06_HAPPY · C: Bến sông nắng sớm, hai người đứng cạnh nhau"]
-    C5 -->|"5B · Dán tem lá thư thứ năm, hẹn gặp lại sau một mùa"| S06_SEASON["S06_SEASON · C: Hộp thư đỏ đầu sân ga, Claire tiễn chuyến tàu một mình"]
+    C5 -->|"5B · Dán tem lá thư thứ năm, hẹn gặp lại sau một mùa"| S06_SEASON["S06_SEASON · C: Hộp thư đỏ đầu sân ga, Claire gửi lá thư thứ năm, hẹn một mùa sau"]
     C5 -->|"5C · Nói lời tạm biệt lần hai, lên chuyến sớm"| K{"Kiểm tra: đã biết thỏa thuận?"}
     K -->|"Có cờ (đi 2A hoặc 4A)"| S06_BAD["S06_BAD · C: Sân ga mưa lạnh, Claire khuất dần, Mathieu đứng lặng"]
     K -->|"Chưa có cờ"| S06_BLANK["S06_BLANK · C: Toa tàu rời ga, lá thư thứ năm còn trong túi áo Mathieu"]
@@ -65,7 +65,7 @@ Bốn năm trước, Claire biến mất khỏi thành phố cảng ngay trướ
 
 **Shot 2 (7s · Trung cảnh):** Mathieu khựng lại khi nhận ra Claire; cô quay đầu lại, khoảng lặng kéo dài giữa tiếng mưa gõ nhẹ lên kính.
 
-**Shot 3 (6s · Cận cảnh):** Nét cọ còn dở trên bức tranh; trên bệ gần giá vẽ là chiếc phong bì chưa dán tem và hộp gỗ nhỏ với bốn phong bì xếp theo mùa.
+**Shot 3 (6s · Cận cảnh):** Nét cọ còn dở trên bức tranh, gương mặt người trong tranh chưa vẽ đôi mắt; trên bệ gần giá vẽ là chiếc phong bì chưa dán tem và hộp gỗ nhỏ với bốn phong bì xếp theo mùa.
 
 **Shot 4 (5s · Trung cảnh):** Claire siết quai chiếc vali nhỏ cạnh băng ghế; tấm vé tàu chuyến sáu giờ mười sáng mai nhô khỏi túi áo khoác.
 
@@ -180,7 +180,7 @@ Bốn năm trước, Claire biến mất khỏi thành phố cảng ngay trướ
 
 **[LỰA CHỌN 4: sau khi đọc thư]**
 
-* **4A** · Hỏi anh vì sao lại đi, đòi xem tờ thỏa thuận. → `S04` (đặt cờ BIẾT THỎA THUẬN)
+* **4A** · Hỏi anh vì sao lại đi, đòi xem tờ thỏa thuận (Mathieu đưa ra). → `S04` (đặt cờ BIẾT THỎA THUẬN)
 * **4B** · Gấp thư lại, không hỏi gì. → `S04`
 
 ### S04 · Bến sông ban đêm — Mưa tạnh (≈35s)
@@ -193,7 +193,7 @@ Bốn năm trước, Claire biến mất khỏi thành phố cảng ngay trướ
 
 **Shot 1 (7s · Toàn cảnh):** Hai bóng người đi chậm dọc bến sông; tiếng mưa cuối cùng nhỏ giọt từ mái hiên.
 
-**Shot 2 (7s · Cận cảnh):** Claire ôm trong tay những gì cô vừa nhận từ anh; tấm vé sáu giờ mười trong túi áo khẽ lộ ra.
+**Shot 2 (7s · Cận cảnh):** Claire kéo vali đi chậm, tay còn giữ thứ cô vừa đọc (đi 3A: bốn lá thư; đi 4A: tờ thỏa thuận; đi 3B/4B: tay trống, cô đã trả hoặc gấp lại); tấm vé sáu giờ mười trong túi áo khẽ lộ ra.
 
 **Shot 3 (7s · Trung cảnh):** Mathieu đứng cách cô một bước, cố tình không chạm vào cô.
 
@@ -205,7 +205,7 @@ Bốn năm trước, Claire biến mất khỏi thành phố cảng ngay trướ
 
 ### S05 · Sân ga cuối — Rạng sáng, lá thư thứ năm (≈35s)
 
-**Bối cảnh & neo không gian:** Sân ga cuối nhỏ cạnh bến sông, đồng hồ ga chỉ năm giờ năm mươi; tàu sáu giờ mười đã vào đường ray; đầu sân ga có một hộp thư đỏ. Claire kéo vali; Mathieu đến sau với một phong bì mới.
+**Bối cảnh & neo không gian:** Sau một đêm gần như không ngủ, Claire ra sân ga cuối nhỏ cạnh bến sông, đồng hồ ga chỉ năm giờ năm mươi; tàu sáu giờ mười đã vào đường ray; đầu sân ga có một hộp thư đỏ. Claire kéo vali; Mathieu đến sau với một phong bì mới.
 
 **Ánh sáng & màu sắc:** Sương mỏng xám bạc, sắc vàng đầu tiên của bình minh ở phía sông.
 
@@ -226,18 +226,18 @@ Bốn năm trước, Claire biến mất khỏi thành phố cảng ngay trướ
 **[LỰA CHỌN 5: ở lại hay lên tàu?]**
 
 * **5A** · Nắm tay Mathieu và ở lại. → `S06_HAPPY` *(cần cờ BIẾT THỎA THUẬN: đi 2A hoặc 4A; và cờ ĐÃ ĐỌC THƯ: đi 2B hoặc 3A; locked: "Em chưa đủ hiểu để ở lại")*
-* **5B** · Dán tem lá thư thứ năm, nhờ anh gửi đi thật, hẹn gặp lại sau một mùa. → `S06_SEASON`
+* **5B** · Dán tem lá thư thứ năm, tự bỏ vào hộp thư đỏ, hẹn gặp lại sau một mùa. → `S06_SEASON`
 * **5C** · Nói lời tạm biệt lần thứ hai, lên chuyến sớm. → Kiểm tra: đã biết thỏa thuận (đi 2A hoặc 4A)? Có → `S06_BAD`; chưa → `S06_BLANK`
 
 ### S06_HAPPY · Nắng sớm trên bến sông — HAPPY ENDING (≈35s)
 
-**Bối cảnh & neo không gian:** Lan can đá bên bờ sông trong ánh nắng ban mai vàng nhạt, mặt nước lấp lánh nhẹ, chiếc phong bì thư và cây cọ đặt gọn trên bàn nhỏ; chuyến sáu giờ mười đã rời ga phía sau, chiếc vali nằm cạnh lan can.
+**Bối cảnh & neo không gian:** Lan can đá bên bờ sông trong ánh nắng ban mai vàng nhạt, mặt nước lấp lánh nhẹ, lá thư thứ năm (đã dán tem) đặt trên lan can, cây cọ Mathieu mang trong túi áo; hai người đi bộ ra lại bến sông sau khi chuyến sáu giờ mười rời ga không có Claire, chiếc vali nằm cạnh lan can.
 
 **Ánh sáng & màu sắc:** Ánh nắng sáng sớm vàng nhạt ấm áp, rạng rỡ, xóa tan mọi u ám của bốn năm xa cách.
 
 **Shot & góc quay:**
 
-**Shot 1 (8s · Toàn cảnh):** Nắng mai rọi xuống bến sông; Claire và Mathieu cùng đứng bên lan can, tàu sáu giờ mười khuất dần ở xa.
+**Shot 1 (8s · Toàn cảnh):** Nắng mai rọi xuống bến sông; Claire và Mathieu cùng đứng bên lan can, tàu sáu giờ mười khuất dần ở xa; Mathieu mở túi lấy cây cọ.
 
 **Shot 2 (7s · Trung cảnh):** Mathieu nắm nhẹ tay Claire, cả hai mỉm cười nhẹ nhõm.
 
@@ -245,7 +245,7 @@ Bốn năm trước, Claire biến mất khỏi thành phố cảng ngay trướ
 
 **Shot 4 (13s · Toàn cảnh chậm & thoại):**
 
-**CLAIRE:** "Bức tranh này chưa hoàn thành... vì nó đang chờ chúng ta vẽ tiếp phần còn lại."
+**CLAIRE:** "Bức tranh ấy chưa hoàn thành... vì nó đang chờ chúng ta vẽ tiếp phần còn lại."
 
 **MATHIEU:** "Lần này, anh sẽ không để em phải đứng một mình ở ga cuối nữa."
 
@@ -317,7 +317,7 @@ Bốn năm trước, Claire biến mất khỏi thành phố cảng ngay trướ
 
 #### END_LO_HEN_MOT_DOI · ENDING 2 – Lỡ Hẹn Một Đời *(Bad)*
 
-*Cách đạt:* `S05` → chọn 5C khi đã có cờ BIẾT THỎA THUẬN (đi 2A hoặc 4A) → `S06_BAD`. *Gợi ý chơi lại:* từ `S05`, chọn 5A hoặc 5B.
+*Cách đạt:* `S05` → chọn 5C khi đã có cờ BIẾT THỎA THUẬN (đi 2A hoặc 4A) → `S06_BAD`. *Gợi ý chơi lại:* từ `S05`, chọn 5B (hoặc 5A nếu đã đủ hai cờ).
 
 **Lời dẫn (VO / Dòng kết):** "Không phải mọi cuộc tái ngộ đều được viết tiếp; đôi khi, gặp lại chỉ để khép lại một lời hẹn không bao giờ thành."
 
@@ -352,4 +352,14 @@ Bốn năm trước, Claire biến mất khỏi thành phố cảng ngay trướ
 
 **Điểm lệch:** chỉ 1 cờ (`biet_thoa_thuan`) được đọc ở nút kiểm tra; cờ `da_doc_thu` chỉ được đọc ở 5A. Tổ hợp "không có cờ nào" không thể đạt tới `S05`.
 
-**Lựa chọn yếu nhất:** LỰA CHỌN 3 (3A/3B) và LỰA CHỌN 4 (4A/4B): cả hai nhánh đều rẽ về cùng `S04`, chỉ khác ở cờ nhặt thêm.
+**Lựa chọn yếu nhất:** LỰA CHỌN 1 (1A/1B) chỉ đổi cảnh `S02`, không đổi cờ hay kết;  LỰA CHỌN 3 (3A/3B) và LỰA CHỌN 4 (4A/4B): cả hai nhánh đều rẽ về cùng `S04`, chỉ khác ở cờ nhặt thêm.
+
+**Sửa logic (vòng kiểm tra):**
+
+* `S01`: thêm chi tiết bức tranh chưa vẽ đôi mắt, để câu "vẽ nốt đôi mắt" ở `S06_SEASON` có nguồn trên mọi đường.
+* `S04`: bỏ "những gì cô vừa nhận từ anh" (sai với 3B/4B, cô không nhận gì); thay bằng câu tách theo 3A/4A/3B/4B.
+* `S05`: thêm câu nối đêm 11 giờ sang 5 giờ 50 sáng.
+* `S06_HAPPY`: nối từ sân ga ra lại bến sông, bỏ "bàn nhỏ" vô căn cứ, đổi "Bức tranh này" thành "Bức tranh ấy" (tranh ở phòng triển lãm, không có mặt ở bến sông).
+* Sơ đồ `S06_SEASON`: bỏ "tiễn chuyến tàu một mình" (Mathieu có mặt); bullet 5B khớp cảnh (Claire tự bỏ thư vào hộp).
+* `4A`: ghi rõ Mathieu đưa tờ thỏa thuận; gợi ý chơi lại của `END_LO_HEN_MOT_DOI` không còn gợi 5A khi 5A đang khóa.
+* Đã rà mọi tổ hợp cờ ở `S05`: không có tổ hợp nào chỉ còn một lựa chọn; 4 kết đều đạt được. Chưa sửa: Mathieu xưng "Tôi" (S01, S02_A, S03) lẫn "anh" (S02_B, S04–S06), vì bản gốc đã lẫn.

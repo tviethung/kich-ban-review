@@ -97,7 +97,7 @@ flowchart TD
 
 **Shot 1 (7s · Cận cảnh):** Khải Vũ gõ phá chuỗi lệnh xóa; từng khúc lệnh nứt ra rồi tắt, nhưng bộ đếm vẫn chạy.
 
-**Shot 2 (6s · Cận vật thể):** Vài giây sau, dòng lệnh xóa tự dựng lại từ đầu; ô nguồn lệnh ghi: tài khoản quản trị nội bộ, phát từ cổng trong phòng điều hành lúc 02:14.
+**Shot 2 (6s · Cận vật thể):** Vài giây sau, dòng lệnh xóa tự dựng lại từ đầu; ô nguồn lệnh ghi: tài khoản quản trị nội bộ, phát từ cổng trong phòng điều hành lúc 02:14; ô đích ghi: hồ sơ chuyển tiền đêm qua bị xóa đầu tiên.
 
 **Shot 3 (7s · Cận cảnh màn hình phụ):** Cửa sổ video bật lên — Thu Hà ở phòng giám sát tầng dưới, tai nghe lệch, nói nhanh. **THU HÀ:** "Không có kết nối nào từ bên ngoài, anh Vũ. Lệnh này phát ra từ chính phòng anh đang đứng."
 
@@ -105,7 +105,7 @@ flowchart TD
 
 **Shot 5 (6s · Cận mặt & thoại):**
 
-**ĐÌNH PHONG:** "Đưa mã xác thực cuối đây, nhanh lên! Còn ba phút thôi!"
+**ĐÌNH PHONG:** "Đưa mã xác thực cuối đây, nhanh lên! Còn chưa tới bốn phút thôi!"
 
 **KHẢI VŨ:** "Mã xác thực đó chính là thứ lệnh xóa đang chờ."
 
@@ -122,7 +122,7 @@ flowchart TD
 
 **Shot 1 (7s · Trung cảnh):** Khải Vũ xoay màn hình phụ về phía mình, đối chiếu dấu vân tay/mã xác thực của lần can thiệp đầu tiên.
 
-**Shot 2 (6s · Cận vật thể):** Dòng nhật ký hiện rõ: tài khoản quản trị phát lệnh xóa lúc 02:14, xác thực bằng thẻ ca trực số 02 — số thẻ trùng với thẻ trên cổ áo Đình Phong.
+**Shot 2 (6s · Cận vật thể):** Dòng nhật ký hiện rõ: tài khoản quản trị phát lệnh xóa lúc 02:14, nhắm đầu tiên vào hồ sơ chuyển tiền đêm qua, xác thực bằng thẻ ca trực số 02 — số thẻ trùng với thẻ trên cổ áo Đình Phong.
 
 **Shot 3 (6s · Cận cảnh):** Đình Phong khựng lại một nhịp khi thấy Khải Vũ nhìn thẳng vào thông số tài khoản quản trị, vội vàng tìm cách đánh lạc hướng.
 
@@ -248,7 +248,7 @@ flowchart TD
 
 **Shot 3 (6s · Cận cảnh):** Đình Phong khựng lại, mặt tái đi khi nhận ra mình vừa nói gì; đèn đỏ trên micro trần nhấp nháy.
 
-**Shot 4 (7s · Trung cảnh):** Đình Phong quay lại bàn điều khiển, bấm lia lịa. **ĐÌNH PHONG:** "Xóa đoạn ghi âm đó đi — tôi là quản lý ca, tôi có quyền!" Khải Vũ nhìn khe cắm phụ nơi thiết bị dự phòng đang chép (hoặc nhìn bàn tay trống nếu chưa có) rồi giữ im lặng.
+**Shot 4 (7s · Trung cảnh):** Đình Phong quay lại bàn điều khiển, bấm lia lịa. **ĐÌNH PHONG:** "Xóa đoạn ghi âm đó đi — tôi là quản lý ca, tôi có quyền!" Khải Vũ nhìn khe cắm phụ nơi thiết bị dự phòng đang chép (nếu chưa cắm vào cổng phụ thì nhìn thiết bị nằm im, chưa chép được gì) rồi giữ im lặng.
 
 **[Chuyển thẳng sang `S05` — không có lựa chọn ở cảnh này.]**
 
@@ -263,7 +263,7 @@ flowchart TD
 
 **Shot 2 (7s · Trung cảnh):** Khải Vũ bước tới bảng khẩn cấp cạnh cửa; Đình Phong đứng ngay giữa phòng, canh cả bàn điều khiển lẫn bảng khóa.
 
-**Shot 3 (6s · Cận cảnh):** Ngón tay Khải Vũ dừng trên bàn phím mã; qua kính cửa hiện bóng người của đội an ninh đang đến gần.
+**Shot 3 (6s · Cận cảnh):** Ngón tay Khải Vũ dừng trên bàn phím mã; qua kính cửa hiện bóng người của đội an ninh tầng dưới, được báo động từ lúc cửa sập, đang đến gần.
 
 **Shot 4 (7s · Cận mặt):** Hai ánh mắt đối nhau — mỗi người đều biết ai bước ra khỏi cánh cửa này trước sẽ là người kể chuyện của đêm nay.
 
@@ -282,7 +282,7 @@ flowchart TD
 
 **Shot 1 (7s · Cận cảnh):** Khải Vũ nhập từng ký tự của mã mở cửa khẩn cấp; màn hình bảng khóa hiện "Đang gửi tín hiệu tới an ninh".
 
-**Shot 2 (8s · Trung cảnh):** Đình Phong lao về phía bàn điều khiển, tay lướt nhanh trên bảng phím bằng quyền quản lý ca.
+**Shot 2 (8s · Trung cảnh):** Đình Phong lao về phía bàn điều khiển, tay lướt nhanh trên bảng phím: bảng phím nháy "từ chối" nếu quyền của hắn đã bị khóa (đi 4A), còn nếu chưa, hắn kịp gõ vài dòng sửa nhật ký.
 
 **Shot 3 (7s · Cận vật thể):** Tiếng "tách" nặng của chốt từ; đèn trên cửa chuyển từ đỏ sang xanh.
 
@@ -328,17 +328,17 @@ flowchart TD
 
 #### END_KE_GIAT_DAY_SA_BAY · ENDING 1 – Kẻ Giật Dây Sa Bẫy *(True)*
 **Cách đạt:** có cả BẢN SAO NHẬT KÝ (đi 2B hoặc 3A) và PHONG LỠ LỜI (đi 4B), rồi chọn 5B hoặc 5C.
-Cửa khóa từ bật mở; ánh đèn hành lang (B) tràn vào phòng. Đội an ninh bước vào và nghe thấy ngay trên thiết bị của Khải Vũ giọng Đình Phong: "Không chỉ mình tôi ký." Đình Phong đứng lặng, bị cô lập giữa phòng, không còn quyền gì để sửa dòng nào. Khải Vũ cầm thiết bị lưu trữ an toàn, ánh mắt điềm tĩnh và dứt khoát; trên màn hình, một cái tên thứ hai trong lệnh chuyển tiền bắt đầu được lật ra — cuộc điều tra lớn hơn chỉ vừa mở.
+Cửa khóa từ bật mở; ánh đèn hành lang (B) tràn vào phòng. Đội an ninh bước vào và nghe thấy ngay trên thiết bị của Khải Vũ giọng Đình Phong: "Không chỉ mình tôi ký." Đình Phong đứng lặng, bị đưa ra từ phòng lưu trữ (nếu 5B) hoặc bị cô lập giữa phòng (nếu 5C), không còn quyền gì để sửa dòng nào. Khải Vũ cầm thiết bị lưu trữ an toàn, ánh mắt điềm tĩnh và dứt khoát; trên màn hình, một cái tên thứ hai trong lệnh chuyển tiền bắt đầu được lật ra — cuộc điều tra lớn hơn chỉ vừa mở.
 **Chơi lại:** thử `S04_A` để xem Phong không lỡ lời thì kết thay đổi thế nào; hoặc 5C để đưa bằng chứng ra công khai trước.
 
 #### END_BAO_TOAN_DU_LIEU · ENDING 2 – Bảo Toàn Dữ Liệu *(Bittersweet)*
 **Cách đạt:** có BẢN SAO NHẬT KÝ (đi 2B hoặc 3A) nhưng thiếu PHONG LỠ LỜI (đi 4A); hoặc có BẢN SAO và chọn 5A (mở cửa gọi an ninh ngay, dù đã có đủ hai cờ).
-Cửa mở; hành lang (B) sáng đèn; toàn bộ hồ sơ còn nguyên trên máy chủ. An ninh đưa Đình Phong đi "hỗ trợ điều tra" và đình chỉ ca trực, nhưng mọi thứ ghi trong hệ thống đã qua tay một quản lý ca còn quyền sửa. Bản sao nhật ký trên thiết bị của Khải Vũ là bằng chứng duy nhất còn lại — đủ để mở hồ sơ, chưa đủ để chạm tới người đứng sau. Khải Vũ nhìn màn hình trạng thái an toàn: hệ thống được cứu, câu chuyện thì chưa.
+Cửa mở; hành lang (B) sáng đèn; toàn bộ hồ sơ còn nguyên trên máy chủ. An ninh đưa Đình Phong đi "hỗ trợ điều tra" và đình chỉ ca trực, nhưng mọi thứ ghi trong hệ thống đã qua tay một quản lý ca còn quyền sửa. Bản sao nhật ký trên thiết bị của Khải Vũ là bằng chứng duy nhất còn lại (nếu đã có PHONG LỠ LỜI, câu nói đó nằm trong bản sao nhưng chưa ai nghe kịp khi an ninh dẫn Phong đi) — đủ để mở hồ sơ, chưa đủ để chạm tới người đứng sau. Khải Vũ nhìn màn hình trạng thái an toàn: hệ thống được cứu, câu chuyện thì chưa.
 **Chơi lại:** từ `S04_B` — làm Đình Phong lỡ lời để nối thêm mắt xích; hoặc chọn 5B/5C.
 
 #### END_LENH_CAN_THIEP_TRAI_PHEP · ENDING 3 – Lệnh Can Thiệp Trái Phép *(Bad)*
 **Cách đạt:** không có BẢN SAO NHẬT KÝ (đi 2A hoặc 3B), rồi chọn 5A hoặc 5B.
-Cửa mở. Đội an ninh đọc dòng ghi nhận trên màn hình: "Đã ghi nhận hành vi can thiệp trái phép (tài khoản: K.VU)". Đình Phong, người quản lý ca vẫn đang cầm thẻ, nhận lại quyền điều khiển trước mặt họ và gọi tên Khải Vũ là người đã khóa quyền, ngắt mạng và đụng vào hồ sơ giữa sự cố. Không còn gì trong tay Khải Vũ để chứng minh điều ngược lại; dữ liệu còn đó nhưng nhật ký đêm qua đã được viết lại.
+Cửa mở. Đội an ninh đọc dòng ghi nhận trên màn hình: "Đã ghi nhận hành vi can thiệp trái phép (tài khoản: K.VU)". Đình Phong, người quản lý ca vẫn đang cầm thẻ, nhận lại quyền điều khiển trước mặt họ và gọi tên Khải Vũ là người đã khóa quyền hoặc đụng vào hồ sơ và hệ thống giữa sự cố. Không còn gì trong tay Khải Vũ để chứng minh điều ngược lại; dữ liệu còn đó nhưng nhật ký đêm qua đã được viết lại (kể cả đoạn ghi âm lỡ lời của Phong, nếu có, đã bị xóa cùng).
 **Chơi lại:** từ `S02_A` chọn 2B hoặc từ `S02_B` chọn 3A để giữ một bản sao ngoài tầm tay Phong.
 
 ---
@@ -358,6 +358,14 @@ Cửa mở. Đội an ninh đọc dòng ghi nhận trên màn hình: "Đã ghi n
 * **Bối cảnh B (hành lang):** chỉ dùng cho cảnh kết, không cần bộ ảnh tham chiếu riêng cho cảnh chơi.
 * **Thêm 6 cảnh hệ quả (tổng 13 cảnh + 3 kết = 16):** `S02_C` (2A ngắt mạng — Thu Hà mất liên lạc, đồng hồ chậm lại), `S02_D` (2B hoặc 3A — thiết bị bắt đầu chép song song), `S02_E` (3B — Phong chen vào máy chủ công ty); `S06_A` (5A nhập mã, Phong lao ra bàn), `S06_B` (5B nhốt Phong vào phòng lưu trữ), `S06_C` (5C tải lên cổng kiểm toán công khai, không thu hồi được). Mỗi lựa chọn đã có cảnh hệ quả riêng, không còn lựa chọn nào nhảy thẳng sang cảnh chung hay ô Kiểm tra.
 * **Bỏ "Prompt AI":** Mức 1 không có prompt.
+
+**Sửa logic (vòng kiểm tra):**
+* `S02_A`, `S02_B`: nêu ô đích/dòng nhật ký "hồ sơ chuyển tiền đêm qua bị xóa đầu tiên" để câu hỏi gài ở `S04_B` đúng trên cả hai tuyến (trước đó chỉ tuyến 1B biết).
+* `S02_A`: Phong nói "chưa tới bốn phút" cho khớp đồng hồ 03:40.
+* `S04_B`: câu cuối shot 4 không còn nói "bàn tay trống" (tuyến 3B thiết bị đang trong tay, tuyến 2A vẫn ở khe).
+* `S05`: nói rõ an ninh được báo động từ lúc cửa sập (Thu Hà không xuất hiện ở tuyến 1B và mất liên lạc ở 2A).
+* `S06_A`: Phong lao tới bàn điều khiển không còn "bằng quyền quản lý ca" trên tuyến 4A (quyền đã bị khóa ở `S04_A`).
+* Kết 1: Phong ra từ phòng lưu trữ (5B) hoặc đứng giữa phòng (5C). Kết 2: nói rõ lời lỡ miệng nằm trong bản sao khi chọn 5A. Kết 3: bỏ "ngắt mạng" (chỉ đúng tuyến 2A), thêm đoạn ghi âm lỡ lời bị xóa nếu có 4B.
 
 **Thời lượng ước tính** (cảnh chính ≈ 35–36s, cảnh hệ quả ≈ 30s, kết ≈ 25–30s; mọi đường 7 cảnh + kết):
 * Ngắn nhất ≈ 260s · trung vị ≈ 265s · dài nhất ≈ 270s. Mọi đường dài xấp xỉ nhau vì cấu trúc đối xứng; nằm trong khoảng 180–480s.

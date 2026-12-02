@@ -182,7 +182,7 @@ Minh Triết nhìn mẩu giấy, rồi nhìn dãy tủ cuối hành lang và chi
 
 **Diễn biến:**
 
-**Shot 1 · Trung cảnh:** Thảo Nhi xoay chìa, rút cuốn sổ biên bản: mỗi dòng là tên một ứng viên, cột "phí" bên cạnh và chữ ký Phó giám đốc. Minh Triết chụp từng trang rồi nhắn một dòng cho trợ lý.
+**Shot 1 · Trung cảnh:** Thảo Nhi xoay chìa, rút cuốn sổ biên bản: mỗi dòng là tên một ứng viên, cột "phí" bên cạnh và chữ ký Phó giám đốc. Minh Triết chụp từng trang rồi nhắn một dòng cho trợ lý: chuẩn bị hồ sơ thanh tra.
 
 **Shot 2 · Toàn cảnh:** Phó giám đốc cùng hai bảo vệ chạy tới; cửa thang máy mở, đoàn trợ lý vest đen bước nhanh ra, cúi chào Minh Triết giữa hành lang.
 
@@ -192,7 +192,7 @@ Minh Triết nhìn mẩu giấy, rồi nhìn dãy tủ cuối hành lang và chi
 
 **Minh Triết:** "Từ hôm nay, cô là quyền Giám đốc chi nhánh này."
 
-Phó giám đốc tái mét mặt.
+Phó giám đốc tái mét mặt. Một trợ lý bước tới nhận cuốn sổ, cất vào túi niêm phong.
 
 ### S04_B · Lệnh thanh tra — Hành lang kính, trước thang máy
 
@@ -260,7 +260,7 @@ Thảo Nhi nhìn tập hồ sơ thanh tra, rồi nhìn Minh Triết, chờ anh g
 
 ### S06_A · Hồ sơ tài chính — Phòng giám đốc chi nhánh
 
-**Bối cảnh & neo không gian:** Bàn làm việc lớn phủ đầy sổ sách; màn hình hiển thị bảng chi phí ba năm; ngoài kính, Phó giám đốc cũ đang thu dọn đồ ở khu văn phòng chung.
+**Bối cảnh & neo không gian:** Bàn làm việc lớn phủ đầy sổ sách; màn hình hiển thị bảng chi phí ba năm; ngoài kính, Phó giám đốc cũ đang thu dọn đồ ở khu làm việc tầng cao.
 
 **Ánh sáng & màu sắc:** Ánh nắng ban ngày xiên qua kính, bụi giấy lơ lửng; tông trắng – xám – vàng nhạt của giấy cũ.
 
@@ -289,7 +289,7 @@ Ngoài kính, Phó giám đốc cũ bê thùng đồ đi ngang, cố không nhì
 
 ### S06_B · Lòng người chi nhánh — Phòng giám đốc chi nhánh
 
-**Bối cảnh & neo không gian:** Phòng giám đốc, ba chiếc ghế khách kê trước bàn; cửa kính nhìn ra khu văn phòng chung, nơi nhân viên thập thò nhìn vào.
+**Bối cảnh & neo không gian:** Phòng giám đốc, ba chiếc ghế khách kê trước bàn; cửa kính nhìn ra khu làm việc tầng cao, nơi nhân viên thập thò nhìn vào.
 
 **Ánh sáng & màu sắc:** Ánh nắng ban ngày dịu, đèn trần tắt; tông trắng – xanh nhạt ấm hơn so với phòng phỏng vấn.
 
@@ -297,7 +297,7 @@ Ngoài kính, Phó giám đốc cũ bê thùng đồ đi ngang, cố không nhì
 
 **Shot 1 · Trung cảnh:** Thảo Nhi mời từng trưởng phòng vào, hỏi mỗi người một câu: "Anh/chị ở lại vì việc, hay vì được người ta cho ở lại?" Phần lớn cúi đầu né tránh.
 
-**Shot 2 · Cận cảnh:** Một nhân viên trẻ run run đặt xuống bàn danh sách những người "có lương mà không đi làm" mà cậu vẫn phải duyệt công mỗi tháng.
+**Shot 2 · Cận cảnh:** Cậu nhân viên trẻ ở dãy bàn trống hồi sáng run run đặt xuống bàn danh sách những người "có lương mà không đi làm" mà cậu vẫn phải duyệt công mỗi tháng.
 
 **Shot 3 · Cận mặt & thoại:**
 
@@ -336,13 +336,13 @@ Ngoài kính, Phó giám đốc cũ bê thùng đồ đi ngang, cố không nhì
 
 ### S07_BS · Buổi họp đầu tiên — Phòng họp chi nhánh
 
-**Bối cảnh & neo không gian:** Phòng họp dài của chi nhánh, màn hình chiếu bảng chi phí; các trưởng phòng ngồi kín ghế; Thảo Nhi đứng ở đầu bàn, Minh Triết ngồi lùi phía cuối.
+**Bối cảnh & neo không gian:** Phòng họp dài của chi nhánh (cảnh chung, ngay cạnh phòng giám đốc; Thảo Nhi vừa triệu tập các trưởng phòng), màn hình chiếu bảng chi phí; các trưởng phòng ngồi kín ghế; Thảo Nhi đứng ở đầu bàn, Minh Triết ngồi lùi phía cuối.
 
 **Ánh sáng & màu sắc:** Ánh trắng đều từ trần, nắng chiều len vào một bên; tông trắng – xám – vàng nhạt.
 
 **Diễn biến:**
 
-**Shot 1 · Trung cảnh:** Thảo Nhi đứng trước màn hình, đọc từng khoản "tư vấn" bất thường và dừng ở những cái tên không ai nhận ra.
+**Shot 1 · Trung cảnh:** Thảo Nhi đứng trước màn hình, đọc từng khoản chi bất thường và dừng ở những cái tên không ai nhận ra.
 
 **Shot 2 · Cận cảnh:** Ở cuối phòng, nhân viên trẻ ngẩng lên lần đầu, tay đặt trên tập giấy.
 
@@ -373,7 +373,7 @@ Ngoài kính, Phó giám đốc cũ bê thùng đồ đi ngang, cố không nhì
 ### CÁC KẾT CỤC
 
 #### END_THANH_LOC_CHI_NHANH · ENDING 1 – Thanh Lọc Chi Nhánh *(True)*
-Qua `S07_TRUE`, đến từ 4A hoặc 5A, cần cả `co_ghi_am` (1B) và `co_so_that` (2A). Đoạn ghi âm và cuốn sổ biên bản thật được niêm phong, giao cho cơ quan chức năng ngay trước mặt đoàn trợ lý. Minh Triết dọn sạch bộ máy trục lợi và trao cơ hội cho người chính trực; Thảo Nhi ký nhận bàn giao, đặt tấm thẻ chức vụ ngay ngắn lên bàn.
+Qua `S07_TRUE`, đến từ 4A hoặc 5A, cần cả `co_ghi_am` (1B) và `co_so_that` (2A). Đoạn ghi âm và cuốn sổ biên bản thật được niêm phong, giao cho cơ quan chức năng ngay trước mặt đoàn trợ lý. Minh Triết dọn sạch bộ máy trục lợi và trao cơ hội cho người chính trực; Thảo Nhi ký nhận bàn giao, cài tấm thẻ chức vụ lên ngực áo.
 *Chơi lại:* từ `S01` chọn 1B rồi 2A để đủ hai cờ; hoặc thử 4C/5B để xem Thảo Nhi một mình gánh việc.
 
 #### END_NGUOI_KE_NHIEM_XUNG_DANG · ENDING 2 – Người Kế Nhiệm Xứng Đáng *(Bittersweet)*
@@ -398,9 +398,16 @@ Qua `S07_BAD`, đến từ 4B hoặc 5C, với bất kỳ tổ hợp cờ nào. 
 * Thị trường ghi TP.HCM · VND (bản gốc chưa ghi). Đoàn trợ lý là vai phụ không tên; S05 có 3 nhân vật có tên trong cùng cảnh nhưng dựng luân phiên, không quá 2 người trong một khung.
 * Thêm 5 cảnh mới (tổng 14 cảnh + 3 kết = 17): `S02_C` (khu văn phòng, dãy bàn trống, nhân viên trẻ xuất hiện sớm để S06_B nhận ra), `S04_C` (thang máy, Thảo Nhi hỏi "sao là tôi" và lý do chọn cô), và 3 cảnh dẫn vào kết `S07_TRUE`, `S07_BS`, `S07_BAD` (niêm phong chứng cứ / buổi họp đầu tiên / đơn thôi việc). Nút 4/5 nay trỏ vào S07, rồi mới tới kết.
 
-**Thời lượng ước tính** (mỗi cảnh ~28–35s, kết ~20–30s; mọi đường đều qua 10 cảnh trước kết; tổng 14 cảnh + 3 kết = 17):
-* Ngắn nhất: ~290s (10 cảnh đi qua, ~28s/cảnh, kết ~20s)
-* Trung vị: ~320s
-* Dài nhất: ~370s (kết ~30s)
+**Thời lượng ước tính** (mỗi cảnh ~28–35s, kết ~20–30s; mọi đường đều qua 9 cảnh trước kết; tổng 14 cảnh + 3 kết = 17):
+* Ngắn nhất: ~270s (9 cảnh đi qua, ~28s/cảnh, kết ~20s)
+* Trung vị: ~300s
+* Dài nhất: ~345s (kết ~30s)
+
+**Sửa logic (vòng kiểm tra):**
+* `S04_A`: Minh Triết nhắn trợ lý chuẩn bị hồ sơ thanh tra (để `S04_C`/`S05` đúng cả khi không gọi lệnh thanh tra ở 2B); trợ lý nhận cuốn sổ cất vào túi niêm phong (để `S07_TRUE` có sổ).
+* `S06_A`/`S06_B`: "khu văn phòng chung" (tầng dưới) đổi thành "khu làm việc tầng cao" cho khớp phòng giám đốc ở tầng cao; `S06_B` nhận lại cậu nhân viên trẻ ở dãy bàn trống (`S02_C`).
+* `S07_BS`: bỏ chữ "tư vấn" (đường 3B chưa biết khoản tư vấn ảo) cho đúng mọi đường; ghi rõ phòng họp là cảnh chung cạnh phòng giám đốc.
+* `END_THANH_LOC_CHI_NHANH`: thẻ chức vụ đã đặt lên bàn ở `S05`, nay cài lên ngực áo thay vì lặp lại.
+* Thời lượng: sửa "10 cảnh" thành 9 cảnh trước kết và số giây tương ứng.
 
 **Lựa chọn yếu nhất:** LỰA CHỌN 3 (3A/3B): hai nhánh chỉ khác cảnh S06 và đều dẫn tới cùng bộ ba kết; chưa đặt/đọc cờ.

@@ -10,8 +10,8 @@
 | Bối cảnh chính | A: Sảnh đấu phép thuật lúc nửa đêm (S01, S02_A, S02_B, S02, S03_A, S03_B, S04) · B: Hành lang kính vòm lúc rạng sáng (S03, S04_A, S04_B) · C: Hành lang đá ánh sáng đầu ngày (S05, S06_A, S06_B, S06_C) |
 | Nhân vật | `beatrice` Béatrice (nữ học viên; sơ mi trắng cổ cao, vest/corset nhung đỏ sẫm hoặc đen huyền, nhẫn đá thạch anh sẫm, dải lụa chúc may xanh thẫm trên cổ tay phải) · `adrian` Adrian (thủ lĩnh phe đối địch; sơ mi tối màu, măng-tô dạ đen, khuy cài bạc khắc biểu tượng học viện) · `seraphine` Seraphine (bạn đồng minh thân thiết nhất của Béatrice, kẻ cài bẫy; áo choàng len xám bạc, tóc tết, xuất hiện từ S01) |
 | Cờ | `adrian_lo_ghen=true`: đặt ở 1A, đọc ở 4A · `tin_adrian=true`: đặt ở 2A hoặc 3A, đọc ở 4A |
-| Cờ là gì? | **ADRIAN LỘ GHEN** (`adrian_lo_ghen`) = Béatrice đã thấy Adrian lỡ lời vì ghen và để ý tới dải lụa trên tay cô. **TIN ADRIAN** (`tin_adrian`) = Béatrice có lý do tin Adrian thật lòng: hoặc để anh dẫn luồng năng lượng (2A), hoặc nghe Seraphine thú nhận anh đã âm thầm bù ma lực cho cô (3A). |
-| Gợi ý khóa nút | 4A: "Cô chưa có lý do tin Adrian thật lòng — cần đi 1A, 2A hoặc 3A" / "No reason yet to trust Adrian — needs 1A, 2A or 3A" |
+| Cờ là gì? | **ADRIAN LỘ GHEN** (`adrian_lo_ghen`) = Béatrice đã thấy Adrian lỡ lời vì ghen và để ý tới dải lụa trên tay cô. **TIN ADRIAN** (`tin_adrian`) = Béatrice đã mở lòng để anh lại gần: hoặc để anh dẫn luồng năng lượng (2A), hoặc ở lại nghe Seraphine thú nhận anh đã âm thầm bù ma lực cho cô (3A). |
+| Gợi ý khóa nút | 4A: "Cô chưa hề mở lòng với Adrian đêm nay — cần đi 1A, 2A hoặc 3A" / "She has not yet opened up to Adrian tonight — needs 1A, 2A or 3A" |
 | Kết cục | `END_DOI_THU_HOA_NGUOI_THUONG` (True, 4A) · `END_LIEN_MINH_THUONG_DINH` (Bittersweet, 4B) · `END_CHIEN_THANG_CO_DON` (Bad, 4C) |
 
 ### Sơ đồ phân nhánh
@@ -60,7 +60,7 @@ flowchart TD
 
 **Shot & góc quay:**
 
-Shot 1 (6s · Toàn cảnh): Sảnh đấu nửa đêm căng thẳng; Béatrice đứng ở trung tâm vòng ma trận, trên cổ tay phải buộc dải lụa chúc may xanh thẫm; Adrian đứng khoanh tay gần cột đá quan sát cô với ánh mắt sắc lạnh.
+Shot 1 (6s · Toàn cảnh): Sảnh đấu nửa đêm căng thẳng; Béatrice đứng ở trung tâm vòng ma trận, trên cổ tay phải buộc dải lụa chúc may xanh thẫm (Seraphine đã buộc cho cô trước giờ đấu); Adrian đứng khoanh tay gần cột đá quan sát cô với ánh mắt sắc lạnh.
 
 Shot 2 (7s · Trung cảnh): Khi Béatrice cố dồn ma lực, tia sáng trên tay cô chập chờn yếu đi; Adrian khẽ nhíu mày, ánh nhìn lộ rõ sự bất mãn lẫn quan tâm ngầm.
 
@@ -123,7 +123,7 @@ Shot 1 (7s · Trung cảnh): Béatrice đứng sát phía trước Adrian, ánh 
 
 Shot 2 (7s · Cận cảnh): Bàn tay Adrian đưa ra bất ngờ giữ lấy cổ tay Béatrice, truyền vào một luồng sáng dịu giúp cổ vật trên bục phản ứng trở lại; dải lụa dưới ngón tay anh rung lên, nóng dần.
 
-Shot 3 (8s · Trung cảnh): Béatrice khẽ mỉm cười khi cảm nhận nguồn năng lượng lạ nhưng quen thuộc đang chảy qua tay mình, nhận ra Adrian đã âm thầm tiếp sức.
+Shot 3 (8s · Trung cảnh): Béatrice khẽ mỉm cười khi cảm nhận nguồn năng lượng lạ nhưng quen thuộc đang chảy qua tay mình, nhận ra Adrian đã âm thầm tiếp sức, và nhớ ra ai đã buộc dải lụa đang nóng rát trên tay mình.
 
 Shot 4 (10s · Cận mặt & thoại):
 
@@ -229,7 +229,7 @@ Shot 4 (6s · Toàn cảnh): Giám thị đưa Seraphine đi; Béatrice và Adri
 → `S04`.
 
 ### S04 · Phán quyết của Hội đồng — Sảnh đấu, rạng sáng (~30s)
-**Bối cảnh & neo không gian:** Sảnh đấu đã vắng khán giả, vòng ma trận tắt hẳn, bục cổ vật yên lặng; bảng đá khắc điều khoản ván cược dựng bên bục; giám thị chủ tọa đứng cạnh bảng đá cầm bút khắc; Béatrice và Adrian đứng đối diện nhau.
+**Bối cảnh & neo không gian:** Béatrice và Adrian được giám thị triệu trở lại sảnh đấu sau khi Seraphine bị đưa đi; sảnh đã vắng khán giả, vòng ma trận tắt hẳn, bục cổ vật yên lặng; bảng đá khắc điều khoản ván cược dựng bên bục; giám thị chủ tọa đứng cạnh bảng đá cầm bút khắc; Béatrice và Adrian đứng đối diện nhau.
 
 **Ánh sáng & màu sắc:** Ánh bình minh nhạt lọt qua cửa sổ kính vòm thay cho tím xanh ma thuật; vệt vàng trên mặt đá.
 
@@ -246,7 +246,7 @@ Shot 4 (7s · Trung cảnh): Giám thị trao Béatrice ấn thư viện cổ; A
 → `S05`.
 
 ### S05 · Ánh sáng đầu ngày trên hành lang đá — Khi sương đêm tan hết (~32s)
-**Bối cảnh & neo không gian:** Hành lang đá cổ châu Âu nhìn ra khuôn viên học viện và màn sương tan dần dưới ánh sáng đầu ngày, lan can và ô cửa vòm gọn gàng.
+**Bối cảnh & neo không gian:** Hành lang đá cổ châu Âu nhìn ra khuôn viên học viện và màn sương tan dần dưới ánh sáng đầu ngày, lan can và ô cửa vòm gọn gàng; Adrian đã đợi sẵn ở đây, Béatrice bước ra từ sảnh với ấn trong tay.
 
 **Ánh sáng & màu sắc:** Ánh nắng ban mai vàng nhạt dịu dàng thay thế sắc tím xanh u ám của đêm đấu phép.
 
@@ -262,7 +262,7 @@ Shot 4 (8s · Toàn cảnh chậm): Khung hình giữ ổn định trong ánh s�
 
 **[LỰA CHỌN 4: Đáp lại Adrian thế nào?]**
 * **4A** · Nhánh Đáp Lại Sự Chiếm Hữu Bằng Rung Động: Béatrice khẽ bước tới gần Adrian hơn, nụ cười sắc sảo nhường chỗ cho sự dịu dàng và thừa nhận tình cảm thật. → `S06_A`
-  * `locked:` cần cờ ADRIAN LỘ GHEN (đi 1A) hoặc cờ TIN ADRIAN (đi 2A hoặc 3A) — gợi ý: "Cô chưa có lý do tin Adrian thật lòng — cần đi 1A, 2A hoặc 3A".
+  * `locked:` cần cờ ADRIAN LỘ GHEN (đi 1A) hoặc cờ TIN ADRIAN (đi 2A hoặc 3A) — gợi ý: "Cô chưa hề mở lòng với Adrian đêm nay — cần đi 1A, 2A hoặc 3A".
 * **4B** · Nhánh Giữ Thế Chủ Động Song Hành: Béatrice gật đầu thừa nhận sự giúp đỡ của Adrian nhưng giữ phong thái kiêu hãnh ngang hàng để cùng anh bước tiếp. → `S06_B`
 * **4C** · Nhánh Nhận Quyền Thừa Kế Rồi Rời Đi Một Mình: Béatrice lấy phần thắng, cảm ơn lạnh nhạt và bước đi trước khi anh kịp mở lời. → `S06_C`
 
@@ -346,7 +346,7 @@ Béatrice giữ trọn quyền thừa kế thư viện cổ, nhưng ngồi vào 
 * Thêm 2 cờ: `adrian_lo_ghen` (đặt 1A, đọc 4A) và `tin_adrian` (đặt 2A hoặc 3A, đọc 4A); bản gốc không có cờ.
 * Chia `S04`: bản gốc có hai nhánh 3A/3B dẫn thẳng vào hai kết; nay 3A/3B dời thành lựa chọn 4 (4A/4B) ở `S05`, còn lựa chọn 3 mới là "nghe hay giao nộp Seraphine" (`S04_A`/`S04_B`). Giữ nguyên lời thoại và tên hai kết cục gốc.
 * Thêm kết cục thứ 3 `END_CHIEN_THANG_CO_DON` (Bad); gán loại: `END_DOI_THU_HOA_NGUOI_THUONG` = True, `END_LIEN_MINH_THUONG_DINH` = Bittersweet; bản gốc chưa ghi loại. Bỏ ghi chú "(KB 47)".
-* Khóa 4A theo cờ (bản gốc cả hai nhánh đều mở): chỉ khi đã có lý do tin Adrian.
+* Khóa 4A theo cờ (bản gốc cả hai nhánh đều mở): chỉ khi Béatrice đã từng mở lòng với Adrian (1A, 2A hoặc 3A).
 * Gài sẵn đạo cụ/nhân vật trước khi dùng: dải lụa chúc may do Seraphine buộc ở S01 (bùa triệt lực nằm trong dải lụa, nay hiện trên hình), Seraphine có mặt từ S01 và lộ diện ở S03 thay vì chỉ được nhắc trong thoại; tấm bảng điều khoản ván cược ở S01 và dòng chữ đổi chủ ở S05 giải thích "ván cược công khai", "thư viện cổ/quyền thừa kế"; có 3 nhân vật có tên nhưng mỗi khung hình chỉ ≤ 2 người.
 * Hai nhánh 2A/2B nay là hai cảnh khác nhau (`S03_A` cổ vật bừng sáng nhờ dẫn dắt, `S03_B` vạch mặt giữa sảnh) thay vì cùng dẫn tới một cảnh vạch mặt.
 * Giải thích điều gốc để lửng: Adrian tiếp sức từ lúc Béatrice bước lên bục được xác nhận qua lời Seraphine (3A) hoặc bản ghi cổ vật (3B), nên đúng ở mọi đường.
@@ -358,6 +358,13 @@ Béatrice giữ trọn quyền thừa kế thư viện cổ, nhưng ngồi vào 
 * Mọi tổ hợp khác (ít nhất một cờ): mở 4A, 4B, 4C.
 * Cả 3 kết cục tới được từ `S01`; không ngõ cụt.
 
-**Thời lượng ước tính** (cảnh ~28–34s, kết cục ~18–24s): ngắn nhất ~290s (1A, 2A, 3A, 4A: 9 cảnh + kết) · trung vị ~300s · dài nhất ~310s (1B, 2B, 3B). Mỗi đường 9 cảnh + 1 kết, 4 lựa chọn; tổng toàn kịch bản 14 cảnh + 3 kết = 17.
+**Thời lượng ước tính** (cảnh ~28–34s, kết cục ~18–24s): ngắn nhất ~296s (qua 2A) · trung vị ~300s · dài nhất ~304s (qua 2B). Mỗi đường 9 cảnh + 1 kết, 4 lựa chọn; tổng toàn kịch bản 14 cảnh + 3 kết = 17.
 
 **Lựa chọn yếu nhất:** LỰA CHỌN 3 (nghe hay giao nộp Seraphine) — hai cảnh khác nhau nhưng cùng tiết lộ một sự thật, chỉ khác cách người chơi biết; chỉ 3A đặt cờ.
+
+**Sửa logic (vòng kiểm tra)**
+* `S01`/`S02`: nói rõ Seraphine buộc dải lụa trước giờ đấu và Béatrice nhớ ra điều đó ở `S02`; nếu không, 2B (vạch mặt Seraphine) và 1B (Béatrice nghi kẻ từ ngoài vòng) thiếu căn cứ trên hình.
+* Cờ `tin_adrian`/gợi ý khóa 4A: lời khóa cũ "chưa có lý do tin" mâu thuẫn với `S02` shot 3 và `S03` (ở mọi đường Béatrice đã biết Adrian tiếp sức) → đổi thành "chưa hề mở lòng với Adrian đêm nay" (card, `S05`, "Cờ là gì?", ghi chú); logic cờ giữ nguyên.
+* `S04`: thêm cầu nối từ hành lang kính vòm về sảnh đấu (giám thị triệu hai người); `S05`: Adrian đã đợi sẵn ở hành lang đá (trước đó ra cửa lớn ở `S04`).
+* Sửa lại số liệu thời lượng đường ngắn/dài nhất theo tổng thật (~296s / ~304s).
+* Chưa sửa: LỰA CHỌN 3 (3B không đặt cờ dù `S04_B` cũng tiết lộ Adrian tiếp sức) — giữ vì nếu 3B đặt cờ thì khóa 4A không bao giờ còn khóa.

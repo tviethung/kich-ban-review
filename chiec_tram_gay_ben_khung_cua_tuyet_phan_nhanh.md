@@ -9,7 +9,7 @@
 | Chế độ trạng thái | `free` — 2 cờ |
 | Bối cảnh chính | A: Thư phòng phủ Trấn Nam Vương, đêm tuyết, hành lang phụ và gian thờ sau thư phòng (S01, S02_A, S02_B, S02_A2, S02_B2, S07_A) · B: Hiên hành lang và sân tuyết, rạng sáng → nắng sớm (S03–S05, S06_B) · C: Điện triều, buổi sáng (S06_A, S06_C — chỉ ở hai nhánh kết) |
 | Nhân vật | `van_tich` Vãn Tịch (nữ chính, cổ phục xanh ngọc/trắng ngà, nửa trâm ngọc) · `co_dien` Cố Diễn (vương gia, cổ phục đen thêu chỉ bạc, áo choàng lông). Nội thị và đại thần ấn hạc đỏ chỉ là vai phụ không tên |
-| Cờ 1 · `thay_dau_an` · ĐÃ THẤY DẤU ẤN HẠC ĐỎ | **Cờ là gì?** Vãn Tịch đã tận mắt thấy nửa dấu ấn hạc đỏ của kẻ vu oan trên bản sao. Đặt ở 1B hoặc 2B · đọc ở 4B và 5A · gợi ý khóa: "Nàng chưa nhìn rõ dấu ấn hạc đỏ nên chưa đủ chắc để bàn kế." / "She hasn't seen the red-crane seal clearly yet." |
+| Cờ 1 · `thay_dau_an` · ĐÃ THẤY DẤU ẤN HẠC ĐỎ | **Cờ là gì?** Vãn Tịch đã tự tay xem kỹ nét khắc nửa dấu ấn hạc đỏ trên bản sao (dưới đèn dầu hoặc theo lời chỉ của Cố Diễn), đủ để nhận ra ấn này khi gặp lại. Đặt ở 1B hoặc 2B · đọc ở 4B và 5A · gợi ý khóa: "Nàng chưa tự nhìn kỹ nét khắc dấu hạc đỏ nên chưa đủ chắc để bàn kế." / "She hasn't studied the red-crane seal herself yet." |
 | Cờ 2 · `tin_co_dien` · ĐÃ BẮT ĐẦU TIN CỐ DIỄN | **Cờ là gì?** Vãn Tịch đã để Cố Diễn nói hết, hoặc đã chạm vào nửa trâm của chàng — nàng cho chàng một cơ hội. Đặt ở 3A hoặc 4A · đọc ở 5A · gợi ý khóa: "Lòng nàng chưa đủ tin để sánh bước cùng chàng." / "She doesn't trust him enough to stand beside him yet." |
 | Kết cục | `END_HAN_HOA_TRONG_TUYET` (Bittersweet, chọn 5B) · `END_KIEP_NAY_KHONG_ROI` (True, chọn 5A, cần cả 2 cờ) · `END_TRAM_VO_TRONG_TUYET` (Bad, chọn 5C) |
 
@@ -53,7 +53,7 @@ flowchart TD
 
 **Shot & góc quay:**
 
-Shot 1 (Toàn cảnh): Thư phòng yên tĩnh trong đêm tuyết; Vãn Tịch lật ngăn kéo bàn thư án, rút ra một tờ **bản sao** mật thư bị xé mất một góc, chỉ còn nửa dấu ấn đỏ hình chim hạc.
+Shot 1 (Toàn cảnh): Thư phòng yên tĩnh trong đêm tuyết; Vãn Tịch lật ngăn kéo bàn thư án (cổ tay nàng còn một vệt xước mới do cạnh ngăn kéo), rút ra một tờ **bản sao** mật thư bị xé mất một góc, chỉ còn nửa dấu ấn đỏ hình chim hạc.
 
 Shot 2 (Trung cảnh): Cửa gỗ phía sau khẽ mở; Cố Diễn bước vào rũ nhẹ tuyết trên áo choàng, ánh mắt khóa chặt vào Vãn Tịch; tay trái chàng giữ chặt một bọc gấm nhỏ trước ngực, ánh ngọc xanh lấp ló qua lớp vải.
 
@@ -126,7 +126,7 @@ Shot 3 (Cận mặt & thoại):
 
 **Vãn Tịch:** "Ngài... đốt tay vì một tờ giấy bị xé nát?"
 
-**Cố Diễn:** "Nó là thứ duy nhất nàng còn giữ được của cha nàng. Mật thư gốc ta sẽ đưa — nhưng không phải ở đây."
+**Cố Diễn:** "Nó là thứ duy nhất còn nói được cha nàng bị vu oan. Mật thư gốc ta sẽ đưa — nhưng không phải ở đây."
 
 → `S03`.
 
@@ -150,7 +150,7 @@ Shot 3 (Cận mặt & thoại):
 → `S03`.
 
 ### S03 · TWIST MẬT THƯ GỐC — Hiên hành lang phủ vương lúc rạng sáng (~40s)
-**Bối cảnh & neo không gian:** Tuyết ngớt. Hiên hành lang gỗ có cột trụ đỏ sẫm nhìn ra sân phủ phủ tuyết trắng, đèn lồng hành lang sáng nhẹ khi trời hửng sáng; một bàn trà nhỏ ở góc hiên. Cố Diễn dẫn Vãn Tịch ra hiên, mở hộp gỗ khóa đồng mang theo.
+**Bối cảnh & neo không gian:** Tuyết ngớt. Hiên hành lang gỗ có cột trụ đỏ sẫm nhìn ra sân phủ phủ tuyết trắng, đèn lồng hành lang sáng nhẹ khi trời hửng sáng; một bàn trà nhỏ ở góc hiên. Cố Diễn dẫn Vãn Tịch ra hiên (nàng giữ bản sao xé góc trong tay áo), mở hộp gỗ khóa đồng chàng đã lấy từ ngăn kín sau giá sách thư phòng.
 
 **Ánh sáng & màu sắc:** Ánh sáng xanh nhạt của bình minh tuyết hòa với sắc đỏ – vàng ấm của đèn lồng, làm nổi bật cú lật tâm lý.
 
@@ -170,7 +170,7 @@ Shot 4 (Lia máy ngang): Cố Diễn mở bọc gấm; nửa chiếc trâm ngọ
 
 **[LỰA CHỌN 4: Sau sự thật?]**
 * **4A** · Đặt tay lên nửa trâm trong lòng bàn tay chàng, thừa nhận lòng mình đã lay động từ lâu → `S04_A` (đặt cờ `tin_co_dien`)
-* **4B** · Cùng Cố Diễn lập kế hoạch vạch mặt kẻ vu oan ngay trong triều (cần cờ THẤY DẤU ẤN HẠC ĐỎ: đi 1B hoặc 2B) → `S04_B`; *locked: nàng chưa nhìn rõ dấu ấn hạc đỏ nên chưa đủ chắc để bàn kế*
+* **4B** · Cùng Cố Diễn lập kế hoạch vạch mặt kẻ vu oan ngay trong triều (cần cờ THẤY DẤU ẤN HẠC ĐỎ: đi 1B hoặc 2B) → `S04_B`; *locked: nàng chưa tự nhìn kỹ nét khắc dấu hạc đỏ nên chưa đủ chắc để bàn kế*
 * **4C** · Rơi nước mắt vì hối hận, nhưng giữ một khoảng lặng để tự chữa lành → `S04_C`
 
 ### S04_A · Hai nửa trâm kề nhau — Hiên, bên bàn trà nhỏ (~35s)
@@ -244,7 +244,7 @@ Shot 4 (Cận mặt & thoại):
 **Cố Diễn:** "Đây là nước cờ cuối cùng của bọn họ. Quyết định thế nào là ở nàng."
 
 **[LỰA CHỌN 5: Trước chuông điện?]**
-* **5A** · Cùng Cố Diễn vào điện đối chất, mang cả bản sao lẫn mật thư gốc (cần cờ THẤY DẤU ẤN HẠC ĐỎ: đi 1B hoặc 2B; cần cờ BẮT ĐẦU TIN CỐ DIỄN: đi 3A hoặc 4A) → `S06_A`; *locked: nàng chưa nhìn rõ dấu ấn hạc đỏ, hoặc lòng chưa đủ tin để sánh bước cùng chàng*
+* **5A** · Cùng Cố Diễn vào điện đối chất, mang cả bản sao lẫn mật thư gốc (cần cờ THẤY DẤU ẤN HẠC ĐỎ: đi 1B hoặc 2B; cần cờ BẮT ĐẦU TIN CỐ DIỄN: đi 3A hoặc 4A) → `S06_A`; *locked: nàng chưa tự nhìn kỹ nét khắc dấu hạc đỏ, hoặc lòng chưa đủ tin để sánh bước cùng chàng*
 * **5B** · Ở lại phủ chờ tin, giữ lời bên chàng nhưng không bước vào triều → `S06_B`
 * **5C** · Một mình cầm bản sao vào điện, không chờ Cố Diễn → `S06_C`
 
@@ -289,7 +289,7 @@ Shot 3 (Cận cảnh): Vãn Tịch ghép hai nửa trâm trong lòng bàn tay, n
 
 **Shot & góc quay:**
 
-Shot 1 (Trung cảnh): Vãn Tịch quỳ dâng bản sao; vị đại thần ấn hạc đỏ cầm lên, cười nhạt.
+Shot 1 (Trung cảnh): Vãn Tịch theo chân đoàn nội thị vào điện trước Cố Diễn, quỳ dâng bản sao; vị đại thần ấn hạc đỏ cầm lên, cười nhạt.
 
 Shot 2 (Cận cảnh): Ông ta chỉ vào góc bị xé: "Thiếu dấu ấn — đây là giấy giả." Vệ binh bước tới.
 
@@ -304,7 +304,7 @@ Shot 3 (Cận cảnh): Cố Diễn xuất hiện ở cửa điện, muộn một
 
 **Shot & góc quay:**
 
-Shot 1 (Trung cảnh): Cố Diễn mở cánh cửa gỗ ở sau thư phòng; Vãn Tịch bước vào, sững lại trước các bài vị của gia tộc mình.
+Shot 1 (Trung cảnh): Cố Diễn dẫn nàng qua hành lang phụ tới cánh cửa gỗ khép kín, đèn trường minh lọt qua khe, rồi mở cửa; Vãn Tịch bước vào, sững lại trước các bài vị của gia tộc mình.
 
 Shot 2 (Cận cảnh): Cố Diễn đặt nửa trâm của chàng cạnh nửa trâm của nàng trước bài vị; hai mép ngọc khít nhau.
 
@@ -340,6 +340,14 @@ Bản sao thiếu nửa dấu ấn bị gọi là giấy giả; Vãn Tịch bị
 * Thêm 3 cảnh hệ quả cho đủ 17 cảnh sản xuất (14 cảnh + 3 kết): `S02_A2` (hệ quả của 2A: bản sao suýt cháy, Cố Diễn bỏng tay cứu), `S02_B2` (hệ quả của 3B: hành lang tối, cánh cửa khép — gài gian thờ) và `S07_A` (cảnh dẫn vào kết True: mở gian thờ giữ bài vị gia tộc Vãn, hai nửa trâm kề nhau).
 * Thêm kết `END_TRAM_VO_TRONG_TUYET` (Bad) để có 3 kết; gán loại và điều kiện cho 2 kết gốc: `END_KIEP_NAY_KHONG_ROI` = True (cần cả hai cờ), `END_HAN_HOA_TRONG_TUYET` = Bittersweet. Câu kết của từng kết đúng với mọi tổ hợp cờ dẫn tới nó.
 * Bỏ khối "Prompt AI" (Mức 1 không có prompt).
+
+**Sửa logic (vòng kiểm tra)**
+* Cờ `thay_dau_an`: định nghĩa lại thành "đã tự xem kỹ nét khắc nửa dấu ấn trên bản sao" (trước ghi "chưa nhìn rõ dấu ấn" nhưng `S03` shot 1 cho mọi đường thấy dấu ấn trọn → khóa 4B/5A tự mâu thuẫn); sửa lại thẻ tập và chữ `locked` ở LỰA CHỌN 4, 5.
+* `S01`: gài vệt xước ở cổ tay Vãn Tịch (`S02_A`, `S02_B` nhắc vết xước mà chưa từng được giới thiệu).
+* `S02_A2`: câu Cố Diễn "thứ duy nhất nàng còn giữ được của cha nàng" → "thứ duy nhất còn nói được cha nàng bị vu oan" (bản sao lấy từ ngăn kéo thư phòng, không phải di vật của cha).
+* `S03`: nối cầu — Vãn Tịch mang theo bản sao ra hiên (đường 3A/2B không có cảnh nào nói bản sao rời bàn), hộp gỗ lấy từ ngăn kín sau giá sách (trước đó chỉ có bọc gấm).
+* `S07_A`: thêm đoạn đi qua hành lang phụ tới cánh cửa khép (đường không qua `S02_B2` chưa từng thấy cánh cửa này).
+* `S06_C`: giải thích Vãn Tịch vào điện được (theo chân đoàn nội thị) vì chỉ triệu Trấn Nam Vương.
 
 **Thời lượng ước tính (cảnh ~30–40s, kết ~25s):** đường ngắn nhất ≈ 235s (1A→2B→4C→5C), trung vị ≈ 255s, dài nhất ≈ 305s (1A→2A→4B→5A: có `S02_A2` và `S07_A`) — đều dưới trần 480s. Mỗi đường 4 lựa chọn (1, 2 hoặc 3, 4, 5). Tổng 17 cảnh sản xuất = 14 tiêu đề `S..` + 3 kết.
 

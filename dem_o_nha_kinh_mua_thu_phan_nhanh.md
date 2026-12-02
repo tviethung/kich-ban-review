@@ -7,8 +7,8 @@
 | Thị trường | (bản gốc chưa ghi nước) · thị trấn ven đồi châu Âu, tên nhân vật Camille, Julien, Étienne · tiền tệ không xuất hiện |
 | Thể loại · cơ chế | Ngôn tình châu Âu – Hiểu lầm năm xưa – Tái ngộ & lời thú nhận · Camille muốn dọn đồ rồi rời đi; cái giá là phải chọn biết sự thật và mở lòng, hay bỏ đi với hiểu lầm cũ. Twist: Julien âm thầm trả nợ gia đình cô, mua lại khu đất và nhà kính, rồi chuyển nhượng đứng tên Camille |
 | Chế độ trạng thái | `free` — 2 cờ |
-| Bối cảnh chính | A: Nhà kính cũ bên sườn đồi, bàn gỗ dài đặt bản vẽ phục dựng (S01, S02_A, S02_A2, S02_B2, S02_B3) · B: Lối đi lát đá trong vườn, hiên nhà kính chạng vạng → sáng hôm sau (S02_B, S03–S06, S04_C2) |
-| Nhân vật | `camille` Camille (nữ chính, áo dạ kem, khăn choàng mỏng) · `julien` Julien (kiến trúc sư phục dựng, áo len cổ lọ tối dưới áo dạ sẫm) · `etienne` ông Étienne (người làm vườn lâu năm, áo lao động tối màu — xuất hiện ở S02_B). Tối đa 2 nhân vật có tên trong một khung hình |
+| Bối cảnh chính | A: Nhà kính cũ bên sườn đồi, bàn gỗ dài đặt bản vẽ phục dựng (S01, S02_A, S02_A2, S02_B2, S02_B3) · B: Lối đi lát đá trong vườn, hiên nhà kính chạng vạng → sáng hôm sau (S02_B, S03–S06) · phụ: con dốc và nhà gỗ ông Étienne dưới chân dốc, đêm (S04_C, S04_C2 — chỉ trên đường 4C) |
+| Nhân vật | `camille` Camille (nữ chính, áo dạ kem, khăn choàng mỏng) · `julien` Julien (kiến trúc sư phục dựng, áo len cổ lọ tối dưới áo dạ sẫm) · `etienne` ông Étienne (người làm vườn lâu năm, áo lao động tối màu — xuất hiện ở S02_B và S04_C2). Tối đa 2 nhân vật có tên trong một khung hình |
 | Cờ 1 · `biet_khoan_no` · ĐÃ BIẾT JULIEN GÁNH KHOẢN NỢ | **Cờ là gì?** Camille đã biết chính Julien đã trả các khoản nợ gia đình cô và chịu tiếng xấu thay. Đặt ở 1B hoặc 2B · đọc ở 4B và 5A · gợi ý khóa: "Cô chưa biết anh đã làm gì suốt năm năm qua." / "She doesn't know yet what he has done for five years." |
 | Cờ 2 · `mo_long` · ĐÃ MỞ LÒNG VỚI JULIEN | **Cờ là gì?** Camille đã chủ động nói với Julien điều mình biết hoặc nắm tay anh — cô cho anh thấy mình còn nhớ. Đặt ở 3A hoặc 4A · đọc ở 5A · gợi ý khóa: "Cô chưa nói với anh rằng mình cũng chưa quên." / "She hasn't told him she never forgot either." |
 | Kết cục | `END_TRO_VE_BEN_NHAU` (True, chọn 5A, cần cả 2 cờ) · `END_LOI_CHUA_NOI_HET` (Bittersweet, chọn 5B) · `END_CHIA_KHOA_TREN_BAN` (Bad, chọn 5C) |
@@ -174,13 +174,13 @@ Shot 3 (Cận mặt & thoại):
 → `S03`.
 
 ### S03 · TWIST BÍ MẬT ĐƯỢC GỠ BỎ — Hành lang đá & hiên nhà kính lúc chạng vạng (~40s)
-**Bối cảnh & neo không gian:** Hiên nhà kính lát đá nối ra lối đi nhỏ trong vườn, ghế gỗ đặt bên hiên, đèn lồng/đèn vách vàng ấm bật sáng khi trời sập tối. Julien đưa Camille ra hiên, mang theo một chiếc hộp gỗ cũ.
+**Bối cảnh & neo không gian:** Hiên nhà kính lát đá nối ra lối đi nhỏ trong vườn, ghế gỗ đặt bên hiên, đèn lồng/đèn vách vàng ấm bật sáng khi trời sập tối. Julien đưa Camille ra hiên, mang theo một chiếc hộp gỗ cũ đựng chìa khóa và hồ sơ.
 
 **Ánh sáng & màu sắc:** Ánh đèn vách vàng ấm hòa cùng sắc xanh tím chạng vạng, tạo không khí thân mật và sâu lắng khi sự thật được mở ra.
 
 **Shot & góc quay:**
 
-Shot 1 (Trung cảnh): Julien bước ra hiên cùng Camille, đặt chiếc chìa khóa cũ và hồ sơ chuyển nhượng hợp pháp đã đứng tên cô từ lâu lên bàn gỗ — anh đã mua lại khu đất từ phiên đấu giá năm xưa, rồi chuyển nhượng sang tên cô.
+Shot 1 (Trung cảnh): Julien bước ra hiên cùng Camille, mở hộp gỗ, đặt chiếc chìa khóa cũ và hồ sơ chuyển nhượng hợp pháp đã đứng tên cô từ lâu lên bàn gỗ — anh đã mua lại khu đất từ phiên đấu giá năm xưa, rồi chuyển nhượng sang tên cô.
 
 Shot 2 (Cận cảnh): Gương mặt Camille thoáng bàng hoàng khi nhận ra người "lạnh nhạt" năm xưa lại là người âm thầm giữ gìn toàn bộ kỷ niệm của cô.
 
@@ -261,7 +261,7 @@ Shot 3 (Cận mặt): Camille dừng lại giữa dốc, ngoái nhìn ánh đèn
 
 Shot 1 (Trung cảnh): Camille gõ cửa; ông Étienne mở, không hỏi, kéo ghế và rót cho cô một bát canh nóng.
 
-Shot 2 (Cận cảnh): Camille nhìn tấm ảnh nhà kính đổ nát trên tường — ngay bên cạnh là tấm ảnh nhà kính sáng đèn, mới phục dựng.
+Shot 2 (Cận cảnh): Camille nhìn tấm ảnh nhà kính đổ nát trên tường — ngay bên cạnh là tấm ảnh chính nhà kính ấy sáng đèn giữa đêm, các ô kính đã được vá lại.
 
 Shot 3 (Cận mặt & thoại):
 
@@ -270,13 +270,13 @@ Shot 3 (Cận mặt & thoại):
 → `S05`.
 
 ### S05 · Ánh sáng ban mai trên khu vườn — Hiên nhà kính, sáng hôm sau (~35s)
-**Bối cảnh & neo không gian:** Hiên nhà kính và lối đi lát đá trong ánh nắng ban mai; trên bàn gỗ gọn gàng có chiếc chìa khóa cũ, hồ sơ chuyển nhượng và hai tách cà phê/trà nóng; từ chân đồi vọng lên tiếng xe đầu ngày.
+**Bối cảnh & neo không gian:** Hiên nhà kính và lối đi lát đá trong ánh nắng ban mai; trên bàn gỗ gọn gàng có chiếc chìa khóa cũ, hồ sơ chuyển nhượng, bản vẽ phục dựng trải ra với góc dưới còn để trống và hai tách cà phê/trà nóng; từ chân đồi vọng lên tiếng xe đầu ngày.
 
 **Ánh sáng & màu sắc:** Ánh nắng sáng sớm vàng nhạt trong trẻo xóa tan mọi bóng tối của quá khứ.
 
 **Shot & góc quay:**
 
-Shot 1 (Toàn cảnh): Ánh nắng ban mai rọi xuống hiên nhà kính; Camille bước ra hiên, tới bên bàn gỗ.
+Shot 1 (Toàn cảnh): Ánh nắng ban mai rọi xuống hiên nhà kính; Camille bước ra hiên (đi 4C: từ chân dốc leo lên lại), tới bên bàn gỗ.
 
 Shot 2 (Cận cảnh): Chiếc chìa khóa cũ nằm cạnh hồ sơ chuyển nhượng, hơi nóng bốc lên từ hai tách.
 
@@ -311,7 +311,7 @@ Shot 2 (Trung cảnh): Julien đứng sau, đặt tay lên vai cô; cô nghiêng
 
 Shot 1 (Trung cảnh): Camille cầm chiếc chìa khóa cũ, bước ra cổng; Julien đứng bên cột cổng, không giữ cô lại.
 
-Shot 2 (Cận cảnh): Cô kẹp một mảnh giấy gấp nhỏ vào góc bản vẽ cuộn rồi đưa lại cho anh — trên đó là những lời cô chưa kịp nói.
+Shot 2 (Cận cảnh): Cô kẹp một mảnh giấy gấp nhỏ vào góc bản vẽ rồi đặt lại vào tay anh — trên đó là những lời cô chưa kịp nói.
 
 Shot 3 (Toàn cảnh): Chiếc xe lăn bánh xuống đồi; Julien đứng nhìn theo, mảnh giấy trong tay.
 
@@ -335,13 +335,13 @@ Shot 3 (Trung cảnh): Julien bước ra hiên, đứng trước chiếc bàn tr
 ### CÁC KẾT CỤC
 
 #### END_TRO_VE_BEN_NHAU · ENDING 1 – Trở Về Bên Nhau *(True)*
-Hiểu lầm năm xưa tan biến, cả hai cùng mở ra một khởi đầu mới ngay tại khu vườn cũ. Điều kiện: chọn 5A, cần cờ `biet_khoan_no` (đi 1B hoặc 2B) và cờ `mo_long` (đi 3A hoặc 4A). · Chơi lại: từ `S01` chọn 1B hoặc từ `S03` chọn 4A.
+Hiểu lầm năm xưa tan biến, cả hai cùng mở ra một khởi đầu mới ngay tại khu vườn cũ. Điều kiện: chọn 5A, cần cờ `biet_khoan_no` (đi 1B hoặc 2B) và cờ `mo_long` (đi 3A hoặc 4A). · Chơi lại: lấy `biet_khoan_no` (từ `S01` chọn 1B, hoặc 1A rồi 2B) và `mo_long` (3A hoặc 4A), rồi chọn 5A ở `S05`.
 
 #### END_LOI_CHUA_NOI_HET · ENDING 2 – Lời Chưa Nói Hết *(Bittersweet)*
 Những lời chưa kịp nói được trao đi trong một mảnh giấy gấp nhỏ, khi chuyến xe sáng lăn bánh xuống đồi; khu vườn vẫn đứng tên cô, và mùa xuân là hẹn ước chưa chắc chắn. Điều kiện: chọn 5B (mở với mọi tổ hợp cờ). · Chơi lại: từ `S05` chọn 5A (cần cả hai cờ).
 
 #### END_CHIA_KHOA_TREN_BAN · ENDING 3 – Chìa Khóa Trên Bàn *(Bad)*
-Camille rời đi mà không nói gì; chiếc chìa khóa nằm lại trên bàn gỗ, hiểu lầm cũ không được giải. Điều kiện: chọn 5C (mở với mọi tổ hợp cờ). · Chơi lại: từ `S05` chọn 5B hoặc 5A.
+Camille rời đi mà không nói gì; chiếc chìa khóa nằm lại trên bàn gỗ, những lời cần nói vẫn không thành lời, dù cô đã biết hay chưa biết sự thật. Điều kiện: chọn 5C (mở với mọi tổ hợp cờ). · Chơi lại: từ `S05` chọn 5B (hoặc 5A nếu đã đủ hai cờ).
 
 ---
 
@@ -361,3 +361,13 @@ Camille rời đi mà không nói gì; chiếc chìa khóa nằm lại trên bà
 **Kiểm tra tổ hợp cờ:** LỰA CHỌN 4 — chưa có `biet_khoan_no`: mở 4A, 4C (khóa 4B); đã có: mở cả 3. LỰA CHỌN 5 — mọi tổ hợp đều mở 5B, 5C; 5A chỉ mở khi có cả hai cờ.
 
 **Lựa chọn yếu nhất:** 3B (giữ im lặng chờ xem anh có tự nói) — chỉ khác 3A ở chỗ không đặt `mo_long`; khác biệt thật nằm ở LỰA CHỌN 4.
+
+**Sửa logic (vòng kiểm tra):**
+* `S03`: hộp gỗ cũ trước đây không có công dụng; nay chứa chìa khóa và hồ sơ (gài đạo cụ trước khi dùng).
+* `S05`: thêm bản vẽ phục dựng (góc còn trống) lên bàn, vì `S04_B`/`S06_A`/`S06_B` dùng bản vẽ mà đường 4A/4C chưa có; thêm lời nối "từ chân dốc leo lên lại" cho đường 4C.
+* `S04_C2`: bỏ "nhà kính mới phục dựng" (mâu thuẫn với S01, kế hoạch phục dựng mới được ký ở 5A); thay bằng ảnh nhà kính sáng đèn, kính đã vá.
+* `S06_B`: bỏ "bản vẽ cuộn" (bản vẽ đang trải trên bàn).
+* `END_CHIA_KHOA_TREN_BAN`: bỏ "hiểu lầm cũ không được giải" (sai khi người chơi đã đủ hai cờ rồi vẫn chọn 5C).
+* Gợi ý chơi lại của `END_TRO_VE_BEN_NHAU` (ghi đủ cả hai cờ) và `END_CHIA_KHOA_TREN_BAN` (5A khóa khi thiếu cờ).
+* Thẻ tập: `S04_C`/`S04_C2` là bối cảnh phụ (dốc + nhà ông Étienne), không thuộc B; ông Étienne còn xuất hiện ở `S04_C2`.
+* Đã rà mọi tổ hợp cờ ở LỰA CHỌN 4 và 5: đều còn ≥2 lựa chọn mở. Chưa sửa: 3B vẫn chỉ khác 3A ở cờ `mo_long` (đã ghi ở "Lựa chọn yếu nhất").

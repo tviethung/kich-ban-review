@@ -67,7 +67,7 @@ flowchart TD
 
 Shot 1 (6s · Toàn cảnh): Khoang tàu yên tĩnh khi chạy qua vùng đồi mờ sương; Lucas ngồi đối diện Mireille bên chiếc bàn nhỏ. Anton đặt tách trà xuống bàn, cúi chào rồi lui về hàng ghế sau cùng.
 
-Shot 2 (8s · Trung cảnh): Mireille đặt cuốn sổ bìa da lên bàn, giọng gấp gáp kể về âm mưu đứng sau Tập đoàn Halden.
+Shot 2 (8s · Trung cảnh): Mireille đặt cuốn sổ bìa da lên bàn, giọng gấp gáp kể về âm mưu đứng sau Tập đoàn Halden và nhắc có kẻ đang theo dõi cô trên tàu.
 
 Shot 3 (8s · Cận cảnh): Cuốn sổ bìa da đặt trên bàn nhỏ; ánh mắt Lucas quan sát từng chi tiết trên bìa sổ và tay người đối diện.
 
@@ -118,13 +118,13 @@ Shot 4 (6s · Cận mặt): Người đàn ông mũ xám nâng báo lên lại n
 
 **Shot & góc quay:**
 
-Shot 1 (7s · Trung cảnh): Lucas lật mở các trang sổ, nhận ra nhiều trang bị xé rời hoặc chỉ là bản ghi chép rời rạc, mốc thời gian nhảy từ tháng Ba sang tháng Mười một năm sau.
+Shot 1 (7s · Trung cảnh): Lucas lật mở các trang sổ, nhận ra nhiều trang bị cắt rời hoặc chỉ là bản ghi chép rời rạc, mốc thời gian nhảy từ tháng Ba sang tháng Mười một năm sau.
 
 Shot 2 (7s · Cận cảnh): Gương mặt Mireille thoáng bối rối khi bị Lucas chỉ thẳng điểm không khớp.
 
 Shot 3 (8s · Trung cảnh): Qua ô kính khoang tàu, Anton ở hàng ghế sau khẽ chuyển động, thu khay trà rồi đứng dậy.
 
-Shot 4 (10s · Cận mặt & thoại): **Lucas:** "Đây không phải bản gốc." — **Mireille:** "Vì bản gốc chưa bao giờ nằm trong tay tôi."
+Shot 4 (10s · Cận mặt & thoại): **Lucas:** "Đây không phải bản gốc." — **Mireille:** "Vì bản gốc chưa bao giờ nằm trong tay tôi." Cô đẩy cuốn sổ về phía anh.
 
 **[LỰA CHỌN 2: Đi tìm hay hỏi thẳng?]**
 * **2A** · Lập tức quay lại hàng ghế sau để tìm người giữ bản gốc → `S03_A`
@@ -137,18 +137,18 @@ Shot 4 (10s · Cận mặt & thoại): **Lucas:** "Đây không phải bản g�
 
 **Shot & góc quay:**
 
-Shot 1 (8s · Trung cảnh): Lucas đứng dậy, bước nhanh dọc lối đi; Mireille nhìn theo, không ngăn.
+Shot 1 (8s · Trung cảnh): Lucas cầm cuốn sổ đứng dậy, bước nhanh dọc lối đi; Mireille nhìn theo, không ngăn.
 
 Shot 2 (8s · Cận cảnh): Hàng ghế sau trống; trên ghế chỉ còn một chiếc khăn ăn gấp tư, dòng chữ bút chì: "Hành lang. Một mình."
 
-Shot 3 (8s · Trung cảnh): Lucas lướt ngang người đàn ông mũ xám — chỉ thấy vành mũ và tờ báo, không thấy mặt — rồi đẩy cửa khoang.
+Shot 3 (8s · Trung cảnh): Lucas lướt ngang người đàn ông mũ xám — chỉ thấy vành mũ và tờ báo, hắn không hề ngẩng lên — rồi đẩy cửa khoang.
 
 Shot 4 (6s · Cận cảnh): Cửa khoang khép lại sau lưng anh; ánh đèn ga nhỏ le lói xa xa.
 
 → `S04`.
 
 ### S03_B · Mồi nhử thú nhận — Vẫn tại khoang tàu, ~04:30 (~32s)
-**Bối cảnh & neo không gian:** Giữ nguyên bàn nhỏ giữa hai ghế, tách trà nguội, cuốn sổ đã khép lại.
+**Bối cảnh & neo không gian:** Giữ nguyên bàn nhỏ giữa hai ghế, tách trà nguội, cuốn sổ đã khép lại trong tay Lucas.
 
 **Ánh sáng & màu sắc:** Ánh đèn vách vàng mờ, hai gương mặt gần nhau trong quầng sáng nhỏ.
 
@@ -158,9 +158,9 @@ Shot 1 (8s · Cận mặt): Lucas hạ giọng hỏi ai nắm bản thật; Mire
 
 Shot 2 (8s · Cận mặt & thoại): **Mireille:** "Tôi chỉ là mồi. Họ trả tiền để tôi ngồi đây cho kẻ kia nhìn. Hắn tên Brandt, người của Halden, bám tôi từ ga đầu."
 
-Shot 3 (8s · Trung cảnh): **Mireille:** "Người pha trà cho anh. Anton. Anh ấy chờ anh ngoài hành lang." Cô cầm áo choàng đứng dậy.
+Shot 3 (8s · Trung cảnh): **Mireille:** "Người pha trà cho anh. Anton. Anh ấy chờ anh ngoài hành lang." Cô đứng dậy, khoác lại áo măng tô.
 
-Shot 4 (8s · Toàn cảnh): Mireille đi chậm sang toa ăn, cố tình để Brandt nhìn thấy; người đàn ông mũ xám gấp báo, đi theo cách cô một khoảng.
+Shot 4 (8s · Toàn cảnh): Mireille đi chậm sang toa ăn, cố tình để Brandt nhìn thấy, chiếc khăn choàng bỏ lại trên bàn; người đàn ông mũ xám gấp báo, đi theo cách cô một khoảng.
 
 → `S04`.
 
@@ -175,7 +175,7 @@ Shot 1 (7s · Trung cảnh): Lucas bước ra hành lang khoang tàu, đối di�
 
 Shot 2 (9s · Cận cảnh): Tập tài liệu/nhật ký gốc có chữ ký và dấu mốc đầy đủ được đưa ra trong tầm mắt Lucas.
 
-Shot 3 (8s · Toàn cảnh): Tàu bắt đầu giảm tốc khi tiến gần sân ga nhỏ giữa đồi sương.
+Shot 3 (8s · Toàn cảnh): Tàu chậm lại qua một khúc cua; xa xa giữa đồi sương le lói ánh đèn ga nhỏ.
 
 Shot 4 (10s · Cận mặt & thoại): **Anton:** "Cô ấy chỉ là người thu hút sự chú ý. Anh mới là người tôi cần gặp." — **Lucas:** "Tại sao là tôi?" — **Anton:** "Vì anh là người duy nhất hỏi cô ấy tại sao đi một mình." Lucas sững lại một nhịp rồi mỉm cười thận trọng.
 
@@ -196,12 +196,12 @@ Shot 2 (8s · Cận cảnh): Lucas rạch lớp lót áo khoác dạ, giấu t�
 
 Shot 3 (8s · Trung cảnh): **Anton:** "Tên cô ấy không được xuất hiện trên mặt báo." — **Lucas:** "Tôi hứa." Hai người bắt tay.
 
-Shot 4 (8s · Toàn cảnh): Tàu giảm tốc, ánh đèn ga hiện lên rõ; Anton liếc ra cửa kính: "Ngoài sân ga sẽ có người chờ."
+Shot 4 (8s · Toàn cảnh): Tàu rền chậm qua khúc cua, ánh đèn ga hiện lên xa xa; Anton liếc ra cửa kính: "Ngoài sân ga sẽ có người chờ."
 
 → `S05`.
 
 ### S05_B · Dò dấu mốc — Hành lang nối toa (~34s)
-**Bối cảnh & neo không gian:** Hành lang hẹp, đèn vàng nhạt trên trần; tờ giấy trang sổ gốc của Mireille nằm trong sổ tay Lucas.
+**Bối cảnh & neo không gian:** Hành lang hẹp, đèn vàng nhạt trên trần; cuốn sổ bìa da của Mireille còn trong tay Lucas.
 
 **Ánh sáng & màu sắc:** Vàng nhạt gắt trên giấy, bóng hai người đổ nghiêng.
 
@@ -213,7 +213,7 @@ Shot 2 (8s · Cận mặt): Lucas gật đầu chậm, nhưng gập tập tài l
 
 Shot 3 (9s · Trung cảnh & thoại): **Lucas:** "Tôi cần người thứ ba xác nhận chữ ký." — **Anton:** "Khi sương tan, tôi không còn ở đây." Anton nhét vào tay anh một tấm danh thiếp: "Quán Lantern, đường nhà ga, trước tám giờ."
 
-Shot 4 (8s · Toàn cảnh): Tàu giảm tốc hẳn; Anton cất tập tài liệu vào áo, bước nhanh về cuối hành lang.
+Shot 4 (8s · Toàn cảnh): Tàu vẫn lăn bánh giữa sương; Anton cất tập tài liệu vào áo, bước nhanh về cuối hành lang.
 
 → `S05`.
 
@@ -243,7 +243,7 @@ Shot 4 (7s · Toàn cảnh): Tàu ra khỏi hầm, đồi sương và mái ga nh
 
 Shot 1 (8s · Toàn cảnh): Tàu dừng hẳn bên sân ga nhỏ; Lucas bước xuống bậc thang. Nếu đã nhận bản gốc, tập tài liệu nằm ép trong lớp lót áo anh.
 
-Shot 2 (8s · Trung cảnh): Anton đứng gần mái che sân ga, thần thái bình thản; chỉ cần một cái gật đầu, ông biến vào sương.
+Shot 2 (8s · Trung cảnh): Anton đứng gần mái che sân ga, thần thái bình thản; chỉ cần một cái gật đầu, ông lùi vào bóng mái che, chờ.
 
 Shot 3 (8s · Cận cảnh): Brandt chặn Mireille ở chân bậc thang, bàn tay đặt lên khuỷu tay cô; Mireille không dám nhìn Lucas.
 
@@ -343,3 +343,12 @@ Không ai đứng ra làm chứng cho nguồn gốc cuốn sổ: Mireille bị �
 **Thời lượng ước tính** (cảnh ~28–34s, kết cục ~18–22s): ngắn nhất ~285s (1A, 2A, 3A, 4A: 9 cảnh + kết) · trung vị ~300s · dài nhất ~305s. Mỗi đường 9 cảnh + 1 kết, 4 lựa chọn; tổng toàn kịch bản 14 cảnh + 3 kết = 17.
 
 **Lựa chọn yếu nhất:** LỰA CHỌN 4A (rời ga để Mireille lại) — kết thẳng vào Bad, ít hấp dẫn hơn 4B/4C.
+
+**Sửa logic (vòng kiểm tra)**
+* `S01`: Mireille nhắc có kẻ theo dõi (trước đó `S02_B` cho Lucas nói "cô nói có người theo dõi" mà chưa ai nói).
+* `S02`/`S03_A`/`S03_B`/`S05_B`: cuốn sổ giả được Mireille đẩy sang cho Lucas, nên ở `S05_B` anh có sổ để so mép trang cắt (trước đó "tờ giấy trang sổ gốc" không có nguồn); `S02` đổi "xé rời" → "cắt rời" cho khớp `S02_A`.
+* `S03_A`: bỏ "không thấy mặt" (sai với đường 1B+2A, Lucas đã thấy sẹo) → "hắn không hề ngẩng lên".
+* `S03_B`: "áo choàng" → áo măng tô, và Mireille bỏ lại khăn choàng trên bàn (khớp `S05`).
+* Mốc tàu: `S04`, `S05_A`, `S05_B` không còn cho tàu "giảm tốc hẳn" lúc 04:50 rồi lại lao vào đường hầm 05:30 → chỉ chậm qua khúc cua, đèn ga xa xa.
+* `S06` shot 2: Anton không "biến vào sương" trước lựa chọn (4A còn cần anh dẫn lối sau) → lùi vào bóng mái che, chờ.
+* Chưa sửa: Lucas ở đường 1A+2A không biết Brandt là kẻ theo dõi cho tới `S06` (đúng ý đồ: 4C bị khóa); mẩu vé "ga nhỏ" ở `S05` chỉ là chi tiết không gắn nhánh.

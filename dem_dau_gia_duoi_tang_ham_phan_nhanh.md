@@ -7,7 +7,7 @@
 | Thị trường | TP. Hồ Chí Minh (đề xuất; bản gốc chưa ghi) · tiền VND · tên nhân vật Việt (Hoài Nam, Gia Huy, Minh Châu) |
 | Thể loại · cơ chế | Bí ẩn / Tội phạm kịch tính – Ván bài giấu mặt – Twist người thắng cuộc · Hoài Nam đấu giá để dụ đối thủ mang chiếc hộp về cho kẻ đứng sau; cái giá của lựa chọn là giữ được tín hiệu định vị và lời khai hay để đối thủ kịp cắt đuôi |
 | Chế độ trạng thái | `free` (2 cờ) |
-| Bối cảnh chính | A: Phòng đấu giá tầng hầm, đêm kín cửa (S01, S02) · B: Hành lang & khu bàn giao tầng hầm (S03, S05) · C: Cầu thang dẫn lên mặt đất và sảnh phía trên (S06, S06) |
+| Bối cảnh chính | A: Phòng đấu giá tầng hầm, đêm kín cửa (S01, S02) · B: Hành lang & khu bàn giao tầng hầm (S03, S04, S05) · C: Cầu thang dẫn lên mặt đất và sảnh phía trên (S06, S07) |
 | Nhân vật | `hoai_nam` Hoài Nam (người thách đấu; vest tối màu cắt may gọn, khuy măng sét bạc là máy thu tín hiệu, lạnh lùng quyết đoán) · `gia_huy` Gia Huy (đối thủ; vest sáng/bóng bẩy, tai nghe trong suốt, tự tin hiếu thắng) · `minh_chau` Minh Châu (người điều phối; vest/đầm tối màu sắc sảo, điềm đạm, luôn đứng cạnh chiếc cặp hồ sơ đen có khóa số) |
 | Cờ | `bat_duoc_song=true` · **ĐÃ BẮT ĐƯỢC SÓNG ĐỊNH VỊ**: khuy măng sét của Hoài Nam đã khóa vào tín hiệu của chiếc hộp — đặt ở 1B, 2B hoặc 3A, đọc ở 5A — gợi ý khóa: "Máy thu chưa khóa được sóng của hộp" / "The receiver has not locked onto the box" <br> `gia_huy_lo_chu=true` · **GIA HUY ĐÃ LỘ CHỦ**: cuộc gọi của Gia Huy với kẻ đứng sau đã bị ghi lại qua đường truyền của phiên — đặt ở 1A, 2A hoặc 4A, đọc ở 5A — gợi ý khóa: "Chưa có lời của Gia Huy làm bằng chứng" / "Gia Huy's call has not been recorded" |
 | Cờ là gì? | ĐÃ BẮT ĐƯỢC SÓNG ĐỊNH VỊ = Hoài Nam biết chiếc hộp đang chỉ đường tới đâu. GIA HUY ĐÃ LỘ CHỦ = có bản ghi cuộc gọi chứng minh Gia Huy làm việc cho kẻ đứng sau. Dứt điểm cả ván cần cả hai: một địa chỉ và một lời khai |
@@ -96,13 +96,15 @@ Tại một phiên đấu giá kín dưới tầng hầm dành cho giới quyề
 
 **Shot 2 (6s · Cận cảnh):** Khi con số vượt mức, Gia Huy đưa tay lên tai nghe và thì thầm xin thêm vốn; đường truyền của phiên ghi lại từng chữ, Minh Châu ngón tay khẽ gõ lên bục điều khiển.
 
-**Shot 3 (6s · Trung cảnh):** Hoài Nam giữ vẻ mặt không đổi, ánh nhìn chuyển từ chiếc hộp sang Minh Châu một nhịp ngắn.
+**Shot 3 (6s · Trung cảnh):** Hoài Nam đặt bảng số xuống bàn, thôi nâng giá; vẻ mặt không đổi, ánh nhìn chuyển từ chiếc hộp sang Minh Châu một nhịp ngắn.
 
 **Shot 4 (16s · Cận mặt & thoại):**
 
 **GIA HUY:** "Cậu chùn bước rồi sao, Hoài Nam?"
 
 **HOÀI NAM:** "Có những cái bẫy, để người khác trả tiền mua lấy thì thú vị hơn."
+
+→ LỰA CHỌN 2.
 
 ### S02_B · Nhịp gõ bí mật — Hoài Nam dừng nâng giá (≈35s)
 
@@ -141,9 +143,9 @@ Tại một phiên đấu giá kín dưới tầng hầm dành cho giới quyề
 
 **Shot & góc quay:**
 
-**Shot 1 (7s · Trung cảnh):** Gia Huy ôm chiếc hộp thắng đấu giá bước ra hành lang với vẻ đắc thắng; Minh Châu bước tới trao biên nhận.
+**Shot 1 (7s · Trung cảnh):** Gia Huy chốt giá cuối, thì thầm vào tai nghe "Tôi chốt rồi" — đèn xanh trên bục điều khiển của Minh Châu nháy, đường truyền của phiên ghi lại lời hắn. Gia Huy ôm chiếc hộp thắng đấu giá bước ra hành lang với vẻ đắc thắng; Minh Châu xách chiếc cặp đen đi theo, trao biên nhận.
 
-**Shot 2 (9s · Cận cảnh):** Gia Huy tự tay mở nắp: bên trong không phải hồ sơ gốc mà là thiết bị phát tín hiệu định vị đang nháy sáng đỏ, khiến Gia Huy sững sờ.
+**Shot 2 (9s · Cận cảnh):** Gia Huy đặt hộp lên bàn kiểm soát, tự tay mở nắp: bên trong không phải hồ sơ gốc mà là thiết bị phát tín hiệu định vị đang nháy sáng đỏ, khiến Gia Huy sững sờ.
 
 **Shot 3 (7s · Toàn cảnh):** Hoài Nam đứng ở đầu hành lang với phong thái ung dung, trong khi lối ra phía sau Gia Huy bị khóa lại.
 
@@ -166,7 +168,7 @@ Tại một phiên đấu giá kín dưới tầng hầm dành cho giới quyề
 
 **Shot & góc quay:**
 
-**Shot 1 (7s · Trung cảnh):** Hoài Nam đòi kiểm tra chiếc hộp; Minh Châu gật đầu theo luật phiên và đặt hộp lên bàn kiểm soát; Gia Huy đứng cạnh, bực bội.
+**Shot 1 (7s · Trung cảnh):** Phiên chốt giá, Gia Huy thắng; ra tới hành lang, Hoài Nam đòi kiểm tra chiếc hộp. Minh Châu (xách chiếc cặp đen) gật đầu theo luật phiên và đặt hộp lên bàn kiểm soát; Gia Huy đứng cạnh, bực bội.
 
 **Shot 2 (9s · Cận cảnh):** Nắp hộp mở: không phải hồ sơ gốc mà là thiết bị phát tín hiệu định vị nháy sáng đỏ; khuy măng sét của Hoài Nam rung đồng nhịp, Gia Huy sững sờ.
 
@@ -289,7 +291,7 @@ Tại một phiên đấu giá kín dưới tầng hầm dành cho giới quyề
 
 **Shot & góc quay:**
 
-**Shot 1 (7s · Toàn cảnh):** Ba người đi tới chân cầu thang; cửa thoát tầng hầm mở ra ánh sáng rõ nét phía trên.
+**Shot 1 (7s · Toàn cảnh):** Minh Châu nhập mã mở khóa cánh cửa thoát đã khóa từ đầu phiên; ba người đi qua, tới chân cầu thang, ánh sáng rõ nét phía trên.
 
 **Shot 2 (7s · Cận cảnh):** Máy tính bảng của Minh Châu: chấm đỏ của chiếc hộp ở chân cầu thang, góc màn hình ghi "KẾT NỐI: 2" và một chấm đỏ thứ hai nhấp nháy xa tận bến cảng.
 
@@ -315,9 +317,9 @@ Tại một phiên đấu giá kín dưới tầng hầm dành cho giới quyề
 
 **Shot & góc quay:**
 
-**Shot 1 (7s · Toàn cảnh):** Cửa thoát tầng hầm mở ra ánh sáng rõ nét; Hoài Nam bước lên phía trên, để lại Gia Huy đứng sững trong hành lang tối.
+**Shot 1 (7s · Toàn cảnh):** Cửa thoát tầng hầm mở ra ánh sáng rõ nét; Hoài Nam bước lên phía trên, để lại Gia Huy đứng sững dưới chân cầu thang.
 
-**Shot 2 (6s · Trung cảnh):** Minh Châu khép lại hồ sơ phiên đấu giá, thần thái bình thản và dứt khoát; địa chỉ của chấm đỏ thứ hai khớp với bản gốc.
+**Shot 2 (6s · Trung cảnh):** Minh Châu khép lại hồ sơ phiên đấu giá, thần thái bình thản và dứt khoát; địa chỉ của chấm đỏ thứ hai và giọng Gia Huy trong bản ghi khớp với cái tên bị gạch đầu danh sách trong bản gốc.
 
 **Shot 3 (6s · Cận cảnh):** Ánh mắt sắc bén của Hoài Nam khép lại cuộc đấu trí ngầm.
 
@@ -325,7 +327,7 @@ Tại một phiên đấu giá kín dưới tầng hầm dành cho giới quyề
 
 **HOÀI NAM:** "Anh mua đắt nhất đêm nay, Huy. Giá là cái tên của chính ông chủ anh."
 
-**MINH CHÂU:** "Phan Đình Thạnh, biệt thự bến cảng. Bản gốc, tín hiệu và lời anh ta khớp từng chữ."
+**MINH CHÂU:** "Phan Đình Thạnh, biệt thự bến cảng. Tín hiệu, bản ghi và bản gốc khớp từng chữ."
 
 ### S07_B · Cầu thang lên mặt đất — CÒN BÀI MỚI (≈30s)
 
@@ -347,7 +349,7 @@ Tại một phiên đấu giá kín dưới tầng hầm dành cho giới quyề
 
 ### S07_C · Chân cầu thang — ĐỔI HỘP MẤT DẤU (≈30s)
 
-**Bối cảnh & neo không gian:** Chân cầu thang, bàn kiểm soát, chiếc hộp trong tay Gia Huy; cửa thoát phía trên vẫn đóng.
+**Bối cảnh & neo không gian:** Chân cầu thang, bàn kiểm soát, chiếc hộp trong tay Gia Huy; ánh sáng từ lối lên phía trên hắt xuống.
 
 **Ánh sáng & màu sắc:** Ánh sáng trắng ấm lạnh dần khi tín hiệu tắt.
 
@@ -367,7 +369,7 @@ Tại một phiên đấu giá kín dưới tầng hầm dành cho giới quyề
 
 #### END_KE_XOAY_VAN_BAI · ENDING 1 – Kẻ Xoay Ván Bài *(True)*
 
-*Cách đạt:* `S06` → chọn 5A, cần cờ ĐÃ BẮT ĐƯỢC SÓNG (đi 1B, 2B hoặc 3A) và cờ GIA HUY ĐÃ LỘ CHỦ (đi 1A, 2A hoặc 4A) → `S07_A`. Hoài Nam và Minh Châu lật ngược hoàn toàn ván đấu giá, biến kẻ mua đắt thành kẻ lộ diện. *Gợi ý chơi lại:* từ `S03_A`/`S03_B`, nhặt lá cờ còn thiếu (3A hoặc 4A).
+*Cách đạt:* `S06` → chọn 5A, cần cờ ĐÃ BẮT ĐƯỢC SÓNG (đi 1B, 2B hoặc 3A) và cờ GIA HUY ĐÃ LỘ CHỦ (đi 1A, 2A hoặc 4A) → `S07_A`. Hoài Nam và Minh Châu lật ngược hoàn toàn ván đấu giá, biến kẻ mua đắt thành kẻ lộ diện. *Gợi ý chơi lại:* nhặt lá cờ còn thiếu ở các lựa chọn 1–4 (cờ sóng: 1B/2B/3A; cờ lời khai: 1A/2A/4A).
 
 **Lời dẫn (VO / Dòng kết):** "Kẻ đứng sau tưởng mình mua được sự im lặng. Hóa ra hắn đã trả tiền để chỉ đường cho chính mình."
 
@@ -399,6 +401,14 @@ Tại một phiên đấu giá kín dưới tầng hầm dành cho giới quyề
 * Bỏ "Prompt AI" của bản gốc.
 
 **Thời lượng ước tính theo đường:** mọi đường đi qua 7 cảnh: S01 35 + S02 35 + S03 40 + S04 35 + S05 35 + S06 35 = 215s, cộng cảnh kết (5A 35s, 5B 30s, 5C 30s); ngắn nhất ≈ 245s (5B/5C), trung vị ≈ 245s, dài nhất ≈ 250s (5A) — trong khoảng 180–480s. Tổng sản xuất: 14 cảnh + 3 kết = 17.
+
+**Sửa logic (vòng kiểm tra):**
+* Thẻ tập: sửa nhãn bối cảnh (B gồm S03–S05, C gồm S06–S07; trước ghi nhầm "S06, S06").
+* `S03_A`: cờ `gia_huy_lo_chu` đặt ở 2A trước đó không có cảnh nào cho thấy cuộc gọi bị ghi → thêm Gia Huy báo "Tôi chốt rồi" qua đường truyền phiên, đèn xanh ghi âm; đưa chiếc cặp đen và bàn kiểm soát vào hành lang (`S03_A`, `S03_B`) vì `S04_*`/`S05` dùng tới.
+* `S02_A`: Gia Huy nói "Cậu chùn bước" trong khi Hoài Nam đang nâng giá liên tục → thêm Hoài Nam đặt bảng xuống ở Shot 3. `S03_B`: ghi rõ Gia Huy đã thắng phiên (2B không phải lượt trả giá).
+* `S06`: cửa thoát khóa ở `S05` nhưng mở sẵn ở `S06` → Minh Châu nhập mã mở khóa. `S07_A`: Gia Huy "trong hành lang tối" → dưới chân cầu thang; `S07_C`: "cửa phía trên vẫn đóng" mâu thuẫn `S06` → ánh sáng từ lối lên.
+* `S07_A` vs `S07_B`: S07_B nói tên đầu bản gốc đã bị gạch, S07_A nói bản gốc "khớp" → S07_A nay khớp với dấu gạch (địa chỉ + bản ghi suy ra tên).
+* `S02_A`: thêm "→ LỰA CHỌN 2" (khối lựa chọn nằm ở cuối `S02_B`). Gợi ý chơi lại của kết True sửa theo mã cờ thật.
 
 **Điểm lệch:** 5B và 5C mở với mọi tổ hợp cờ (chỉ 5A đọc cờ); tổ hợp "không có cờ nào" không thể đạt `S06`. Hoài Nam đã đồng minh với Minh Châu từ trước phiên, nên lựa chọn là cách chơi chứ không phải việc tin ai.
 

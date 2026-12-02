@@ -126,7 +126,7 @@ Shot 2 (Cận cảnh): Ngón tay Éléonore dừng lại ở tên người cha v
 
 Shot 3 (Trung cảnh): Laurent cúi xuống nhìn tờ giấy, ánh mắt ấm áp dần chuyển sang sự ngỡ ngàng rồi dằn vặt khó tin.
 
-Shot 4 (Cận mặt & thoại): **Éléonore** (giọng chùng xuống, hoài nghi): "Tên người đàn ông này... tại sao lại xuất hiện trong cả hai câu chuyện của chúng ta?"
+Shot 4 (Cận mặt & thoại): **Éléonore** (giọng chùng xuống, hoài nghi): "Tên người đàn ông này... là tên cha em. Tại sao nó lại nằm trong hộp của mẹ anh?"
 
 **Laurent:** "Đừng đọc tiếp nữa, Éléonore... anh có cảm giác điều này sẽ làm tổn thương em."
 
@@ -142,7 +142,7 @@ Shot 4 (Cận mặt & thoại): **Éléonore** (giọng chùng xuống, hoài ng
 
 **Ánh sáng & màu sắc:** Ánh bình minh xanh nhạt hòa sắc đèn hành lang vàng ấm; tờ thư trắng nổi lên giữa nền tối.
 
-Shot 1 (Trung cảnh): Éléonore bóc lớp sáp đỏ giữa đêm, rồi bước ra hành lang kính với lá thư trên tay; Laurent bước theo sau, không dám ngăn.
+Shot 1 (Trung cảnh): Éléonore bóc lớp sáp đỏ khi đêm gần tàn, rồi bước ra hành lang kính với lá thư trên tay; Laurent bước theo sau, không dám ngăn.
 
 Shot 2 (Cận cảnh): Ánh mắt cô lướt qua từng dòng chữ nghiêng của mẹ Laurent, dừng lại khi tới trang cuối. **Lời thư của mẹ Laurent (VO):** "Con trai, cha con là Henri, chủ ngôi nhà bên hồ. Ông có một cô con gái, tên Éléonore. Ông xin mẹ im lặng để hai gia đình sống yên — nhưng nếu một ngày hai con gặp nhau, hãy nói với con bé: ông thương cả hai đứa."
 
@@ -232,7 +232,7 @@ Shot 3 (Cận cảnh): Laurent từ từ gỡ từng ngón tay, ánh mắt khôn
 
 Shot 1 (Trung cảnh & thoại): Éléonore lùi một bước, giữ khoảng cách. **Éléonore:** "Kể em nghe thêm về cha — người đàn ông mà chúng ta cùng gọi là cha."
 
-Shot 2 (Cận cảnh): Laurent cầm bức ảnh cũ trong hộp, ngón cái lướt lên khuôn mặt cô bé. **Laurent:** "Anh đã nhìn tấm ảnh này cả chục năm, tự hỏi cô bé ấy là ai. Anh chưa bao giờ biết đó là em."
+Shot 2 (Cận cảnh): Laurent cầm bức ảnh cũ trong hộp, ngón cái lướt lên khuôn mặt cô bé. **Laurent:** "Mẹ anh nhắc về tấm ảnh này cả chục năm nay, và anh luôn tự hỏi cô bé ấy là ai. Anh chưa bao giờ biết đó là em."
 
 Shot 3 (Cận mặt): Éléonore nhìn bức ảnh, nước mắt chực rơi — lần đầu tiên cô thấy khuôn mặt cha mình hiện lên trong chính câu chuyện của Laurent.
 
@@ -251,7 +251,7 @@ Shot 3 (Cận mặt): Éléonore nhìn bức ảnh, nước mắt chực rơi �
 
 **Ánh sáng & màu sắc:** Ánh sáng sáng sớm xanh nhạt hòa sắc vàng nhạt nhòa, mang sắc thái trầm buồn, day dứt.
 
-Shot 1 (Toàn cảnh): Ánh sáng đầu ngày rọi xuống bờ hồ; không gian tĩnh lặng đến se lòng khi hai người đứng ở hai khoảng cách xa nhau.
+Shot 1 (Toàn cảnh): Hai người bước ra bến hồ. Ánh sáng đầu ngày rọi xuống bờ hồ; không gian tĩnh lặng đến se lòng khi hai người đứng ở hai khoảng cách xa nhau.
 
 Shot 2 (Trung cảnh): Éléonore cúi nhẹ đầu, bàn tay siết hờ mép áo khoác để kìm nén nỗi xót xa.
 
@@ -267,7 +267,7 @@ Shot 3 (Cận cảnh): Ánh mắt đượm buồn nhưng sâu thẳm của Élé
 
 **Ánh sáng & màu sắc:** Ánh sáng sáng sớm xanh nhạt, sương mỏng phủ mặt hồ.
 
-Shot 1 (Toàn cảnh): Ánh sáng đầu ngày rọi xuống bờ hồ; Éléonore kéo chiếc vali đã xếp sẵn, bước dọc theo lan can đá.
+Shot 1 (Toàn cảnh): Hai người bước ra bến hồ. Ánh sáng đầu ngày rọi xuống bờ hồ; Éléonore kéo chiếc vali đã xếp sẵn, bước dọc theo lan can đá.
 
 Shot 2 (Trung cảnh): Laurent đứng lặng nhìn theo bóng dáng cô xa dần bên bờ hồ, bàn tay đưa lên rồi buông xuống.
 
@@ -283,11 +283,11 @@ Shot 3 (Cận cảnh): Ánh mắt anh đượm sự day dứt sâu sắc — yê
 
 **Ánh sáng & màu sắc:** Ánh sáng sáng sớm xanh nhạt xuyên sương, vàng nhạt viền lên hai bóng người đứng cạnh nhau — lần đầu tiên không còn khoảng cách vô hình.
 
-Shot 1 (Toàn cảnh): Ánh sáng đầu ngày rọi xuống bờ hồ; Éléonore tiến lại đứng cạnh Laurent bên lan can đá, vẫn giữ một sải tay.
+Shot 1 (Toàn cảnh): Hai người bước ra bến hồ. Ánh sáng đầu ngày rọi xuống bờ hồ; Éléonore tiến lại đứng cạnh Laurent bên lan can đá, vẫn giữ một sải tay.
 
 Shot 2 (Cận cảnh): Lá thư của mẹ Laurent trong tay cô, dòng cuối: "ông thương cả hai đứa." Cô đưa nó cho anh đọc.
 
-Shot 3 (Cận mặt & thoại): **Éléonore:** "Lời hứa đêm qua em vẫn giữ, Laurent. Chỉ là từ nay em sẽ không gọi tên nó nữa." — **Laurent:** "Gọi bằng gì cũng được... miễn là em không bước đi một mình."
+Shot 3 (Cận mặt & thoại): **Éléonore:** "Em đã nghe chuyện cha anh bỏ đi — em sẽ không như ông ấy. Lời hứa đêm qua em vẫn giữ, Laurent. Chỉ là từ nay em sẽ không gọi tên nó nữa." — **Laurent:** "Gọi bằng gì cũng được... miễn là em không bước đi một mình."
 
 → `S09`
 
@@ -299,7 +299,7 @@ Shot 3 (Cận mặt & thoại): **Éléonore:** "Lời hứa đêm qua em vẫn 
 
 **Ánh sáng & màu sắc:** Nắng đầu ngày vàng nhạt xuyên sương, ấm hơn hẳn đêm qua; tông nâu gỗ – xanh hồ – vàng dịu.
 
-Shot 1 (Trung cảnh): Éléonore khóa cánh cửa chính của biệt thự, trao chiếc chìa khóa cho Laurent giữ. Hai người xách vali, đứng cạnh nhau — vẫn cách một sải tay, nhưng không còn né tránh ánh mắt nhau.
+Shot 1 (Trung cảnh): Hai người từ bến hồ quay vào biệt thự lấy vali. Éléonore khóa cánh cửa chính, trao chiếc chìa khóa cho Laurent giữ; Laurent kẹp chiếc hộp gỗ đã trống dưới tay. Hai người xách vali, đứng cạnh nhau — vẫn cách một sải tay, nhưng không còn né tránh ánh mắt nhau.
 
 Shot 2 (Cận mặt & thoại): **Éléonore:** "Em chưa biết gọi nó là gì. Nhưng em sẽ không để anh một mình." — **Laurent:** "Vậy mình giữ nó lại. Bằng cái tên nào em chọn."
 
@@ -329,7 +329,7 @@ Shot 3 (Toàn cảnh): Hai bóng người cùng bước ra con đường dọc h
 
 **Cách đạt:** đi 1B (nghe ký ức gia đình Laurent) + 2A (đọc hết lá thư) rồi chọn 4C, qua S08_C và S09. **Chơi lại:** từ LỰA CHỌN 1, chọn 1B, rồi 2A.
 
-Hai người rời biệt thự khi mặt trời lên; lời nhắn cuối của người cha trong lá thư cho họ một cách để ở lại với nhau — không phải như người yêu, mà là anh em. Chiếc hộp gỗ, đã trống, được Laurent giữ dưới tay như một thứ nhẹ nhõm.
+Hai người rời biệt thự khi mặt trời lên; lời nhắn cuối của người cha trong lá thư ("ông thương cả hai đứa") cho họ một cách để ở lại với nhau — không phải như người yêu, mà là anh em. Chiếc hộp gỗ, đã trống, được Laurent giữ dưới tay như một thứ nhẹ nhõm.
 
 **Lời dẫn (VO / Dòng kết):** "Có những lời hứa không thể cất thành tên — nhưng vẫn có thể giữ cả một đời."
 
@@ -347,6 +347,12 @@ Hai người rời biệt thự khi mặt trời lên; lời nhắn cuối của
 * Làm rõ vì sao Éléonore chưa biết trước: ở nhánh 1A cô chỉ thấy tên cha mình trên tờ gia phả; ở nhánh 1B cô nghe tên Henri từ Laurent nhưng cho là trùng tên.
 * Tên "KB 52" ở hai kết gốc bỏ đi (bản gốc không giải thích). Bỏ khối "Prompt AI" và số giây từng shot.
 * Thị trường: bản gốc chỉ ghi "châu Âu"; thẻ nay ghi vùng hồ miền Đông nước Pháp, tiền EUR (đề xuất).
+
+**Sửa logic (vòng kiểm tra):**
+* `S03`: câu của Éléonore nhắc "cả hai câu chuyện của chúng ta" sai ở nhánh 1A (Laurent chưa kể gì về cha) → đổi thành câu trung tính (tên cha em nằm trong hộp của mẹ anh).
+* `S07_B`: Laurent "đã nhìn tấm ảnh cả chục năm" mâu thuẫn S01/S03 (hộp mới mở đêm nay) → "mẹ nhắc về tấm ảnh cả chục năm".
+* `S08_C`: cờ `nghe_ky_uc` chưa được dùng trong nội dung kết True → Éléonore nhắc chuyện cha Laurent bỏ đi (nghe ở S02_B). `S09`: thêm đoạn nối từ bến hồ về biệt thự và chiếc hộp gỗ trống (kết True nhắc hộp mà cảnh chưa có); kết True nay trích lời cha trong thư làm điểm tựa.
+* `S08_A`/`S08_B`/`S08_C`: thêm "bước ra bến hồ" nối từ hành lang kính. `S04_A`: "giữa đêm" mâu thuẫn bối cảnh bình minh → "khi đêm gần tàn".
 
 **Thời lượng ước tính (cảnh ~30–40s, kết ~28s):** ngắn nhất ≈ 310s (đường 4A/4B: S01 40 + S02 34 + S03 36 + S04 38 + S05 36 + S06 30 + S07 34 + S08 34 + kết 28) · trung vị ≈ 310s · dài nhất ≈ 340s (đường True, thêm S09 30). Mỗi đường có 4 lựa chọn.
 

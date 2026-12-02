@@ -10,7 +10,7 @@
 | Bối cảnh chính | A: Phòng học cổ kính lúc nửa đêm / bục giảng (S01, S02_A, S02_A1, S02_A2, S02_B, S02_B2, S03) · B: Hành lang kính vòm lúc rạng sáng (S04_A, S04_B, S04_C, S05, S06_A, S06_B) · C: Hành lang đá, ánh sáng đầu ngày (S05_C, S07) |
 | Nhân vật | `lea` Léa (học sinh, đồng phục tối màu, áo sơ mi trắng, nơ mảnh) · `cassian` Giáo sư Cassian (áo sơ mi đen cài kín, ghi-lê đen, vết nứt đen như băng trên cổ tay trái) · các học sinh cùng lớp (nền, không thoại) |
 | Cờ | `lea_chan_that=true` (**LÉA CHÂN THẬT**): đặt ở 1B hoặc 2A; đọc ở 4A và ô Kiểm tra cuối truyện — gợi ý khóa: "Em vẫn còn đang diễn, chưa dám nói thật" / "You are still performing, not yet speaking honestly" · `biet_nuong_tay=true` (**BIẾT ANH NƯƠNG TAY**): đặt ở 2B, 3A hoặc 4B; đọc ở ô Kiểm tra cuối truyện |
-| Cờ là gì? | **LÉA CHÂN THẬT** = Léa đã bỏ vai "quyến rũ để sống" và nói điều thật lòng với Cassian. **BIẾT ANH NƯƠNG TAY** = Léa đã nhìn ra (hoặc hỏi ra) rằng Cassian cố tình kéo dài từng lượt cho cô và phải trả giá bằng vết nứt đen trên tay. Có cả hai thì nụ hôn thứ hai mới khép được lời nguyền |
+| Cờ là gì? | **LÉA CHÂN THẬT** = Léa đã bỏ vai "quyến rũ để sống" và nói điều thật lòng với Cassian. **BIẾT ANH NƯƠNG TAY** = Léa đã nhìn ra (hoặc hỏi ra) rằng Cassian cố tình kéo dài từng lượt cho cô và phải trả giá bằng vết nứt đen trên tay. Có cả hai thì nụ hôn thứ hai mới khép được lời nguyền; chỉ nghe Cassian tự thú ở `S04_A` mà chưa từng tự nhìn ra hay hỏi ra thì chưa tính là BIẾT ANH NƯƠNG TAY |
 | Kết cục | `END_NU_HON_GIAI_NGUYEN` (True, đủ 2 cờ + 5A) · `END_KHONG_CON_SO_HAI` (Bittersweet, các trường hợp còn lại sau nụ hôn đầu) · `END_HET_GIO` (Bad, chọn 4C) |
 
 ### Sơ đồ phân nhánh
@@ -58,7 +58,7 @@ flowchart TD
 **Twist cốt lõi:** Cassian không hề muốn giết học sinh — anh bị lời nguyền trói buộc, mỗi lần nương tay là vết nứt đen trên tay anh lại lan thêm. Lời nguyền chỉ rạn khi có người dám tự nguyện chạm vào trái tim băng giá bằng cảm xúc thật; và anh đã âm thầm giữ đường sống cho Léa ngay từ đầu.
 
 ### S01 · Phòng học cổ kính lúc nửa đêm — Nỗi sợ và sự ép buộc (40s)
-**Bối cảnh & neo không gian:** Phòng học đá cổ kiểu châu Âu với dãy bàn ghế gỗ sẫm, bảng đen viết ký hiệu kỳ dị, chiếc đồng hồ cổ phát sáng dịu trên bục giảng (chuông cuối đêm sắp điểm) và ô cửa kính vòm nhìn ra màn sương đêm. Trên dãy bàn có vài chiếc ghế trống của những học sinh đã bị gạch tên.
+**Bối cảnh & neo không gian:** Phòng học đá cổ kiểu châu Âu với dãy bàn ghế gỗ sẫm, bảng đen viết ký hiệu kỳ dị, chiếc đồng hồ cổ phát sáng dịu trên bục giảng (chuông cuối đêm sắp điểm), cuốn sổ điểm dày của Cassian đặt trên bàn giáo sư và ô cửa kính vòm nhìn ra màn sương đêm. Trên dãy bàn có vài chiếc ghế trống của những học sinh đã bị gạch tên.
 
 **Ánh sáng & màu sắc:** Ánh đèn bàn/đèn treo vàng trầm hòa với sắc xanh xám lạnh lẽo từ ô cửa kính sương mù; tông đen đồng phục – xanh sương – vàng hổ phách.
 
@@ -123,11 +123,11 @@ flowchart TD
 
 **Shot & góc quay:**
 
-**Shot 1 (9s · Cận cảnh):** Léa chỉ vào cổ tay anh: "Tay thầy... nó lan thêm mỗi lần chuông điểm."
+**Shot 1 (9s · Cận cảnh):** Léa chỉ vào cổ tay anh: "Tay giáo sư... nó lan thêm mỗi lần chuông điểm."
 
 **Shot 2 (11s · Cận mặt):** Cassian sững người, rồi khép sổ điểm thật mạnh; căn phòng im phăng phắc, các học sinh khác cúi gằm mặt.
 
-**Shot 3 (10s · Cận mặt & thoại):** **Giáo sư Cassian** (khàn đi): "Đừng hỏi ta điều em chưa sẵn sàng nghe." — **Léa:** "Vậy vì sao thầy vẫn chưa gạch tên em?"
+**Shot 3 (10s · Cận mặt & thoại):** **Giáo sư Cassian** (khàn đi): "Đừng hỏi ta điều em chưa sẵn sàng nghe." — **Léa:** "Vậy vì sao giáo sư vẫn chưa gạch tên em?"
 
 **Shot 4 (10s · Cận cảnh):** Cassian không trả lời, siết chặt cổ tay như giữ một thứ đang chực vỡ ra.
 
@@ -159,7 +159,7 @@ flowchart TD
 
 **Shot & góc quay:**
 
-**Shot 1 (9s · Cận mặt & thoại):** **Léa** (thì thầm): "Chuông sắp điểm rồi. Vì sao thầy vẫn chưa ra tay?"
+**Shot 1 (9s · Cận mặt & thoại):** **Léa** (thì thầm): "Chuông sắp điểm rồi. Vì sao giáo sư vẫn chưa ra tay?"
 
 **Shot 2 (11s · Cận cảnh):** Cassian kéo tay áo lên: vết nứt đen đã lan tới khuỷu và khẽ giật mỗi nhịp tích tắc.
 
@@ -186,7 +186,7 @@ flowchart TD
 
 **Léa:** "Em từng sợ giáo sư... nhưng khi đứng gần thế này, em lại sợ mình phải rời đi."
 
-**Shot 4 (11s · Trung cảnh):** Tiếng chuông đầu của hồi chuông cuối đêm ngân lên. Cassian khép sổ điểm, mở cánh cửa gỗ: "Ra hành lang." Các học sinh khác ngồi sững lại, không ai dám nhúc nhích.
+**Shot 4 (11s · Trung cảnh):** Tiếng chuông đầu của hồi chuông cuối đêm ngân lên. Cassian cầm cuốn sổ điểm, mở cánh cửa gỗ: "Ra hành lang." Các học sinh khác ngồi sững lại, không ai dám nhúc nhích.
 
 **[LỰA CHỌN 4: Giữa hành lang kính, Léa làm gì?]**
 * **4A** · Giữ bàn tay trên áo anh, nghiêng đầu thừa nhận rung động thật rồi kéo ve áo anh hôn (cần cờ LÉA CHÂN THẬT: đi 1B hoặc 2A) → `S04_A` — *locked: em vẫn còn đang diễn, chưa dám nói thật*
@@ -217,7 +217,7 @@ flowchart TD
 
 **Shot & góc quay:**
 
-**Shot 1 (9s · Cận mặt & thoại):** **Léa** (thì thầm): "Thời gian đã hết từ lâu mà giáo sư vẫn chưa ra tay. Vì sao?"
+**Shot 1 (9s · Cận mặt & thoại):** **Léa** (thì thầm): "Chuông cuối sắp dứt rồi mà giáo sư vẫn chưa ra tay. Vì sao?"
 
 **Shot 2 (11s · Cận mặt & thoại):** **Giáo sư Cassian** (giọng khàn, kéo tay áo lộ vết nứt đen): "Lời nguyền này chỉ tan khi có người thật lòng yêu ta... và ta đã nương tay vì em ngay từ đầu. Mỗi lần ta trì hoãn, nó lại ăn vào ta thêm một chút."
 
@@ -270,7 +270,7 @@ flowchart TD
 
 **Shot & góc quay:**
 
-**Shot 1 (10s · Toàn cảnh):** Các học sinh được thả ra, ôm nhau khóc vì sống sót; Léa đứng lặng giữa họ, nắm chặt vạt áo.
+**Shot 1 (10s · Toàn cảnh):** Các học sinh được thả ra khỏi lớp, ôm nhau khóc vì sống sót; Léa theo họ như người mất hồn, qua hành lang kính xuống hành lang đá, nắm chặt vạt áo.
 
 **Shot 2 (10s · Cận cảnh):** Chiếc đồng hồ cổ trên bục giảng ngừng chạy; trên bàn giáo sư chỉ còn cuốn sổ điểm khép, không có tên Léa trong đó.
 
@@ -293,7 +293,7 @@ flowchart TD
 
 **Shot 3 (10s · Cao trào — Cảnh Kiss):** Một nụ hôn ngắn, đầy trân trọng; vết nứt đen sáng lên như băng dưới nắng, rung lên từng đợt.
 
-**Shot 4 (10s · Cận cảnh):** Ánh sáng từ vết nứt tản ra thành những hạt nhỏ bay lên trong nắng sớm.
+**Shot 4 (10s · Cận cảnh):** Ánh sáng từ vết nứt tản ra thành những hạt nhỏ bay lên trong nắng sớm; hai người nắm tay đi về phía cánh cửa gỗ cuối hành lang, bước ra hành lang đá.
 
 → `S07`
 
@@ -306,7 +306,7 @@ flowchart TD
 
 **Shot 1 (9s · Trung cảnh):** Léa tựa nhẹ vào vai Cassian; anh cứng người một thoáng rồi thả lỏng.
 
-**Shot 2 (11s · Cận mặt & thoại):** **Léa:** "Em không cần gì thêm, chỉ cần đi cùng thầy tới hết hành lang này." — **Giáo sư Cassian** (khẽ): "Vậy thì đi."
+**Shot 2 (11s · Cận mặt & thoại):** **Léa:** "Em không cần gì thêm, chỉ cần đi cùng giáo sư tới hết hành lang này." — **Giáo sư Cassian** (khẽ): "Vậy thì đi."
 
 **Shot 3 (10s · Cận cảnh):** Vết nứt đen trên cổ tay anh không lan thêm nữa, chỉ còn nằm yên như một vết sẹo cũ.
 
@@ -375,6 +375,14 @@ Léa sống sót, tên cô không bị viết vào sổ — nhưng Cassian đã 
 * Cảnh S04 gốc tách thành `S05` (chuông tan, chung cho nhánh nụ hôn) và `S07` (hành lang đá, đổi tên từ S06) để lựa chọn 3A/3B gốc (siết tay hôn / tựa vai) thành LỰA CHỌN 5 có hệ quả rõ rệt; kết cục được gán điều kiện thay vì "bản gốc chưa ghi".
 * Thêm kết cục phụ `END_HET_GIO` (Bad) nối từ 4C; thêm loại kết (True/Bittersweet/Bad), điểm chơi lại cho cả ba kết.
 * Bỏ khối "Prompt AI"; mỗi cảnh ≈ 40s thay vì 25s; "đồng hồ" chỉ còn là chi tiết truyện (chuông cuối đêm), không phải đếm ngược để chọn.
+
+**Sửa logic (vòng kiểm tra):**
+* `S01`: gài sẵn cuốn sổ điểm trên bàn giáo sư (trước đó chỉ xuất hiện ở `S02_A2`); `S03` bỏ chữ "khép sổ" (tuyến 2B đã khép ở `S02_A2`).
+* `S02_A2`, `S02_B2`, `S06_B`: đổi "thầy" thành "giáo sư" cho khớp cách xưng hô cả truyện.
+* `S04_B`: bỏ "thời gian đã hết từ lâu" (chuông cuối chưa dứt, `S05` mới ngân dứt).
+* `S05_C`: thêm cầu nối Léa theo đám học sinh từ hành lang kính sang hành lang đá (bối cảnh C).
+* `S06_A`: thêm cầu nối cùng đi qua cánh cửa gỗ sang hành lang đá để nối `S07` (trước đó `S06_B` có, `S06_A` không).
+* Thẻ tập "Cờ là gì?": nói rõ vì sao tuyến 4A không tự đặt cờ BIẾT ANH NƯƠNG TAY dù Cassian tự thú ở `S04_A` (tự thú ≠ tự nhìn ra/hỏi ra).
 
 **Thời lượng ước tính** (cảnh ≈ 40s, kết ≈ 22s): ngắn nhất ≈ 222s (S01, S02_B, S03, S04_C, S05_C → `END_HET_GIO`, chọn 1B rồi 3B) · trung vị ≈ 302s (S01, S02_B, S03, S04_A/B, S05, S06_x, S07 → kết, đường 1B + 3B) · dài nhất ≈ 342s (thêm một cảnh hệ quả ở S02, qua S06_x và S07).
 

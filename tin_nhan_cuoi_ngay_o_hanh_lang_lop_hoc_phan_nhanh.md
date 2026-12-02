@@ -68,7 +68,7 @@ flowchart TD
 
 **Shot 1 (7s · Toàn cảnh):** Cơn mưa chiều đổ xuống sân trường; Hạ Vy ngồi ở bàn cuối dọn sách vở, Minh Khôi đứng cạnh bảng đen thu dọn phấn và tài liệu. Ngoài hành lang vang tiếng chìa khóa lạch cạch — bác bảo vệ khóa cửa chính từ ngoài, giọng xa dần: "Hết người rồi nhé!". Cửa gỗ phía sau kẹt cứng vì ẩm, hai người nhìn nhau: họ bị khóa lại.
 
-**Shot 2 (7s · Trung cảnh):** Hạ Vy đặt tập đề cương bị rách lên bàn, giọng bực bội hỏi thẳng Minh Khôi về lời đồn trong lớp — ngày mai là thi cuối kỳ, tuần sau là lễ hội trường.
+**Shot 2 (7s · Trung cảnh):** Hạ Vy đặt lên bàn tập đề cương bị rách mà cô vừa lôi ra từ ngăn bàn của Minh Khôi, giọng bực bội hỏi thẳng Minh Khôi về lời đồn trong lớp — ngày mai là thi cuối kỳ, tuần sau là lễ hội trường.
 
 **Shot 3 (6s · Cận cảnh):** Tờ đề cương bị rách một góc nằm trên mặt bàn gỗ; ngón tay Hạ Vy gõ nhẹ đầy ấm ức.
 
@@ -91,9 +91,9 @@ flowchart TD
 
 **Shot & góc quay:**
 
-**Shot 1 (7s · Trung cảnh):** Hạ Vy khoanh tay quay mặt ra cửa sổ, rút điện thoại, mạng chập chờn; cô gõ nhắn cho Quốc Bảo: "Khôi xé đề cương thật đó. Tớ bực lắm." Chữ "đã gửi" hiện chậm vì mưa.
+**Shot 1 (7s · Trung cảnh):** Hạ Vy khoanh tay quay mặt ra cửa sổ, rút điện thoại, mạng chập chờn; cô gõ nhắn cho Quốc Bảo: "Khôi xé đề cương thật đó. Tớ bực lắm." Chữ "đang gửi" xoay mãi vì mạng chập chờn.
 
-**Shot 2 (6s · Cận vật thể):** Màn hình điện thoại sáng lên: **QUỐC BẢO:** "Tớ biết ngay mà. Đừng tin cậu ta, Vy." Cô nhìn dòng chữ, hơi chột dạ.
+**Shot 2 (6s · Cận vật thể):** Tin nhắn vẫn chưa gửi đi được, chưa ai trả lời. Cô nhìn vòng xoay trên màn hình, hơi chột dạ vì đã kể tội Minh Khôi sau lưng cậu.
 
 **Shot 3 (7s · Trung cảnh):** Minh Khôi bước tới bàn của Hạ Vy, đặt xuống một xấp vở chép tay dày dặn, nét chữ ngay ngắn từng trang.
 
@@ -181,7 +181,7 @@ flowchart TD
 
 **Shot 3 (7s · Cận mặt):** Hạ Vy khựng lại, hơi nhíu mày — chợt nhớ ai trong lớp đã từng tựa vào bàn Khôi hôm trước.
 
-**Shot 4 (7s · Trung cảnh):** Cô không hỏi tiếp, cầm xấp vở lên lật sơ qua; trang cuối vẫn chưa kịp mở.
+**Shot 4 (7s · Trung cảnh):** Cô không hỏi tiếp, cầm xấp vở lên lật sơ qua rồi trả lại cho Minh Khôi; trang cuối vẫn chưa kịp mở.
 
 **[Chuyển thẳng sang `S03` — không có lựa chọn ở cảnh này.]**
 
@@ -192,11 +192,11 @@ flowchart TD
 
 **Shot & góc quay:**
 
-**Shot 1 (7s · Trung cảnh):** Tiếng chìa khóa lách cách; bác bảo vệ quay lại kiểm tra lần hai, mở cửa. "Ơ, còn hai đứa trong này à?" Hai người bước ra hành lang.
+**Shot 1 (7s · Trung cảnh):** Tiếng chìa khóa lách cách; bác bảo vệ quay lại kiểm tra lần hai, mở cửa. "Ơ, còn hai đứa trong này à?" Hai người bước ra hành lang, Minh Khôi ôm xấp vở chép tay.
 
 **Shot 2 (7s · Cận cảnh):** Mưa ngớt dần; điện thoại trong túi Hạ Vy rung liên hồi — mạng trở lại, hàng loạt tin nhắn đến muộn cùng lúc.
 
-**Shot 3 (7s · Cận vật thể):** Thông báo trên màn hình khóa: nhóm "Lớp 11A3 – ôn thi cuối kỳ", lúc 17:46, **Quốc Bảo:** "Xong rồi nhé, đề cương tao xé rồi nhét…" — dòng còn lại bị cắt ở mép màn hình.
+**Shot 3 (7s · Cận vật thể):** Thông báo trên màn hình khóa: nhóm "Lớp 11A3 – ôn thi cuối kỳ", lúc 17:46, **Quốc Bảo:** "Xong rồi nhé, cái đề cương…" — phần còn lại bị cắt ở mép màn hình.
 
 **Shot 4 (6s · Trung cảnh):** Minh Khôi nhìn màn hình ở khoảng cách vừa đủ, rồi lịch sự quay đi nhìn sân trường, nhường cho cô quyết định.
 
@@ -257,7 +257,7 @@ flowchart TD
 
 **Shot 1 (6s · Trung cảnh):** Cơn mưa tạnh hẳn; chiếc ô gấp lại dựa vào lan can; hai người đứng cách nhau một sải tay.
 
-**Shot 2 (7s · Cận cảnh):** Gương mặt Hạ Vy chuyển sang áy náy xen lẫn bối rối khi nhìn xấp vở trong tay Minh Khôi.
+**Shot 2 (7s · Cận cảnh):** Gương mặt Hạ Vy chuyển sang áy náy xen lẫn bối rối khi nhìn xấp vở chép tay Minh Khôi đang ôm.
 
 **Shot 3 (6s · Cận mặt & thoại):**
 
@@ -335,7 +335,7 @@ flowchart TD
 
 #### END_CHIEC_DE_CUONG_MOI · ENDING 2 – Chiếc Đề Cương Mới *(Bittersweet/ấm)*
 **Cách đạt:** chọn 5B; hoặc 5A khi đã đọc tin nhắn của Bảo (đi 4A); hoặc 5C khi chưa đọc tin nhắn (đi 4B).
-Xấp vở chép tay của Minh Khôi trở thành bản đề cương mới cho cả nhóm, và là khởi đầu cho một sự gắn kết thân thiết hơn giữa hai người. Họ vừa đi vừa chia nhau những phần phải ôn, chuyện ai làm rách tờ đề cương cũ hẹn nhau sau kỳ thi sẽ nói rõ. Rung động chưa ai gọi tên, nhưng tối nay Hạ Vy không còn ngồi cuối bàn một mình.
+Xấp vở chép tay của Minh Khôi trở thành bản đề cương mới cho cả nhóm, và là khởi đầu cho một sự gắn kết thân thiết hơn giữa hai người. Họ vừa đi vừa chia nhau những phần phải ôn, chuyện tờ đề cương cũ để sau kỳ thi mới tính tiếp. Rung động chưa ai gọi tên, nhưng tối nay Hạ Vy không còn ngồi cuối bàn một mình.
 **Chơi lại:** từ `S03` chọn 4A rồi 5C; trong `S02_A`/`S02_B` đọc tới trang cuối để mở lựa chọn trêu.
 
 #### END_NU_CUOI_NGUOI_BAN_THAN · ENDING 3 – Nụ Cười Người Bạn Thân *(Bad)*
@@ -360,6 +360,13 @@ Hạ Vy và Minh Khôi xuống căng-tin ôn bài thì Quốc Bảo xuất hiệ
 * **Bối cảnh:** S04 gốc ("Cầu thang/sân hành lang") gom về bối cảnh B (hành lang), không thêm bối cảnh thứ ba.
 * **Thêm 6 cảnh hệ quả (tổng 13 cảnh + 3 kết = 16):** `S02_C` (2A/3A — trang cuối, ghi chú riêng của Khôi), `S02_D` (2B — lời trêu lệch nhịp, trang cuối chưa mở), `S02_E` (3B — Khôi nghi nhưng chưa có bằng chứng); `S06_A` (5A xuống cầu thang tới căng-tin), `S06_B` (5B chia nhau phần ôn, dẫn thẳng tới kết ấm), `S06_C` (5C trêu chuyện thức trắng đêm). Mỗi lựa chọn đã có cảnh hệ quả riêng.
 * **Bỏ "Prompt AI":** Mức 1 không có prompt.
+
+**Sửa logic (vòng kiểm tra):**
+* `S01` shot 2: nói rõ Hạ Vy lôi tờ đề cương ra từ ngăn bàn Minh Khôi (trước đây chỉ `S02_B` nhắc, đường 1A không biết nó từ đâu).
+* `S02_A`: tin nhắn Hạ Vy gửi Quốc Bảo chưa đi được (mạng chập chờn), bỏ lời hồi đáp tức thì của Bảo — mâu thuẫn với tin nhóm tới muộn ở `S03`.
+* `S03` shot 3: thông báo màn hình khóa chỉ hiện "Xong rồi nhé, cái đề cương…" (trước đó lộ gần hết lời nhận xé đề cương, làm đường 4B/kết Bad mất cái giá); tin đầy đủ vẫn chỉ ở `S04_A`.
+* `S03` shot 1 và `S02_E` shot 4: Minh Khôi ôm xấp vở khi ra hành lang, để `S05`/`S06_A`/`S06_B` đúng trên mọi đường.
+* `END_CHIEC_DE_CUONG_MOI`: bỏ ý "chưa biết ai làm rách" (sai khi đã đọc tin nhắn/đối mặt Bảo), thay bằng câu trung tính.
 
 **Thời lượng ước tính** (cảnh chính ≈ 38s, cảnh hệ quả ≈ 28s, kết ≈ 25–30s; mọi đường 7 cảnh + kết):
 * Ngắn nhất ≈ 255s · trung vị ≈ 260s · dài nhất ≈ 265s. Mọi đường dài xấp xỉ nhau vì cấu trúc đối xứng; nằm trong khoảng 180–480s.

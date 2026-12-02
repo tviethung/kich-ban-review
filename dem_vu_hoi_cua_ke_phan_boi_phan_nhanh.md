@@ -28,11 +28,11 @@ flowchart TD
     S4B --> S5
     S5 --> C3{"LỰA CHỌN 3: Mở cửa hay khóa đường lui?"}
     C3 -->|"3A · Mở cửa kính để Sebastian tận mắt chứng kiến cú lật kèo"| S6A["S06_A · Thư phòng: Sebastian đứng chết lặng · thị vệ chặn cửa"]
-    C3 -->|"3B · Chủ động bước ngược ra sảnh để khóa đường lui của Sebastian"| S6B["S06_B · Hành lang cánh tây: cài then cửa sau · Sebastian đập cửa"]
+    C3 -->|"3B · Chủ động bước ngược ra hành lang cài then cửa sau để khóa đường lui của Sebastian"| S6B["S06_B · Hành lang cánh tây: cài then cửa sau · Sebastian đập cửa"]
     S6A --> S7["S07 · Đại sảnh: cánh cửa cánh tây mở rộng · sổ cái mật trong tay Maximilian"]
     S6B --> S7
     S7 --> C4{"LỰA CHỌN 4: Cú chốt trước trưởng lão?"}
-    C4 -->|"4A · Cùng Maximilian đặt bằng chứng lên bàn chủ tọa, công khai chung chiến tuyến (cần cờ CẢ SẢNH CHÚ Ý: đi 1A và cờ TÍN HIỆU NGẦM: đi 2B)"| S8A["S08_A · Bàn chủ tọa: ấn ghim bạc lên sổ cái · cả sảnh làm chứng"]
+    C4 -->|"4A · Cùng Maximilian đặt bằng chứng lên bàn chủ tọa, công khai chung chiến tuyến (cần cờ CẢ SẢNH ĐÃ CHÚ Ý: đi 1A và cờ TÍN HIỆU NGẦM ĐÃ GỬI: đi 2B)"| S8A["S08_A · Bàn chủ tọa: ấn ghim bạc lên sổ cái · cả sảnh làm chứng"]
     C4 -->|"4B · Đặt bằng chứng rồi lùi lại để Maximilian tính món nợ ba năm"| S8B["S08_B · Bàn chủ tọa: Genevieve đặt sổ rồi lùi lại · Maximilian giữ cổ tay cô"]
     C4 -->|"4C · Tự mình giật sổ vạch mặt Sebastian, không đợi ấn của Maximilian"| S8C["S08_C · Bàn chủ tọa: Genevieve giật sổ · Sebastian phản đòn"]
     S8A --> E1(["ENDING 1 · Cặp Đôi Nguy Hiểm"])
@@ -160,7 +160,7 @@ Shot 4 (Cận mặt & thoại):
 
 **Genevieve:** "Phần hận ngài để tôi tính sau. Đêm nay phải dọn sạch gia tộc hắn trước đã."
 
-Shot 5 (Lia máy ngang): Maximilian kéo nhẹ eo Genevieve đứng sát bên cạnh khi bóng Sebastian xuất hiện sau lớp kính.
+Shot 5 (Lia máy ngang): Maximilian kéo nhẹ eo Genevieve đứng sát bên cạnh khi tiếng bước chân Sebastian dừng lại ngoài hành lang, gần cánh cửa gỗ thư phòng.
 
 → `S05`.
 
@@ -186,7 +186,7 @@ Shot 4 (Cận mặt & thoại):
 
 **Genevieve:** "Phần hận ngài để tôi tính sau. Đêm nay phải dọn sạch gia tộc hắn trước đã."
 
-Shot 5 (Lia máy ngang): Maximilian kéo nhẹ eo Genevieve đứng sát bên cạnh khi bóng Sebastian xuất hiện sau lớp kính.
+Shot 5 (Lia máy ngang): Maximilian kéo nhẹ eo Genevieve đứng sát bên cạnh khi tiếng bước chân Sebastian dừng lại ngoài hành lang, gần cánh cửa gỗ thư phòng.
 
 → `S05`.
 
@@ -210,7 +210,7 @@ Shot 4 (Trung cảnh): Anh cầm bút, ký tờ giấy hủy hôn trước mặt
 
 **[LỰA CHỌN 3: Mở cửa hay khóa đường lui?]**
 * **3A** · Mở cửa kính để Sebastian tận mắt chứng kiến cú lật kèo → `S06_A`
-* **3B** · Chủ động bước ngược ra sảnh tiệc để khóa chặt đường lui của Sebastian → `S06_B`
+* **3B** · Chủ động bước ngược ra hành lang cánh tây, cài then cửa sau để khóa chặt đường lui của Sebastian → `S06_B`
 
 ### S06_A · Thư phòng — sau 3A (~34s)
 
@@ -236,9 +236,9 @@ Shot 3 (Trung cảnh): Hai thị vệ của Maximilian đứng chặn cửa hàn
 
 **Ánh sáng & màu sắc:** Ánh đèn dầu vàng thưa; tiếng nhạc đại sảnh vọng rõ hơn khi cửa gỗ đôi mở hé.
 
-Shot 1 (Trung cảnh): Genevieve rời ban công, bước ngược theo hành lang cánh tây, đi nhanh về phía cánh cửa sau — lối thoát duy nhất ra sân xe ngựa của Sebastian — trước khi hắn kịp tới thư phòng.
+Shot 1 (Trung cảnh): Genevieve rời ban công, bước ngược theo hành lang cánh tây, đi nhanh về phía cánh cửa sau — lối thoát duy nhất ra sân xe ngựa của Sebastian — trước khi hắn kịp lùng tới đây.
 
-Shot 2 (Cận cảnh): Cô cài then chặt cánh cửa sau; ngoài hành lang, tiếng bước chân Sebastian dồn dập rồi khựng lại ở cánh cửa vừa bị khóa. Hắn chỉ còn một đường: tiến về đại sảnh.
+Shot 2 (Cận cảnh): Cô cài then chặt cánh cửa sau; ngoài hành lang, Sebastian đang đi tìm cô, thử đẩy cánh cửa sau để ra xe ngựa nhưng cửa đã bị khóa. Hắn chỉ còn một đường: quay về đại sảnh.
 
 Shot 3 (Trung cảnh & thoại): Maximilian đến bên cô, sổ cái mật trong tay — anh đã mở hộp bằng chìa khóa đồng. **Maximilian:** "Hắn sẽ phải đi qua sảnh." — **Genevieve:** "Và các trưởng lão sẽ đang đợi sẵn."
 
@@ -252,9 +252,9 @@ Shot 3 (Trung cảnh & thoại): Maximilian đến bên cô, sổ cái mật tro
 
 **Ánh sáng & màu sắc:** Ánh đèn chùm rực rỡ chiếu thẳng vào trung tâm sảnh, phơi bày toàn bộ sự thật trước đám đông quý tộc.
 
-Shot 1 (Toàn cảnh): Cánh cửa cánh tây mở rộng; Maximilian tay trong tay với Genevieve bước ra giữa đại sảnh trong sự sững sờ của toàn bộ khách mời, sổ cái mật trong tay anh. Ở ngưỡng cửa cánh tây phía sau họ, Sebastian xuất hiện, thở dốc, mặt trắng bệch.
+Shot 1 (Toàn cảnh): Cánh cửa cánh tây mở rộng; Maximilian tay trong tay với Genevieve bước ra giữa đại sảnh trong sự sững sờ của toàn bộ khách mời, sổ cái mật trong tay anh. Ở ngưỡng cửa cánh tây phía sau họ, Sebastian xuất hiện, mặt trắng bệch.
 
-Shot 2 (Trung cảnh): Các trưởng lão ở bàn chủ tọa đứng dậy; tiếng nhạc dừng hẳn. Ánh mắt Sebastian khóa vào cuốn sổ — sắc mặt hắn tái mét khi nhận ra mình bị gài bẫy từ đầu.
+Shot 2 (Trung cảnh): Các trưởng lão ở bàn chủ tọa đứng dậy; tiếng nhạc dừng hẳn. Ánh mắt Sebastian khóa vào cuốn sổ — hắn đã hiểu mình bị gài bẫy, và giờ cả sảnh cũng sắp hiểu.
 
 Shot 3 (Cận mặt & thoại): **Sebastian:** "Hai người... ngay từ đầu đã là một phe?!"
 
@@ -275,7 +275,7 @@ Shot 4 (Toàn cảnh chậm): Genevieve và Maximilian đứng sát nhau dưới
 
 Shot 1 (Trung cảnh): Genevieve và Maximilian cùng đặt tay lên cuốn sổ cái rồi đặt lên bàn chủ tọa. **Trưởng lão:** "Cuốn sổ này có ai làm chứng không?" — **Genevieve:** "Cả sảnh đã thấy ngài Công tước và tôi đối đầu suốt đêm. Không ai nghĩ chúng tôi là một phe."
 
-Shot 2 (Cận cảnh): Maximilian ấn chiếc ghim bạc huy hiệu Công tước lên trang đầu, dấu ấn lõm xuống giấy; các trưởng lão cúi nhìn rồi gật đầu.
+Shot 2 (Cận cảnh): Maximilian ấn chiếc ghim bạc huy hiệu Công tước lên trang đầu, dấu ấn lõm xuống giấy, cạnh chiếc nhẫn huy hiệu nhà Sebastian mà anh đặt xuống làm con dấu; các trưởng lão cúi nhìn rồi gật đầu.
 
 Shot 3 (Cận mặt & thoại): Sebastian tái mét bị hai thị vệ giữ lại. **Maximilian:** "Cảm ơn vì đã tự tay mang bằng chứng tới lễ đính hôn của chúng tôi."
 
@@ -291,7 +291,7 @@ Shot 3 (Cận mặt & thoại): Sebastian tái mét bị hai thị vệ giữ l�
 
 Shot 1 (Trung cảnh): Genevieve đặt cuốn sổ lên bàn chủ tọa rồi lùi một bước, buông tay khỏi Maximilian. Các trưởng lão chờ ấn xác nhận.
 
-Shot 2 (Cận cảnh): Maximilian ấn chiếc ghim bạc huy hiệu Công tước lên trang đầu; các trưởng lão cúi nhìn trang giấy, không ai nói gì. **Maximilian:** "Cảm ơn vì đã tự tay mang bằng chứng tới lễ đính hôn của chúng tôi." Sebastian bị thị vệ dẫn đi.
+Shot 2 (Cận cảnh): Maximilian đặt chiếc nhẫn huy hiệu nhà Sebastian cạnh sổ rồi ấn chiếc ghim bạc huy hiệu Công tước lên trang đầu; các trưởng lão cúi nhìn trang giấy, không ai nói gì. **Maximilian:** "Cảm ơn vì đã tự tay mang bằng chứng tới lễ đính hôn của chúng tôi." Sebastian bị thị vệ dẫn đi.
 
 Shot 3 (Cận mặt): Anh quay sang cô, bàn tay nắm lấy cổ tay cô không chịu buông.
 
@@ -352,6 +352,13 @@ Sebastian rút lui giữa tiếng xì xào của khách mời, danh dự còn ng
 * Sửa lỗ hổng: nhẫn đính hôn gieo ở S01 và có vai trò (con dấu gia tộc Sebastian chứng minh sổ do hắn ký); sổ cái mật được Sebastian nhắc ở S01 và nằm trong hộp tài liệu niêm phong ở thư phòng; chiếc chìa khóa đồng "đổi lấy nhẫn" có nguồn gốc rõ (bản đúc từ ba năm trước); quy tắc "cuốn sổ chỉ thành chứng cứ khi có ấn ghim bạc của Công tước và trưởng lão chứng kiến" gieo ở S04 và S05 để kết Bad có logic.
 * Làm rõ vì sao Maximilian dồn Genevieve vào thư phòng nếu hai người cùng một phe: S03 giữ thoại gốc (ghen tuông nửa thật nửa diễn); S04_A có "Cả hai", S04_B có "Ba năm tôi chỉ chờ nghe đúng câu đó"; S05 cho thấy lời hẹn cũ. Lựa chọn 2A/2B giờ tạo khác biệt thật (bản gốc: S03 luôn mở bằng "nét căng thẳng biến mất").
 * Bỏ khối "Prompt AI"; bỏ số giây từng shot. Vai phụ không tên: hai thị vệ của Maximilian (S06_A), trưởng lão (S08_A/B). Tối đa 3 người có thoại trong một cảnh (S01, S07).
+
+**Sửa logic (vòng kiểm tra):**
+* Lựa chọn 3B: nhãn cũ "bước ra sảnh" không khớp `S06_B` (cảnh ở hành lang cài then cửa sau); đổi nhãn ở sơ đồ, nút chọn và `S06_B`; thêm lý do Sebastian thử cửa sau (đi tìm Genevieve).
+* `S04_A`/`S04_B` shot 5: "bóng Sebastian sau lớp kính" mâu thuẫn với `S06_B` (hắn chưa tới thư phòng); đổi thành tiếng bước chân ngoài hành lang.
+* `S07` shot 1–2: bỏ "thở dốc" và "nhận ra bị gài bẫy từ đầu" để đúng cả khi Sebastian đã chứng kiến ở `S06_A` lẫn khi chưa (`S06_B`).
+* `S08_A`/`S08_B`: chiếc nhẫn Genevieve đã trao Maximilian ở `S04` được đặt cạnh sổ làm con dấu, khớp lời gieo ở `S04`.
+* Sơ đồ: nhãn cờ ở nút 4A ghi đủ tên "CẢ SẢNH ĐÃ CHÚ Ý" / "TÍN HIỆU NGẦM ĐÃ GỬI" như thẻ tập.
 
 **Thời lượng ước tính (cảnh ~32–40s, kết ~28s):** mọi đường đều 9 cảnh + kết: S01 40 + S02 34 + S03 36 + S04 36 + S05 34 + S06 34 + S07 38 + S08 32 + kết 28 = 312s. Ngắn nhất ≈ 312s · trung vị ≈ 312s · dài nhất ≈ 312s (truyện tuyến tính, các đường chỉ khác nhau về nội dung); mỗi đường có 4 lựa chọn.
 

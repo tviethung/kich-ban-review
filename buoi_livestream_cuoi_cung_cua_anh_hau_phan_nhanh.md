@@ -51,7 +51,7 @@ flowchart TD
 * **Thẩm Miên:** đầm đen cắt xẻ tinh tế/vest lụa sang trọng, khuyên tai ngọc trai nhỏ, thần thái điềm tĩnh rực sáng.
 * **Người quản lý:** vest tối màu, vẻ ngoài lo lắng giả tạo.
 * **Đàn em cùng công ty:** váy trắng tinh khôi, biểu cảm giả vờ yếu đuối.
-* **Tiểu Chu (mới):** áo phông đen, tai nghe, ngồi sau bảng điều khiển; chỉ hiện ở S02_B và qua khung chat/màn hình ở các cảnh khác.
+* **Tiểu Chu (mới):** áo phông đen, tai nghe, ngồi sau bảng điều khiển; hiện trực tiếp ở S02_B, S02_B2, S06_B (sao lưu bằng chứng), S07, S08; ở các cảnh khác chỉ qua tai nghe/khung chat.
 
 ---
 
@@ -68,9 +68,9 @@ flowchart TD
 
 **Shot 1 (8s · Toàn cảnh):** Thẩm Miên ngồi trước bàn gương chỉnh lại khuyên tai; người quản lý và đàn em đứng phía sau với vẻ mặt ép buộc.
 
-**Shot 2 (11s · Trung cảnh):** Người quản lý đặt tập kịch bản xin lỗi lên bàn gương, giục Thẩm Miên đọc đúng từng chữ để cứu vãn hình ảnh. Mép bìa kẹp lòi ra một góc tờ giấy in chữ nhỏ; quản lý vội ấn nó xuống.
+**Shot 2 (11s · Trung cảnh):** Người quản lý đặt tập kịch bản xin lỗi lên bàn gương, giục Thẩm Miên đọc đúng từng chữ để cứu vãn hình ảnh. Mép bìa kẹp lòi ra một góc tờ giấy in chữ nhỏ; quản lý vội ấn nó xuống; Miên liếc thấy nhưng không nói gì.
 
-**Shot 3 (10s · Cận cảnh):** Trên máy tính bảng, dòng bình luận công kích Thẩm Miên chạy liên tục; ngón tay cô vuốt khung bình luận sang một bên, lộ ra khung chat ẩn: "Tiểu Chu · Đường truyền độc lập đã khóa quyền, chờ lệnh chị" và một tệp "Bản thu âm gốc · đã sao lưu máy chủ". Cô tắt màn hình trước khi quản lý liếc sang.
+**Shot 3 (10s · Cận cảnh):** Trên máy tính bảng, dòng bình luận công kích Thẩm Miên chạy liên tục; ngón tay cô vuốt khung bình luận sang một bên, lộ ra khung chat ẩn: "Tiểu Chu · Đường truyền độc lập đã khóa quyền, chờ lệnh chị" và một tệp "Bản thu âm gốc · đã sao lưu máy chủ". Cô tắt màn hình trước khi quản lý liếc sang. Chiếc USB cạnh máy tính bảng chứa bản sao của tệp ấy; cô nhét chiếc tai nghe nhỏ nối với Tiểu Chu vào tai, giấu dưới tóc.
 
 **Shot 4 (11s · Cận mặt & thoại):** **Đàn em:** "Chị Miên, em cũng chỉ muốn tốt cho chị thôi." — **Thẩm Miên** nhìn qua gương mỉm cười nhạt: "Kịch bản hay đấy, nhưng hơi cũ."
 
@@ -87,7 +87,7 @@ flowchart TD
 
 **Shot 1 (9s · Trung cảnh):** Người quản lý đi sát bên Miên, vừa dặn vừa nghe điện thoại: "Đọc đúng từng chữ, đừng ứng biến."
 
-**Shot 2 (11s · Cận cảnh):** Quản lý quay đi nghe máy; Miên mở bìa kẹp. Tờ giấy lạ là bản photo "Hợp đồng đại diện (bản sửa)": tỷ lệ chia thù lao đã bị sửa, chữ ký của cô bị cắt ghép.
+**Shot 2 (11s · Cận cảnh):** Quản lý quay đi nghe máy; Miên mở bìa kẹp. Tờ giấy lạ là bản photo "Hợp đồng đại diện (bản sửa)": tỷ lệ chia thù lao đã bị sửa, chữ ký của cô bị cắt ghép. Kèm theo là trang in chuỗi tin nhắn giữa quản lý và một số lạ: "Đăng bài lúc tám giờ, nhớ cắt ghép đoạn cô ta cãi nhau."
 
 **Shot 3 (10s · Cận mặt):** Ánh mắt Miên không lay động; cô gấp tờ giấy lại một nếp rất nhỏ.
 
@@ -98,7 +98,7 @@ flowchart TD
 * **2B** · Gấp tờ hợp đồng vào túi, bước thẳng ra sân khấu, không gọi ai → `S03`
 
 ### S02_A2 · Hành lang kỹ thuật cạnh cánh gà — Tiểu Chu tải bản thu âm (40s)
-**Bối cảnh & neo không gian:** Đoạn hành lang hẹp sau cánh gà, thùng cáp và giá đèn dựng sát tường; tai nghe nhỏ của Miên nối với phòng điều khiển.
+**Bối cảnh & neo không gian:** Đoạn hành lang hẹp sau cánh gà, thùng cáp và giá đèn dựng sát tường; tai nghe nhỏ của Miên nối với phòng điều khiển; Miên lách vào đây khi quản lý còn mải nghe điện thoại ở cánh gà.
 
 **Ánh sáng & màu sắc:** Ánh đèn kỹ thuật xanh trắng hắt từ trên cao, bóng hai người đổ dài lên tường; tông xanh lạnh – đen.
 
@@ -194,7 +194,7 @@ flowchart TD
 
 **Shot & góc quay:**
 
-**Shot 1 (9s · Toàn cảnh):** LED hiện từng trang hợp đồng: tỷ lệ thù lao bị sửa từ ba mươi lên bảy mươi cho "bên quản lý"; chữ ký của Miên bị cắt ghép.
+**Shot 1 (9s · Toàn cảnh):** Miên đặt các trang giấy lên máy quét tài liệu ở mép bàn kính (hoặc mở tệp Tiểu Chu đã lưu trên console); LED hiện từng trang hợp đồng: tỷ lệ thù lao bị sửa từ ba mươi lên bảy mươi cho "bên quản lý"; chữ ký của Miên bị cắt ghép.
 
 **Shot 2 (11s · Cận cảnh):** Tin nhắn dàn dựng lần lượt hiện: "Đăng bài lúc tám giờ, nhớ cắt ghép đoạn cô ta cãi nhau."
 
@@ -247,7 +247,7 @@ flowchart TD
 
 **Shot & góc quay:**
 
-**Shot 1 (9s · Toàn cảnh):** Miên đứng dậy, kéo micro về phía mình, giơ bản hợp đồng đại diện ra trước ống kính.
+**Shot 1 (9s · Toàn cảnh):** Miên đứng dậy, kéo micro về phía mình, giơ chồng bằng chứng đang nắm ra trước ống kính, bản hợp đồng đại diện của chính cô hiện trên LED phía sau.
 
 **Shot 2 (11s · Cận mặt & thoại):** **Thẩm Miên:** "Từ giờ phút này, tôi chấm dứt mọi hợp đồng đại diện giữa tôi và công ty. Tất cả những gì tôi đang nắm, tôi để các bạn tự xem."
 
@@ -258,7 +258,7 @@ flowchart TD
 → `S07`
 
 ### S06_B · Luật sư bước lên sân khấu nhận bằng chứng — Sân khấu livestream (40s)
-**Bối cảnh & neo không gian:** Bục phát sóng, bàn kính; một vị luật sư (vai phụ, không tên) bước từ cánh gà lên theo hiệu lệnh của Miên.
+**Bối cảnh & neo không gian:** Bục phát sóng, bàn kính; một vị luật sư (vai phụ, không tên), người Tiểu Chu đã mời chờ sẵn ở cánh gà, bước lên theo hiệu lệnh của Miên.
 
 **Ánh sáng & màu sắc:** Đèn studio trắng, tông sạch sẽ và lạnh hơn, nhấn vào chiếc ổ cứng bạc đặt trên bàn.
 
@@ -266,7 +266,7 @@ flowchart TD
 
 **Shot 1 (9s · Toàn cảnh):** Vị luật sư bước lên, đứng cạnh Miên, cặp tài liệu mở sẵn trước ống kính.
 
-**Shot 2 (11s · Cận cảnh):** Miên đặt chiếc ổ cứng chứa toàn bộ bằng chứng lên bàn, ký biên bản bàn giao ngay trước hàng triệu người xem.
+**Shot 2 (11s · Cận cảnh):** Miên đặt chiếc ổ cứng bạc (Tiểu Chu đã sao lưu toàn bộ bằng chứng của đêm nay vào đó) lên bàn, ký biên bản bàn giao ngay trước hàng triệu người xem.
 
 **Shot 3 (10s · Cận mặt & thoại):** **Thẩm Miên:** "Từ giờ, mọi thứ sẽ nói bằng pháp luật."
 
@@ -287,7 +287,7 @@ flowchart TD
 
 **Shot 3 (10s · Cận cảnh):** Thẩm Miên tháo thẻ tên công ty cũ đặt lên khay; Tiểu Chu đưa cho cô chiếc điện thoại báo lượng xem cuối cùng.
 
-**Shot 4 (11s · Toàn cảnh chậm):** Cửa xe khép lại, khép lại màn lật kèo ngoạn mục nhất showbiz.
+**Shot 4 (11s · Toàn cảnh chậm):** Cửa xe khép lại, khép lại buổi livestream ồn ào nhất showbiz.
 
 → `Kiểm tra` (xem sơ đồ; thiếu cờ thì qua `S08`)
 
@@ -312,7 +312,7 @@ flowchart TD
 
 #### END_NU_HOANG_TRUYEN_THONG · ENDING 1 – Nữ Hoàng Truyền Thông *(True)*
 **Điều kiện:** đủ cả hai cờ `co_ghi_am` (đặt ở 1B hoặc 2A) và `co_hop_dong` (đặt ở 1A hoặc 3A) — hoặc chỉ có một cờ nhưng đã chọn 4C để đàn em tự lỡ lời — và chọn 5A.
-Thẩm Miên lấy lại toàn bộ danh dự ngay trên sóng trực tiếp và mở ra studio độc lập; chiếc bảng "Studio Thẩm Miên" trên console trở thành bảng hiệu thật.
+Thẩm Miên lấy lại toàn bộ danh dự ngay trên sóng trực tiếp và mở ra studio độc lập; dòng chữ "Studio Thẩm Miên" sáng trên bảng điều khiển trở thành bảng hiệu thật.
 *Chơi lại:* từ LỰA CHỌN 5, chọn 5B để xem con đường pháp lý.
 
 #### END_PHO_BAY_TOAN_BO · ENDING 2 – Phơi Bày Toàn Bộ *(Bittersweet)*
@@ -349,3 +349,12 @@ Bằng chứng chỉ có một nửa và không ai lỡ lời giúp cô: quản 
 **Số liệu:** 14 cảnh (S01, S02_A, S02_A2, S02_B, S02_B2, S03, S04_A, S04_B, S04_C, S05, S06_A, S06_B, S07, S08) + 3 kết cục = **17** (không tính 2 ô kiểm tra); 5 lựa chọn (mỗi đường 4 lựa chọn), 2 cờ.
 
 **Lựa chọn yếu nhất:** LỰA CHỌN 5 — 5A và 5B chỉ rẽ kết khi đã đủ bằng chứng; với người còn thiếu cả hai đều tới `END_NUA_SU_THAT`, nên có cảm giác "không quan trọng".
+
+**Sửa logic (vòng kiểm tra)**
+* `S01`: tai nghe nối Tiểu Chu được đeo từ đầu (trước đó `S02_A`/`S02_A2` dùng tai nghe mà chưa từng giới thiệu); USB chứa bản sao ghi âm; Miên liếc thấy tờ giấy lạ để 1A có chủ đích.
+* `S02_A`: thêm trang in chuỗi tin nhắn dàn dựng kèm bản photo hợp đồng — trước đây 1A chỉ có hợp đồng mà `S04_B` lại chiếu cả tin nhắn.
+* `S02_A2`: thêm câu nối cánh gà → hành lang kỹ thuật (Miên lách vào khi quản lý còn nghe máy).
+* `S04_B`: nêu cách đưa giấy/tệp lên LED (máy quét ở bàn kính hoặc tệp Tiểu Chu lưu) cho cả hai tuyến 1A và 3A.
+* `S06_A`: bỏ "giơ bản hợp đồng" (tuyến 1B+3B không có tờ giấy nào) → giơ chồng bằng chứng đang nắm, hợp đồng của chính Miên hiện trên LED.
+* `S06_B`: giải thích ổ cứng (Tiểu Chu sao lưu) và luật sư (Tiểu Chu mời chờ sẵn) — trước đó chưa từng xuất hiện.
+* `S07` shot 4: bỏ "màn lật kèo ngoạn mục nhất" vì cảnh này cũng dẫn tới kết Bad; END_NU_HOANG_TRUYEN_THONG: bỏ "bảng trên console" (chỉ thấy ở tuyến 1B) → dùng dòng chữ trên bảng điều khiển ở `S05`; cập nhật Tiểu Chu trong Tuyến nhân vật.

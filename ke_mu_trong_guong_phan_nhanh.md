@@ -7,7 +7,7 @@
 | Thị trường | Normandie, Pháp · tiền EUR · bối cảnh châu Âu, tên nhân vật Pháp (Camille, Henri) |
 | Thể loại · cơ chế | Tâm lý giật gân châu Âu · Twist tự nhận diện ở cuối · Camille lần theo manh mối rời rạc trong biệt thự cổ bên vách đá sương mù rồi nhận ra chính nhân cách thứ hai của mình đã sắp đặt tất cả; người chơi chọn tin ai và đọc gì, quyết định cô có dám nghe trọn lý do của nhân cách ấy hay không |
 | Chế độ trạng thái | `free` (2 cờ) |
-| Bối cảnh chính | A: Phòng khách biệt thự lúc nửa đêm (bàn gỗ có ngăn kéo khóa, sổ tay, hộp nhỏ, khung cửa kính nhìn ra màn sương mưa và vách đá) · B: Hành lang kính nhìn ra vườn mưa (rạng sáng, mặt kính phản chiếu; dùng cho S04_A, S05, S06) |
+| Bối cảnh chính | A: Phòng khách biệt thự lúc nửa đêm (bàn gỗ có ngăn kéo khóa, sổ tay, hộp nhỏ, khung cửa kính nhìn ra màn sương mưa và vách đá) · B: Hành lang kính nhìn ra vườn mưa (rạng sáng → bình minh, mặt kính phản chiếu; dùng cho S04_A, S04_C, S05, S06_A, S06_B, S07_TRUE, S07_BAD) — S07_BS quay về A, buổi sáng |
 | Nhân vật | `camille_a` Camille — Nhân cách A (dịu dàng / hay quên; cardigan xám nhạt, tóc rủ) · `camille_b` Camille — Nhân cách B (lạnh lùng / sắc bén; ghi-lê đen, tóc gạt sau tai; cùng một người, chỉ hiện ở S05 trở đi) · `henri` Henri (bác sĩ riêng của Camille, trầm mặc; sơ mi đen, ghi-lê đen) |
 | Cờ | `henri_ke_thuc=true` · **HENRI KỂ** · đặt ở 1B, đọc ở 4A và 5A · gợi ý khóa: "Henri chưa từng kể cho em những đêm em tự thức dậy" / "Henri has never told you about the nights you wake and write" · `co_thu_cua_b=true` · **THƯ CỦA B** · đặt ở 2B, đọc ở 4A và 5A · gợi ý khóa: "Em chưa mở phong thư trong ngăn kéo" / "You have not opened the letter from the drawer" |
 | Cờ là gì? | **HENRI KỂ**: Henri nói ra rằng đã nhiều đêm Camille tự thức dậy lúc ba giờ sáng, ngồi viết rồi ngủ lại không nhớ gì — Camille biết mình không bị ai xâm nhập. **THƯ CỦA B**: lá thư kín trong ngăn kéo, do chính nhân cách B viết, đủ làm Camille tin rằng B không phải kẻ thù. Cần cả hai thì Camille mới đủ vững để gọi tên B và xin nghe trọn lý do |
@@ -66,7 +66,7 @@ flowchart TD
 
 **Diễn biến:**
 
-**Shot 1 · Toàn cảnh:** Đêm mưa ngoài khung cửa kính; Camille (Nhân cách A — áo khoác xám nhạt, tóc rủ nhẹ) ngồi bên ghế bành lật cuốn sổ, Henri đứng gần bàn gỗ quan sát cô.
+**Shot 1 · Toàn cảnh:** Đêm mưa ngoài khung cửa kính; Camille (Nhân cách A — áo khoác xám nhạt, tóc rủ nhẹ) ngồi bên ghế bành lật cuốn sổ, Henri — bác sĩ riêng của cô — đứng gần bàn gỗ quan sát cô.
 
 **Shot 2 · Trung cảnh:** Camille khựng lại khi thấy một trang ghi chú viết bằng nét chữ sắc gọn mà cô không nhớ mình từng viết, vẻ mặt bối rối xen lẫn hoài nghi.
 
@@ -152,11 +152,11 @@ Henri không nói gì, chỉ nhìn chiếc chìa trong tay cô rồi nhìn sang 
 
 **Shot 2 · Cận cảnh:** Trong ngăn kéo có hai thứ: một mẩu giấy với nét chữ sắc nét, dứt khoát, giống hệt nét bút của cô khi viết nhanh; và một phong thư kín, mặt ngoài ghi "Gửi Camille — khi em hết sợ".
 
-**Shot 3 · Trung cảnh:** Henri nheo mắt nhìn mẩu giấy rồi nhìn Camille, nhận ra sự trùng khớp mà cả hai chưa từng lý giải được.
+**Shot 3 · Trung cảnh:** Henri nheo mắt nhìn mẩu giấy rồi nhìn Camille, nét mặt không đổi — như người đã thấy nét chữ này nhiều lần.
 
 **Shot 4 · Cận mặt & thoại:**
 
-**Camille (Nhân cách A):** "Nếu cửa không ai mở... thì ai đã giấu những thứ này đúng vào lúc em không nhớ gì?"
+**Camille (Nhân cách A):** "Nếu cửa không ai mở... thì những thứ này nằm đây từ khi nào? Em không nhớ đã cất chúng."
 
 **Henri:** "Có lẽ... câu trả lời nằm ở nơi em chưa bao giờ nghĩ tới."
 
@@ -228,7 +228,7 @@ Henri không nói gì, chỉ nhìn chiếc chìa trong tay cô rồi nhìn sang 
 
 **Diễn biến:**
 
-**Shot 1 · Trung cảnh:** Camille đứng trước mặt kính; Henri theo sau ngay sát khi mảnh ghép cuối cùng của hồ sơ được lật mở.
+**Shot 1 · Trung cảnh:** Camille đứng trước mặt kính; Henri theo sau ngay sát khi mảnh ghép cuối cùng được lật mở.
 
 **Shot 2 · Cận cảnh & cắt ghép đối lập:** Camille nhìn qua mặt kính phản chiếu — cut trực diện/qua phản chiếu từ Camille (Nhân cách A: áo khoác xám nhạt, lọn tóc rủ nhẹ, ánh mắt hoang mang) sang Camille (Nhân cách B: áo khoác/ghi-lê dạ đen ôm dáng, tóc gạt gọn sau tai, ánh mắt sắc lạnh đầy kiểm soát).
 
@@ -283,7 +283,7 @@ Henri đứng lặng sau lưng cô, chờ cô quyết định điều tiếp the
 
 **Shot 1 · Trung cảnh:** Camille lùi một bước, tay bấu mép bàn nhỏ; ánh mắt chuyển qua lại giữa mặt kính và Henri.
 
-**Shot 2 · Cận cảnh:** Trong phản chiếu, Nhân cách B đứng yên, chờ; Nhân cách A siết chặt mẩu giấy trong tay đến nhàu.
+**Shot 2 · Cận cảnh:** Trong phản chiếu, Nhân cách B đứng yên, chờ; Nhân cách A siết chặt tờ giấy trong tay (mẩu giấy hoặc lá thư) đến nhàu.
 
 **Shot 3 · Cận mặt & thoại:**
 
@@ -326,7 +326,7 @@ Henri đứng lặng sau lưng cô, chờ cô quyết định điều tiếp the
 
 **Diễn biến:**
 
-**Shot 1 · Trung cảnh:** Camille viết một câu dưới trang có nét chữ sắc gọn: "Vì sao em giấu?"
+**Shot 1 · Trung cảnh:** Camille cùng Henri trở về phòng khách khi trời đã sáng hẳn; cô ngồi xuống viết một câu dưới trang có nét chữ sắc gọn: "Vì sao em giấu?"
 
 **Shot 2 · Cận cảnh:** Cô gấp sổ lại, đứng dậy; trang giấy ở phía sau khẽ hiện thêm một dòng mực còn ướt: "Chưa phải bây giờ."
 
@@ -336,11 +336,11 @@ Henri đứng lặng sau lưng cô, chờ cô quyết định điều tiếp the
 
 **Camille:** "Chưa. Nhưng em biết mình không đứng một mình."
 
-### S07_BAD · Mặt gương nứt — Hành lang kính, sát sáng
+### S07_BAD · Mặt gương nứt — Hành lang kính, mây kéo về
 
-**Bối cảnh & neo không gian:** Hành lang kính, mặt kính lớn trước mặt Camille; Henri đứng cạnh, tay cầm ống thuốc an thần nhưng chưa mở nắp.
+**Bối cảnh & neo không gian:** Hành lang kính, mặt kính lớn trước mặt Camille; Henri đứng cạnh, tay vừa rút ống thuốc an thần từ túi áo (theo lời nhờ ở 4C hoặc theo phản xạ nghề nghiệp khi cô hoảng loạn ở 5C), chưa mở nắp.
 
-**Ánh sáng & màu sắc:** Ánh bình minh bị che bởi mây dày, đèn hành lang vàng nhạt tạo bóng dài trên sàn.
+**Ánh sáng & màu sắc:** Mây dày kéo lại che nắng sớm vừa lên, đèn hành lang vàng nhạt tạo bóng dài trên sàn.
 
 **Diễn biến:**
 
@@ -392,9 +392,19 @@ Qua `S07_BAD`, đến từ 4C hoặc 5C, với bất kỳ tổ hợp cờ nào. 
 * Thị trường ghi Normandie · EUR (bản gốc chỉ ghi "châu Âu").
 * Thêm 5 cảnh mới (tổng 14 cảnh + 3 kết = 17): `S02_C` (mảnh ký ức vách đá, gài trước cho lời kể của B ở kết True), `S04_C` (dòng chữ hiện trên hơi nước, nối vào twist `S05`), và 3 cảnh dẫn vào kết `S07_TRUE`, `S07_BS`, `S07_BAD`. Nút 4/5 nay trỏ vào S07, rồi mới tới kết.
 
-**Thời lượng ước tính** (mỗi cảnh ~28–35s, kết ~20–30s; mọi đường đều qua 10 cảnh trước kết; tổng 14 cảnh + 3 kết = 17):
-* Ngắn nhất: ~290s (10 cảnh đi qua, ~28s/cảnh, kết ~20s)
-* Trung vị: ~320s
-* Dài nhất: ~370s (kết ~30s)
+**Sửa logic (vòng kiểm tra)**
+* `S01`: nói rõ Henri là bác sĩ riêng ngay từ đầu (đường 1A trước đó chỉ biết điều này ở `S05`).
+* `S03`: bỏ "nhận ra sự trùng khớp mà cả hai chưa từng lý giải" (đường 1B Henri đã kể Camille tự viết) → Henri nét mặt không đổi như đã thấy nét chữ nhiều lần; câu Camille đổi thành "những thứ này nằm đây từ khi nào? Em không nhớ đã cất chúng" để đúng với cả đường 1A (chưa biết gì) lẫn 1B (đã nghe Henri kể).
+* `S05`: bỏ "hồ sơ" (chưa từng xuất hiện) trong shot 1.
+* `S06_B`: "mẩu giấy" → "tờ giấy (mẩu giấy hoặc lá thư)" vì đường 2B Camille cầm lá thư, không phải mẩu giấy.
+* `S07_BS`: thêm câu nối Camille và Henri trở về phòng khách (trước đó nhảy từ hành lang sang phòng khách không giải thích).
+* `S07_BAD`: ống thuốc an thần có nguồn (Henri rút từ túi áo, đúng cho cả 4C lẫn 5C); bầu trời "mây kéo về che nắng sớm" thay cho "ánh bình minh bị che" (`S06` đã tả nắng sớm, tránh lùi thời gian).
+* Thẻ tập: bổ sung đủ các cảnh dùng bối cảnh B (S04_C, S06_A/B, S07_TRUE, S07_BAD) và ghi `S07_BS` ở bối cảnh A.
+* Thời lượng: sửa "10 cảnh trước kết" → 9 (đếm lại theo đường chơi) và các mốc 270/300/345s.
+
+**Thời lượng ước tính** (mỗi cảnh ~28–35s, kết ~20–30s; mọi đường đều qua 9 cảnh trước kết: S01, S02_A/B, S02_C, S03, S04_A/B, S04_C, S05, S06_A/B + cảnh S07; tổng 14 cảnh + 3 kết = 17):
+* Ngắn nhất: ~270s (9 cảnh × ~28s, kết ~20s)
+* Trung vị: ~300s
+* Dài nhất: ~345s (9 cảnh × ~35s, kết ~30s)
 
 **Lựa chọn yếu nhất:** LỰA CHỌN 3 (3A/3B): hai nhánh chỉ khác cảnh S06 và cùng dẫn tới bộ kết như nhau; 4C/5C ("làm B im lặng" / "đập gương") cũng dễ đoán là nút bẫy.

@@ -59,7 +59,7 @@ Nhân vật & tạo hình: Lâm (sơ mi/áo khoác tối giản, vẻ điềm t�
 
 **Shot & góc quay:**
 
-**Shot 1 (7s · Toàn cảnh):** Bàn tiệc kỷ niệm ba năm đông người; Vy khoác tay Khải cười nói; Lâm đứng cạnh bàn cầm hộp bánh kem nhỏ cắm nến.
+**Shot 1 (7s · Toàn cảnh):** Bàn tiệc kỷ niệm ba năm đông người; Vy khoác tay Khải đang cười nói khoe "dự án" mới; Lâm đứng cạnh bàn cầm hộp bánh kem nhỏ cắm nến.
 
 **Shot 2 (8s · Trung cảnh):** Vy hất tay làm hộp bánh nghiêng; một tờ tiền lẻ nhàu rơi xuống mặt bàn — cô ném nó như tiền boa: "Lấy mà mua cái bánh khác."
 
@@ -113,7 +113,7 @@ Nhân vật & tạo hình: Lâm (sơ mi/áo khoác tối giản, vẻ điềm t�
 
 ### S03 · Cú vả mặt giữa tiệc — Phòng VIP (30s)
 
-**Bối cảnh & neo không gian:** Giữ nguyên bàn tiệc, hộp bánh đổ, tờ tiền nhàu và cửa đôi phía sau; Lâm đứng bên bàn.
+**Bối cảnh & neo không gian:** Giữ nguyên bàn tiệc, hộp bánh lem kem, tờ tiền nhàu và cửa đôi phía sau; Lâm đứng bên bàn, tấm thẻ đen nằm trong túi áo anh (nếu đã đặt lên bàn ở 1B thì anh đã cất lại). Quản lý vào vì nhận cuộc gọi của Lâm (1A) hoặc vì đã thấy tấm thẻ qua khe cửa (1B).
 
 **Ánh sáng & màu sắc:** Giữ ánh đèn vàng ấm, đẩy tương phản sáng trên gương mặt đắc ý của Khải và ánh mắt lạnh của Lâm.
 
@@ -135,7 +135,7 @@ Nhân vật & tạo hình: Lâm (sơ mi/áo khoác tối giản, vẻ điềm t�
 
 ### S04_A · Siết nợ tại bàn — Phòng VIP (30s)
 
-**Bối cảnh & neo không gian:** Như S03; hai bảo vệ đứng sau quản lý, bản thông báo đáo hạn đặt trên khăn trắng cạnh hộp bánh đổ.
+**Bối cảnh & neo không gian:** Như S03; hai bảo vệ đứng sau quản lý, bản thông báo đáo hạn đặt trên khăn trắng cạnh hộp bánh lem kem.
 
 **Ánh sáng & màu sắc:** Đèn chùm giữ ấm nhưng mặt Khải tái xanh.
 
@@ -171,7 +171,7 @@ Lâm không trả lời, chỉ khẽ lắc đầu.
 
 ### S05 · Níu tay — Hành lang ngoài phòng VIP (30s)
 
-**Bối cảnh & neo không gian:** Hành lang thảm đỏ/đá hoa cương ngoài phòng VIP, cửa phòng khép hờ, ánh đèn hành lang kéo dài.
+**Bối cảnh & neo không gian:** Hành lang thảm đỏ/đá hoa cương ngoài phòng VIP, cửa phòng khép hờ, ánh đèn hành lang kéo dài; quản lý đã theo Lâm ra, đứng cách vài bước (hai bảo vệ ở lại lo Khải nếu đã 2A).
 
 **Ánh sáng & màu sắc:** Đèn hắt tường vàng nhạt, sắc lạnh hơn bên trong tiệc.
 
@@ -179,7 +179,7 @@ Lâm không trả lời, chỉ khẽ lắc đầu.
 
 **Shot 1 (7s · Lia máy ngang):** Vy chạy theo, giày cao gót gõ trên đá, níu tay áo Lâm, gương mặt hoảng hốt.
 
-**Shot 2 (9s · Cận tay):** Bàn tay Vy bấu chặt cổ tay áo Lâm, móng tay còn dính kem bánh; tay kia cô nắm tờ tiền nhàu nhặt vội từ bàn.
+**Shot 2 (9s · Cận tay):** Bàn tay Vy bấu chặt cổ tay áo Lâm, run lên; tay kia cô nắm tờ tiền nhàu dính kem nhặt vội từ bàn.
 
 **Shot 3 (14s · Cận mặt & thoại):**
 
@@ -236,7 +236,7 @@ Lâm không trả lời, chỉ khẽ lắc đầu.
 
 **Shot 3 (16s · Trung cảnh & thoại):**
 
-**QUẢN LÝ:** "Ngài Khải khai cô Vy chính là người đề nghị vay để 'có mặt mũi với bạn bè'."
+**QUẢN LÝ:** "Ngài Khải vừa khai cô Vy chính là người đề nghị vay để 'có mặt mũi với bạn bè'."
 
 **VY:** "Em... em không biết..."
 
@@ -254,7 +254,7 @@ Lâm không trả lời, chỉ khẽ lắc đầu.
 
 **Shot 2 (9s · Trung cảnh):** Lâm bước tới cửa xe; tài xế mở cửa sau.
 
-**Shot 3 (12s · Cận mặt):** Vy giơ tay chạm gấu áo Lâm; anh dừng một nhịp bên cửa xe.
+**Shot 3 (12s · Cận mặt):** Vy lê theo ra tới cửa xe, giơ tay chạm gấu áo Lâm; anh dừng một nhịp bên cửa xe.
 
 **[LỰA CHỌN 4: Bước tới cửa xe?]**
 * **4A** · Hất tay Vy ra, bước lên xe không ngoái lại → `S08_A` → ô kiểm tra cờ (đọc 1A và 2A)
@@ -276,7 +276,7 @@ Lâm không trả lời, chỉ khẽ lắc đầu.
 
 ### S08_B · Lời thề — Sảnh cửa chính / Xe chờ (30s)
 
-**Bối cảnh & neo không gian:** Như S08_A; Lâm đứng ở bậc cuối trước cửa xe, quay hẳn người lại phía Vy đang quỳ trên sàn sảnh.
+**Bối cảnh & neo không gian:** Như S08_A; Lâm đứng ở bậc cuối trước cửa xe, quay hẳn người lại phía Vy đang quỳ dưới chân bậc thềm.
 
 **Ánh sáng & màu sắc:** Đèn xe dựng bóng Lâm cao đổ lên người Vy.
 
@@ -324,3 +324,11 @@ Cách đạt: chọn 4B ở `S07` (qua `S08_B`), bất kể cờ. Lời thề đ
 **Lựa chọn yếu nhất:** 4B — luôn dẫn tới `END_BAO_THU` bất kể cờ; đây là điểm lựa chọn đạo đức hơn là chiến thuật.
 
 **Lệch chuẩn khác:** thoại hơi dày ở `S06_C` (≈ 30 từ trong 16s, đã dưới trần 2,5 từ/s nhưng chưa kiểm bằng TTS). Cắt hợp đồng (1A) khiến gia đình Vy mất chỗ dựa — đây là cái giá của kết True, ghi để tác giả cân nhắc có muốn kết True nhẹ tay hơn.
+
+**Sửa logic (vòng kiểm tra)**
+* `S01`: Khải khoe "dự án" ngay từ đầu, để "khoản vay dự án" ở `S03`/`S06_C` có chỗ bám.
+* `S03`/`S04_A`: bỏ "hộp bánh đổ" (1A Lâm đã dựng hộp lại ở `S02_A`) → "hộp bánh lem kem"; thêm 1 dòng: thẻ đen đã về túi Lâm (1B) và vì sao quản lý bước vào (cuộc gọi 1A / thấy thẻ 1B).
+* `S05`: thêm quản lý đã theo Lâm ra hành lang (trước đó chỉ có mặt ở phòng VIP, `S06_A` lại cho ông giữ cửa); bỏ "móng tay dính kem" (sai ở đường 1A, Vy chưa chạm kem) → "tờ tiền nhàu dính kem".
+* `S06_C`: lời khai của Khải "vừa khai" (Khải mới bị đưa đi ở `S04_A`).
+* `S07`/`S08_B`: Vy lê theo ra tới cửa xe; ở `S08_B` quỳ "dưới chân bậc thềm" thay vì "sàn sảnh" để khớp bối cảnh cửa xe.
+* Chưa sửa: 3A/3B khác cảnh nhưng hội tụ ở `S07` và không đặt/đọc cờ (cosmetic, giữ vì là nhịp cảm xúc); 1B không đặt cờ (chỉ khác cảnh, kết cục vẫn đọc 1A).
