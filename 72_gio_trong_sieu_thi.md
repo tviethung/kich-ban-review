@@ -1,4 +1,4 @@
-# KỊCH BẢN PHÂN NHÁNH — 72 GIỜ TRONG SIÊU THỊ
+# KỊCH BẢN PHÂN NHÁNH — 72H SINH TỒN TRONG SIÊU THỊ
 
 > Nguồn: ý tưởng "C. 72 Giờ Trong Siêu Thị – Story Branch" (người dùng gửi trong chat). Giữ nguyên thế giới, nhân vật chính Khoa, 6 người lạ có bí mật, bí mật trung tâm (thí nghiệm xã hội của một tập đoàn, người sống sót được thả + tiền), đủ 6 nút lựa chọn theo đúng thứ tự gốc và 4 kết cục. Phần thêm vào: tên + bí mật + động cơ cho 6 người lạ, "sự thật phía sau", 3 cờ đúng/sai, đạo cụ cài trước cho cao trào, bảng cán cân quyền lực sau mỗi cái chết. Mọi thay đổi ghi ở cuối file.
 
