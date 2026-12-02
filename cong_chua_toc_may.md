@@ -1,4 +1,4 @@
-# KỊCH BẢN PHÂN NHÁNH — CÔNG CHÚA TÓC MÂY VÀ WIFI
+# KỊCH BẢN PHÂN NHÁNH — Tôi mà lại xuyên không vào Công chúa Tóc Mây, làm gì để giải trí đâyyy
 
 | Thẻ tập | |
 |---|---|
