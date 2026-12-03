@@ -8,11 +8,11 @@
 | Thể loại · cơ chế | Hài công sở sinh viên · tập lẻ độc lập, mỗi tập 2 quyết định A/B/C hội tụ, 9 đường chơi, ~70 giây/lượt |
 | Chế độ trạng thái | bản gốc: lưu D1/D2, hậu quả hiện bằng overlay; chưa chốt `house`/`free` |
 
-**Cấu trúc 3 tập**
+**Cấu trúc 3 phần (mỗi phần 1 tập)**
 
-1. [Tập 01 · Ngày đầu đi làm, ngày đầu bị đổ lỗi](./seri-sinh-vien-di-lam-them/phan_1_bi_do_thua_ngay_ngay.md)
-2. [Tập 02 · Khách hàng là thượng đế, em là gì?](./seri-sinh-vien-di-lam-them/phan_2_customer_la_thuong_de_con.md)
-3. [Tập 03 · Lương em đâu, anh Hùng?](./seri-sinh-vien-di-lam-them/phan_3_quan_ly_dinh_quyt_tien.md)
+1. [Phần 1 · Tập 01 · Ngày đầu đi làm, ngày đầu bị đổ lỗi](./seri-sinh-vien-di-lam-them/phan_1_bi_do_thua_ngay_ngay.md)
+2. [Phần 2 · Tập 02 · Khách hàng là thượng đế, em là gì?](./seri-sinh-vien-di-lam-them/phan_2_customer_la_thuong_de_con.md)
+3. [Phần 3 · Tập 03 · Lương em đâu, anh Hùng?](./seri-sinh-vien-di-lam-them/phan_3_quan_ly_dinh_quyt_tien.md)
 
 ---
 

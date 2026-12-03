@@ -1,4 +1,4 @@
-# Sinh viên đi làm thêm — Trà sữa 30K, drama 300 tập — TẬP 01 · Ngày đầu đi làm, ngày đầu bị đổ lỗi
+# Sinh viên đi làm thêm — Trà sữa 30K, drama 300 tập — PHẦN 1 · TẬP 01 · Ngày đầu đi làm, ngày đầu bị đổ lỗi
 
 > Chuyển 1:1 từ `C:\Users\dan-ryu\kich_ban_ai_ma\seri Sinh viên đi làm thêm\Phần 1. Bị đổ thừa ngay ngày đầu đi làm, tôi phải làm gì.docx` (sinh bằng `seri-sinh-vien-di-lam-them/_gen_tu_docx.py`, không biên tập nội dung). Sơ đồ vẽ đúng bản gốc: 2 lựa chọn A/B/C, nhánh hội tụ ở C06 và C11, một cảnh kết chung; hậu quả chỉ hiện ở overlay.
 
