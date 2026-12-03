@@ -9,37 +9,37 @@
 ### Sơ đồ phân nhánh Tập 03
 ```mermaid
 flowchart TD
-    S01["S01 · C01 · Vy đứng cạnh túi nhìn giờ 21:00,…"]
+    S01["S01 · C01 · Hùng bắt ở lại dọn kho"]
     S01 --> S02
-    S02["S02 · C02 · Vy nhìn lịch ca, môi mím, gõ nhan…"]
+    S02["S02 · C02 · Vy nhắn nhóm ca hỏi giờ"]
     S02 --> D1{"LỰA CHỌN 1"}
     D1 -->|"1A · Hỏi rõ thời gian và ghi nhận"| S03
     D1 -->|"1B · Đề nghị bàn giao để về đúng giờ"| S04
     D1 -->|"1C · Đồng ý ở lại có điều kiện"| S05
-    S03["S03 · C03 · Vy chỉ dòng 17–21h, mở sổ. Vy: “N…"]
+    S03["S03 · C03 · Hỏi ghi giờ ở đâu"]
     S03 --> S06
-    S04["S04 · C04 · Vy đưa sổ cho Hùng xem, Nam đứng…"]
+    S04["S04 · C04 · Xin bàn giao để về"]
     S04 --> S06
-    S05["S05 · C05 · Vy đặt phiếu trước Hùng, giữ tay…"]
+    S05["S05 · C05 · Ở lại nếu ký giờ trước"]
     S05 --> S06
-    S06["S06 · C06 · Thảo bước từ cửa, cầm điện thoại…"]
+    S06["S06 · C06 · Thảo tới vì tin nhắn"]
     S06 --> S07
-    S07["S07 · C07 · Thảo đặt phiếu trống lên bàn; Vy…"]
+    S07["S07 · C07 · Thảo hỏi Vy muốn xử lý sao"]
     S07 --> D2{"LỰA CHỌN 2"}
     D2 -->|"2A · Yêu cầu xác nhận bằng phiếu"| S08
     D2 -->|"2B · Đề xuất quy trình ca phát sinh cho cả…"| S09
     D2 -->|"2C · Trao đổi riêng với chủ quán"| S10
-    S08["S08 · C08 · Vy chỉ mục giờ thực tế; Thảo cầm…"]
+    S08["S08 · C08 · Xác nhận giờ thực tế"]
     S08 --> S11
-    S09["S09 · C09 · Vy mở sổ ở mục bàn giao, Thảo gật…"]
+    S09["S09 · C09 · Đề xuất quy trình cả nhóm"]
     S09 --> S11
-    S10["S10 · C10 · Vy nói nhỏ, Thảo đưa phiếu về phí…"]
+    S10["S10 · C10 · Trao đổi riêng với Thảo"]
     S10 --> S11
-    S11["S11 · C11 · Thảo úp phiếu, nhắc Hùng đối chiế…"]
+    S11["S11 · C11 · Thảo chốt: chưa ký thì về"]
     S11 --> S12
-    S12["S12 · C12 · Nam từ quầy quay vào, chỉ sổ, cườ…"]
+    S12["S12 · C12 · Vy khoác túi, về ôn thi"]
     S12 --> S13
-    S13["S13 · C13 · Vy bước về cửa, thở phào, quay đầ…"]
+    S13["S13 · C13 · Vy ra về, giờ làm phải rõ"]
     S13 --> END_T03
     END_T03(["KẾT TẬP 03 · chung cho 9 đường"])
 ```

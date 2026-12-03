@@ -9,37 +9,37 @@
 ### Sơ đồ phân nhánh Tập 01
 ```mermaid
 flowchart TD
-    S01["S01 · C01 · Hùng chặn ly ngay khe giao, đặt l…"]
+    S01["S01 · C01 · Ly sai đường bị chặn"]
     S01 --> S02
-    S02["S02 · C02 · Trân chỉ về Vy, Vy nhìn tem rồi n…"]
+    S02["S02 · C02 · Trân đổ lỗi cho Vy"]
     S02 --> D1{"LỰA CHỌN 1"}
     D1 -->|"1A · Đối chiếu phiếu ngay trước mọi người"| S03
     D1 -->|"1B · Nhờ Nam xác nhận riêng"| S04
     D1 -->|"1C · Nhận phần xử lý, chưa quy trách nhiệm"| S05
-    S03["S03 · C03 · Vy dùng hai ngón tay chỉ hai mức…"]
+    S03["S03 · C03 · Vy đối chiếu phiếu và tem"]
     S03 --> S06
-    S04["S04 · C04 · Vy ghé hỏi Nam, Nam gật nhẹ về vị…"]
+    S04["S04 · C04 · Vy hỏi riêng Nam"]
     S04 --> S06
-    S05["S05 · C05 · Vy đẩy khay vào trong, không giao…"]
+    S05["S05 · C05 · Vy giữ ly, xử lý đơn trước"]
     S05 --> S06
-    S06["S06 · C06 · Vy đứng hậu cảnh sau quầy, im lặn…"]
+    S06["S06 · C06 · POS lộ người pha: Trân nhận lỗi"]
     S06 --> S07
-    S07["S07 · C07 · Hùng cầm bảng kiểm, Vy chờ kết lu…"]
+    S07["S07 · C07 · Hùng hỏi cách ghi lỗi"]
     S07 --> D2{"LỰA CHỌN 2"}
     D2 -->|"2A · Yêu cầu ghi nhận đúng người pha"| S08
     D2 -->|"2B · Đề nghị ghi lỗi quy trình chung"| S09
     D2 -->|"2C · Xin họp riêng sau ca"| S10
-    S08["S08 · C08 · Vy chỉ vào mục ghi nhận, Trân mím…"]
+    S08["S08 · C08 · Ghi đúng người pha"]
     S08 --> S11
-    S09["S09 · C09 · Vy đặt bảng kiểm cạnh POS. Hùng g…"]
+    S09["S09 · C09 · Đề xuất kiểm đơn chung"]
     S09 --> S11
-    S10["S10 · C10 · Vy giữ giọng nhỏ, Hùng dừng viết.…"]
+    S10["S10 · C10 · Xin trao đổi riêng sau ca"]
     S10 --> S11
-    S11["S11 · C11 · Hùng dời khay lỗi về kệ trong, đặ…"]
+    S11["S11 · C11 · Hùng chốt: làm lại, đối chiếu"]
     S11 --> S12
-    S12["S12 · C12 · Nam chỉ bảng kiểm, Vy gật rồi cườ…"]
+    S12["S12 · C12 · Nam hỏi: học được gì?"]
     S12 --> S13
-    S13["S13 · C13 · Vy nhìn chuông đơn mới, nhướng mà…"]
+    S13["S13 · C13 · Đơn mới, học kỳ còn dài"]
     S13 --> END_T01
     END_T01(["KẾT TẬP 01 · chung cho 9 đường"])
 ```

@@ -9,37 +9,37 @@
 ### Sơ đồ phân nhánh Tập 02
 ```mermaid
 flowchart TD
-    S01["S01 · C01 · My đặt ly 041 xuống, nhăn mặt nhẹ…"]
+    S01["S01 · C01 · My đòi đổi ly, hoàn tiền"]
     S01 --> S02
-    S02["S02 · C02 · Vy nhìn phiếu và menu, My giơ điệ…"]
+    S02["S02 · C02 · Vy xem phiếu và menu"]
     S02 --> D1{"LỰA CHỌN 1"}
     D1 -->|"1A · Đối chiếu phiếu với khách"| S03
     D1 -->|"1B · Hỏi lại khẩu vị và đề xuất cách xử lý"| S04
     D1 -->|"1C · Mời quản lý hỗ trợ ngay"| S05
-    S03["S03 · C03 · Vy đặt phiếu trước My, chỉ mức 70…"]
+    S03["S03 · C03 · Đối chiếu phiếu với My"]
     S03 --> S06
-    S04["S04 · C04 · Vy xoay lòng bàn tay về menu, My…"]
+    S04["S04 · C04 · Hỏi lại khẩu vị"]
     S04 --> S06
-    S05["S05 · C05 · Vy ra hiệu Hùng tới, My chờ; Hùng…"]
+    S05["S05 · C05 · Gọi Hùng hỗ trợ"]
     S05 --> S06
-    S06["S06 · C06 · Hùng đi ngang quầy, dừng lại nghe…"]
+    S06["S06 · C06 · App lộ: My chọn 70%"]
     S06 --> S07
-    S07["S07 · C07 · Hùng đặt thẻ yêu cầu, hỏi Vy đề x…"]
+    S07["S07 · C07 · Hùng: làm lại được, không hoàn tiền"]
     S07 --> D2{"LỰA CHỌN 2"}
     D2 -->|"2A · Đề nghị làm lại miễn phí một lần"| S08
     D2 -->|"2B · Giải thích và để khách giữ ly cũ"| S09
     D2 -->|"2C · Để quản lý trao đổi trực tiếp"| S10
-    S08["S08 · C08 · Mở shot sau khoảng thời gian pha…"]
+    S08["S08 · C08 · Giao ly mới 30%"]
     S08 --> S11
-    S09["S09 · C09 · Vy giải thích đơn cũ, My cầm lại…"]
+    S09["S09 · C09 · My giữ ly cũ"]
     S09 --> S11
-    S10["S10 · C10 · Hùng mời My sang mép quầy nói riê…"]
+    S10["S10 · C10 · Hùng nói riêng với My"]
     S10 --> S11
-    S11["S11 · C11 · Nam đặt tay cạnh POS, Vy quay về…"]
+    S11["S11 · C11 · Nam hỏi: xong chưa?"]
     S11 --> S12
-    S12["S12 · C12 · Nam chỉ menu, Vy đưa ngón tay lên…"]
+    S12["S12 · C12 · Từ giờ nhắc lại đường, đá"]
     S12 --> S13
-    S13["S13 · C13 · Vy nhìn POS, cười xã giao với khá…"]
+    S13["S13 · C13 · Thượng đế cũng bấm nhầm"]
     S13 --> END_T02
     END_T02(["KẾT TẬP 02 · chung cho 9 đường"])
 ```
