@@ -46,6 +46,20 @@ flowchart TD
 
 ### Tuyến nhân vật
 
+01 / Nhân vật – khóa nhận diện
+
+**CH01 | Trần Khánh Vy – nữ chính**  
+Nữ, 20 tuổi, 160 cm, 48 kg; người nhỏ, vai hẹp, da sáng trung tính, mặt trái xoan, mắt nâu đen tròn vừa, mũi nhỏ thẳng, môi hồng tự nhiên, tóc đen dài 42 cm buộc đuôi ngựa thấp, mái thưa. Áo polo kem #F3E7D1, tạp dề canvas xanh #284D40 dài tới gối, bảng tên trắng KHÁNH VY bên ngực trái, jeans đen, sneaker trắng. Không đổi tóc, bảng tên hoặc tay thuận phải. Giọng nữ miền Nam nhẹ, nhanh vừa; cười mím, nhướng một bên mày khi nghi ngờ. Muốn giữ thu nhập và lịch học; giấu nỗi lo mất ca. VO tỉnh bơ, đối lập vẻ lễ phép.
+
+**CH02 | Bảo Trân – nhân viên lâu năm**  
+Nữ, 23 tuổi, 165 cm, 52 kg; dáng thanh mảnh, da be ấm, mặt hơi dài, mắt nâu xếch nhẹ, mũi thẳng, môi màu đào. Tóc nâu hạt dẻ buộc cao, móng ngắn hồng nhạt; áo polo kem, tạp dề xanh đậm, bảng tên viền vàng BẢO TRÂN, quần đen, giày đen. Không đeo trang sức lủng lẳng khi pha chế. Giọng miền Nam, kéo dài âm cuối khi né tránh; cười xã giao, vuốt dây tạp dề lúc căng thẳng. Muốn được lên ca trưởng; biết quy trình nhưng sợ bị ghi lỗi.
+
+**CH03 | Anh Hùng – quản lý**  
+Nam, 29 tuổi, 174 cm, 77 kg; vai rộng, bụng nhẹ, da vàng ấm, mặt vuông mềm, mắt nâu, tóc đen rẽ ngôi 7/3, kính chữ nhật đen. Sơ mi xanh xám #70828B tay xắn, kaki đen, giày đen, đồng hồ bạc tay trái. Giọng nam miền Nam trung trầm, nói gọn; chỉnh kính trước khi thay đổi ý kiến. Ưu tiên doanh thu và tốc độ, thường tin nhân viên cũ; sợ chủ quán thấy ca vận hành thiếu ổn định.
+
+**CH04 | Đức Nam – đồng nghiệp**  
+Nam, 21 tuổi, 178 cm, 65 kg; dáng gầy, da trung tính, mặt thuôn, mắt nâu, kính tròn gọng đen, tóc đen xoăn nhẹ, không râu. Polo kem, tạp dề xanh, bảng tên ĐỨC NAM, quần đen, sneaker xám. Giọng nam miền Nam nhẹ, hay nói nhỏ như bình luận thể thao; liếc màn hình rồi nhìn Vy. Muốn ca làm yên ổn, biết nhiều việc nhưng ngại đối đầu; sẽ giúp nếu được hỏi cụ thể.
+
 02 / Bối cảnh & đạo cụ
 
 **E01 | Quầy nhận đơn – pha chế**  
@@ -236,20 +250,6 @@ Ngày đầu đi làm, ngày đầu bị đổ lỗi
 Đơn 027 yêu cầu 30% đường nhưng tem ly ghi 70%. Trân đã pha ly, Vy mới nhận ca giao đồ. Hùng yêu cầu giải thích trước khi khách quay lại. Mục tiêu: không giao nhầm, làm rõ trách nhiệm, giữ quan hệ ca làm.
 
 13 cảnh/13 shot duy nhất • 2 quyết định • 6 nhánh • 9 đường chơi • 70 giây/lượt (chưa tính UI). Tất cả nhân vật và quán đều hư cấu.
-
-01 / Nhân vật – khóa nhận diện
-
-**CH01 | Trần Khánh Vy – nữ chính**  
-Nữ, 20 tuổi, 160 cm, 48 kg; người nhỏ, vai hẹp, da sáng trung tính, mặt trái xoan, mắt nâu đen tròn vừa, mũi nhỏ thẳng, môi hồng tự nhiên, tóc đen dài 42 cm buộc đuôi ngựa thấp, mái thưa. Áo polo kem #F3E7D1, tạp dề canvas xanh #284D40 dài tới gối, bảng tên trắng KHÁNH VY bên ngực trái, jeans đen, sneaker trắng. Không đổi tóc, bảng tên hoặc tay thuận phải. Giọng nữ miền Nam nhẹ, nhanh vừa; cười mím, nhướng một bên mày khi nghi ngờ. Muốn giữ thu nhập và lịch học; giấu nỗi lo mất ca. VO tỉnh bơ, đối lập vẻ lễ phép.
-
-**CH02 | Bảo Trân – nhân viên lâu năm**  
-Nữ, 23 tuổi, 165 cm, 52 kg; dáng thanh mảnh, da be ấm, mặt hơi dài, mắt nâu xếch nhẹ, mũi thẳng, môi màu đào. Tóc nâu hạt dẻ buộc cao, móng ngắn hồng nhạt; áo polo kem, tạp dề xanh đậm, bảng tên viền vàng BẢO TRÂN, quần đen, giày đen. Không đeo trang sức lủng lẳng khi pha chế. Giọng miền Nam, kéo dài âm cuối khi né tránh; cười xã giao, vuốt dây tạp dề lúc căng thẳng. Muốn được lên ca trưởng; biết quy trình nhưng sợ bị ghi lỗi.
-
-**CH03 | Anh Hùng – quản lý**  
-Nam, 29 tuổi, 174 cm, 77 kg; vai rộng, bụng nhẹ, da vàng ấm, mặt vuông mềm, mắt nâu, tóc đen rẽ ngôi 7/3, kính chữ nhật đen. Sơ mi xanh xám #70828B tay xắn, kaki đen, giày đen, đồng hồ bạc tay trái. Giọng nam miền Nam trung trầm, nói gọn; chỉnh kính trước khi thay đổi ý kiến. Ưu tiên doanh thu và tốc độ, thường tin nhân viên cũ; sợ chủ quán thấy ca vận hành thiếu ổn định.
-
-**CH04 | Đức Nam – đồng nghiệp**  
-Nam, 21 tuổi, 178 cm, 65 kg; dáng gầy, da trung tính, mặt thuôn, mắt nâu, kính tròn gọng đen, tóc đen xoăn nhẹ, không râu. Polo kem, tạp dề xanh, bảng tên ĐỨC NAM, quần đen, sneaker xám. Giọng nam miền Nam nhẹ, hay nói nhỏ như bình luận thể thao; liếc màn hình rồi nhìn Vy. Muốn ca làm yên ổn, biết nhiều việc nhưng ngại đối đầu; sẽ giúp nếu được hỏi cụ thể.
 
 ### Ghi chú lệch chuẩn
 

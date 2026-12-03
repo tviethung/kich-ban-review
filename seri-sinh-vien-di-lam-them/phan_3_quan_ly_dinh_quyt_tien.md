@@ -27,7 +27,7 @@ flowchart TD
     S07["S07 · C07 · Thảo hỏi Vy muốn xử lý sao"]
     S07 --> D2{"LỰA CHỌN 2"}
     D2 -->|"2A · Yêu cầu xác nhận bằng phiếu"| S08
-    D2 -->|"2B · Đề xuất quy trình ca phát sinh cho cả…"| S09
+    D2 -->|"2B · Đề xuất quy trình ca phát sinh cho cả nhóm"| S09
     D2 -->|"2C · Trao đổi riêng với chủ quán"| S10
     S08["S08 · C08 · Xác nhận giờ thực tế"]
     S08 --> S11
@@ -45,6 +45,20 @@ flowchart TD
 ```
 
 ### Tuyến nhân vật
+
+01 / Nhân vật – khóa nhận diện
+
+**CH01 | Trần Khánh Vy – nữ chính**  
+Nữ, 20 tuổi, 160 cm, 48 kg; người nhỏ, vai hẹp, da sáng trung tính, mặt trái xoan, mắt nâu đen tròn vừa, mũi nhỏ thẳng, môi hồng tự nhiên, tóc đen dài 42 cm buộc đuôi ngựa thấp, mái thưa. Áo polo kem #F3E7D1, tạp dề canvas xanh #284D40 dài tới gối, bảng tên trắng KHÁNH VY bên ngực trái, jeans đen, sneaker trắng. Không đổi tóc, bảng tên hoặc tay thuận phải. Giọng nữ miền Nam nhẹ, nhanh vừa; cười mím, nhướng một bên mày khi nghi ngờ. Muốn giữ thu nhập và lịch học; giấu nỗi lo mất ca. VO tỉnh bơ, đối lập vẻ lễ phép.
+
+**CH03 | Anh Hùng – quản lý**  
+Nam, 29 tuổi, 174 cm, 77 kg; vai rộng, bụng nhẹ, da vàng ấm, mặt vuông mềm, mắt nâu, tóc đen rẽ ngôi 7/3, kính chữ nhật đen. Sơ mi xanh xám #70828B tay xắn, kaki đen, giày đen, đồng hồ bạc tay trái. Giọng nam miền Nam trung trầm, nói gọn; chỉnh kính trước khi thay đổi ý kiến. Ưu tiên doanh thu và tốc độ, thường tin nhân viên cũ; sợ chủ quán thấy ca vận hành thiếu ổn định.
+
+**CH04 | Đức Nam – đồng nghiệp**  
+Nam, 21 tuổi, 178 cm, 65 kg; dáng gầy, da trung tính, mặt thuôn, mắt nâu, kính tròn gọng đen, tóc đen xoăn nhẹ, không râu. Polo kem, tạp dề xanh, bảng tên ĐỨC NAM, quần đen, sneaker xám. Giọng nam miền Nam nhẹ, hay nói nhỏ như bình luận thể thao; liếc màn hình rồi nhìn Vy. Muốn ca làm yên ổn, biết nhiều việc nhưng ngại đối đầu; sẽ giúp nếu được hỏi cụ thể.
+
+**CH05 | Chị Thảo – chủ quán**  
+Nữ, 35 tuổi, 163 cm, 54 kg; vóc dáng cân đối, da be trung tính, mặt góc cạnh nhẹ, mắt nâu sâu, tóc bob đen thẳng ngang cằm, môi đỏ đất nhạt. Blazer be #CBBDA7, áo trắng, quần âu nâu, loafer nâu; bút đen cài túi. Giọng nữ miền Nam rõ, điềm tĩnh; nhìn trực diện, gõ bút một lần trước khi kết luận. Muốn khách quay lại và quy trình rõ ràng; không bênh người quen nếu thiếu căn cứ.
 
 02 / Bối cảnh & đạo cụ
 
@@ -239,20 +253,6 @@ Lương em đâu, anh Hùng?
 Ca Vy kết thúc 21h, Hùng yêu cầu ở lại dọn thêm 30 phút nhưng bảng ca chưa có mục phát sinh. Vy có bài kiểm tra sáng hôm sau. Mục tiêu: xác nhận thời gian, công việc và phương án bàn giao, không tự khẳng định quyền lợi pháp lý chưa kiểm chứng.
 
 13 cảnh/13 shot duy nhất • 2 quyết định • 6 nhánh • 9 đường chơi • 70 giây/lượt (chưa tính UI). Tất cả nhân vật và quán đều hư cấu.
-
-01 / Nhân vật – khóa nhận diện
-
-**CH01 | Trần Khánh Vy – nữ chính**  
-Nữ, 20 tuổi, 160 cm, 48 kg; người nhỏ, vai hẹp, da sáng trung tính, mặt trái xoan, mắt nâu đen tròn vừa, mũi nhỏ thẳng, môi hồng tự nhiên, tóc đen dài 42 cm buộc đuôi ngựa thấp, mái thưa. Áo polo kem #F3E7D1, tạp dề canvas xanh #284D40 dài tới gối, bảng tên trắng KHÁNH VY bên ngực trái, jeans đen, sneaker trắng. Không đổi tóc, bảng tên hoặc tay thuận phải. Giọng nữ miền Nam nhẹ, nhanh vừa; cười mím, nhướng một bên mày khi nghi ngờ. Muốn giữ thu nhập và lịch học; giấu nỗi lo mất ca. VO tỉnh bơ, đối lập vẻ lễ phép.
-
-**CH03 | Anh Hùng – quản lý**  
-Nam, 29 tuổi, 174 cm, 77 kg; vai rộng, bụng nhẹ, da vàng ấm, mặt vuông mềm, mắt nâu, tóc đen rẽ ngôi 7/3, kính chữ nhật đen. Sơ mi xanh xám #70828B tay xắn, kaki đen, giày đen, đồng hồ bạc tay trái. Giọng nam miền Nam trung trầm, nói gọn; chỉnh kính trước khi thay đổi ý kiến. Ưu tiên doanh thu và tốc độ, thường tin nhân viên cũ; sợ chủ quán thấy ca vận hành thiếu ổn định.
-
-**CH04 | Đức Nam – đồng nghiệp**  
-Nam, 21 tuổi, 178 cm, 65 kg; dáng gầy, da trung tính, mặt thuôn, mắt nâu, kính tròn gọng đen, tóc đen xoăn nhẹ, không râu. Polo kem, tạp dề xanh, bảng tên ĐỨC NAM, quần đen, sneaker xám. Giọng nam miền Nam nhẹ, hay nói nhỏ như bình luận thể thao; liếc màn hình rồi nhìn Vy. Muốn ca làm yên ổn, biết nhiều việc nhưng ngại đối đầu; sẽ giúp nếu được hỏi cụ thể.
-
-**CH05 | Chị Thảo – chủ quán**  
-Nữ, 35 tuổi, 163 cm, 54 kg; vóc dáng cân đối, da be trung tính, mặt góc cạnh nhẹ, mắt nâu sâu, tóc bob đen thẳng ngang cằm, môi đỏ đất nhạt. Blazer be #CBBDA7, áo trắng, quần âu nâu, loafer nâu; bút đen cài túi. Giọng nữ miền Nam rõ, điềm tĩnh; nhìn trực diện, gõ bút một lần trước khi kết luận. Muốn khách quay lại và quy trình rõ ràng; không bênh người quen nếu thiếu căn cứ.
 
 ### Ghi chú lệch chuẩn
 

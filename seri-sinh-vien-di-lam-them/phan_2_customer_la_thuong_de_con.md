@@ -46,6 +46,20 @@ flowchart TD
 
 ### Tuyến nhân vật
 
+01 / Nhân vật – khóa nhận diện
+
+**CH01 | Trần Khánh Vy – nữ chính**  
+Nữ, 20 tuổi, 160 cm, 48 kg; người nhỏ, vai hẹp, da sáng trung tính, mặt trái xoan, mắt nâu đen tròn vừa, mũi nhỏ thẳng, môi hồng tự nhiên, tóc đen dài 42 cm buộc đuôi ngựa thấp, mái thưa. Áo polo kem #F3E7D1, tạp dề canvas xanh #284D40 dài tới gối, bảng tên trắng KHÁNH VY bên ngực trái, jeans đen, sneaker trắng. Không đổi tóc, bảng tên hoặc tay thuận phải. Giọng nữ miền Nam nhẹ, nhanh vừa; cười mím, nhướng một bên mày khi nghi ngờ. Muốn giữ thu nhập và lịch học; giấu nỗi lo mất ca. VO tỉnh bơ, đối lập vẻ lễ phép.
+
+**CH03 | Anh Hùng – quản lý**  
+Nam, 29 tuổi, 174 cm, 77 kg; vai rộng, bụng nhẹ, da vàng ấm, mặt vuông mềm, mắt nâu, tóc đen rẽ ngôi 7/3, kính chữ nhật đen. Sơ mi xanh xám #70828B tay xắn, kaki đen, giày đen, đồng hồ bạc tay trái. Giọng nam miền Nam trung trầm, nói gọn; chỉnh kính trước khi thay đổi ý kiến. Ưu tiên doanh thu và tốc độ, thường tin nhân viên cũ; sợ chủ quán thấy ca vận hành thiếu ổn định.
+
+**CH04 | Đức Nam – đồng nghiệp**  
+Nam, 21 tuổi, 178 cm, 65 kg; dáng gầy, da trung tính, mặt thuôn, mắt nâu, kính tròn gọng đen, tóc đen xoăn nhẹ, không râu. Polo kem, tạp dề xanh, bảng tên ĐỨC NAM, quần đen, sneaker xám. Giọng nam miền Nam nhẹ, hay nói nhỏ như bình luận thể thao; liếc màn hình rồi nhìn Vy. Muốn ca làm yên ổn, biết nhiều việc nhưng ngại đối đầu; sẽ giúp nếu được hỏi cụ thể.
+
+**CH06 | Hà My – khách hàng tập 02**  
+Nữ, 24 tuổi, 162 cm, 53 kg; dáng vừa, da sáng ấm, mặt tròn, mắt nâu, tóc đen nâu dài qua vai uốn nhẹ, son cam đất. Áo sơ mi hồng phấn, chân váy jeans dài qua gối, giày bệt kem, túi tote nâu nhạt; điện thoại ốp tím. Giọng nữ miền Nam hơi cao, nói nhanh khi vội; thường nhìn màn hình rồi chỉ vào ly. Muốn uống ít ngọt trước giờ học, quên yêu cầu ban đầu; không phải kẻ lừa đảo. Khi thấy thông tin rõ sẽ cân nhắc thỏa hiệp.
+
 02 / Bối cảnh & đạo cụ
 
 **E01 | Quầy nhận đơn – pha chế**  
@@ -239,20 +253,6 @@ Khách hàng là thượng đế, em là gì?
 Hà My đã đặt đơn 041 qua app với 70% đường; uống một ngụm rồi yêu cầu đổi sang 30% và hoàn tiền. Vy phải lắng nghe, xác minh yêu cầu và không tự ý quyết định hoàn tiền. Chính sách trong phim: làm lại một lần nếu quản lý duyệt, không dùng lại ly đã uống.
 
 13 cảnh/13 shot duy nhất • 2 quyết định • 6 nhánh • 9 đường chơi • 70 giây/lượt (chưa tính UI). Tất cả nhân vật và quán đều hư cấu.
-
-01 / Nhân vật – khóa nhận diện
-
-**CH01 | Trần Khánh Vy – nữ chính**  
-Nữ, 20 tuổi, 160 cm, 48 kg; người nhỏ, vai hẹp, da sáng trung tính, mặt trái xoan, mắt nâu đen tròn vừa, mũi nhỏ thẳng, môi hồng tự nhiên, tóc đen dài 42 cm buộc đuôi ngựa thấp, mái thưa. Áo polo kem #F3E7D1, tạp dề canvas xanh #284D40 dài tới gối, bảng tên trắng KHÁNH VY bên ngực trái, jeans đen, sneaker trắng. Không đổi tóc, bảng tên hoặc tay thuận phải. Giọng nữ miền Nam nhẹ, nhanh vừa; cười mím, nhướng một bên mày khi nghi ngờ. Muốn giữ thu nhập và lịch học; giấu nỗi lo mất ca. VO tỉnh bơ, đối lập vẻ lễ phép.
-
-**CH03 | Anh Hùng – quản lý**  
-Nam, 29 tuổi, 174 cm, 77 kg; vai rộng, bụng nhẹ, da vàng ấm, mặt vuông mềm, mắt nâu, tóc đen rẽ ngôi 7/3, kính chữ nhật đen. Sơ mi xanh xám #70828B tay xắn, kaki đen, giày đen, đồng hồ bạc tay trái. Giọng nam miền Nam trung trầm, nói gọn; chỉnh kính trước khi thay đổi ý kiến. Ưu tiên doanh thu và tốc độ, thường tin nhân viên cũ; sợ chủ quán thấy ca vận hành thiếu ổn định.
-
-**CH04 | Đức Nam – đồng nghiệp**  
-Nam, 21 tuổi, 178 cm, 65 kg; dáng gầy, da trung tính, mặt thuôn, mắt nâu, kính tròn gọng đen, tóc đen xoăn nhẹ, không râu. Polo kem, tạp dề xanh, bảng tên ĐỨC NAM, quần đen, sneaker xám. Giọng nam miền Nam nhẹ, hay nói nhỏ như bình luận thể thao; liếc màn hình rồi nhìn Vy. Muốn ca làm yên ổn, biết nhiều việc nhưng ngại đối đầu; sẽ giúp nếu được hỏi cụ thể.
-
-**CH06 | Hà My – khách hàng tập 02**  
-Nữ, 24 tuổi, 162 cm, 53 kg; dáng vừa, da sáng ấm, mặt tròn, mắt nâu, tóc đen nâu dài qua vai uốn nhẹ, son cam đất. Áo sơ mi hồng phấn, chân váy jeans dài qua gối, giày bệt kem, túi tote nâu nhạt; điện thoại ốp tím. Giọng nữ miền Nam hơi cao, nói nhanh khi vội; thường nhìn màn hình rồi chỉ vào ly. Muốn uống ít ngọt trước giờ học, quên yêu cầu ban đầu; không phải kẻ lừa đảo. Khi thấy thông tin rõ sẽ cân nhắc thỏa hiệp.
 
 ### Ghi chú lệch chuẩn
 
