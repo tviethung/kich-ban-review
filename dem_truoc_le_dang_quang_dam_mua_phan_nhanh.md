@@ -1,4 +1,4 @@
-# KỊCH BẢN PHÂN NHÁNH — ĐÊM TRƯỚC LỄ ĐĂNG QUANG ĐẪM MƯA (BẢN PHÂN NHÁNH)
+# KỊCH BẢN PHÂN NHÁNH — ĐÊM TRƯỚC LỄ ĐĂNG QUANG ĐẪM MÁU (BẢN PHÂN NHÁNH)
 
 > Phát triển từ bản gốc 1:1 `dem_truoc_le_dang_quang_dam_mua.md`; bản gốc giữ nguyên trên trang.
 

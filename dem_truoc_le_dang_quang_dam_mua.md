@@ -1,4 +1,4 @@
-# KỊCH BẢN PHÂN NHÁNH — ĐÊM TRƯỚC LỄ ĐĂNG QUANG ĐẪM MƯA
+# KỊCH BẢN PHÂN NHÁNH — ĐÊM TRƯỚC LỄ ĐĂNG QUANG ĐẪM MÁU
 
 > Chuyển 1:1 từ `C:\Users\dan-ryu\phanh.kich ban fmv game\Đêm Trước Lễ Đăng Quang Đẫm Mưa (Cu.txt` sang khung Mức 1. Không thêm cảnh, lựa chọn, cờ hay kết. Mục nào bản gốc chưa có ghi "(bản gốc chưa ghi)".
 
