@@ -8,7 +8,7 @@
 | Thể loại · cơ chế | Hài hước đời thường • Tương tác • Động viên • Không phán xét · 6 phần × 3 tập, mỗi tập chọn A/B/C (Lên tiếng / Quan sát / Ranh giới), nhánh hội tụ ở tập kế |
 | Chế độ trạng thái | bản gốc: history A/B/C + đếm L/Q/R → tổng kết E01/E02/E03 ở cuối Phần 4 và Phần 6; chưa chốt `house`/`free` (port game cần 1–3 cờ) |
 
-**Cấu trúc 6 phần**
+**Cấu trúc 9 phần**
 
 1. [PHẦN 1 · Đi chợ – Không ai có thể ép giá](./seri-toi-dam-ban-dam-khong/phan_1_di_cho.md) — Tập 01 Trả giá · Tập 02 Hàng không tươi · Tập 03 Bị dòm ngó / bị đẩy hàng
 2. [PHẦN 2 · Đi làm – Rắn chúa cũng phải chịu thua](./seri-toi-dam-ban-dam-khong/phan_2_di_lam.md) — Tập 04 Sếp giao việc lúc gần hết giờ · Tập 05 Đồng nghiệp nhờ việc ngoài phạm vi · Tập 06 Muốn về đúng giờ nhưng bị kéo lại
@@ -16,6 +16,9 @@
 4. [PHẦN 4 · Đi chơi – Thảnh thơi vô cùng](./seri-toi-dam-ban-dam-khong/phan_4_di_choi.md) — Tập 10 Cả nhóm chọn quán bạn không thích · Tập 11 Tới lúc chia tiền · Tập 12 Muốn về sớm nhưng ngại
 5. [PHẦN 5 · Hẹn Hò – Hò hẹn](./seri-toi-dam-ban-dam-khong/phan_5_hen_ho.md) — Tập 13 Ai sẽ nhắn tin trước? · Tập 14 Buổi hẹn không như tưởng tượng · Tập 15 Từ chối lời tỏ tình
 6. [PHẦN 6 · Ra ngoài 1 mình là điều quá giản đơn](./seri-toi-dam-ban-dam-khong/phan_6_ra_ngoai_1_minh_la_dieu_qua_gian_don.md) — Tập 16 Đi ăn một mình · Tập 17 Nhờ người lạ chụp ảnh · Tập 18 Đi xem phim một mình
+7. [PHẦN 7 · Trên mạng](./seri-toi-dam-ban-dam-khong/phan_7_tren_mang.md) — Tập 19 Online không có nghĩa là rảnh! · Tập 20 Ảnh của tôi, sao tôi không được quyết định? · Tập 21 Quà miễn phí hay học phí cuộc đời? *(V2)*
+8. [PHẦN 8 · Về nhà](./seri-toi-dam-ban-dam-khong/phan_8_ve_nha.md) — Tập 22 Con nhà người ta lại xuất hiện · Tập 23 Con cũng có việc của con mà! · Tập 24 Bao giờ cho dì ăn cưới? *(V2)*
+9. [PHẦN 9 · Đi phỏng vấn](./seri-toi-dam-ban-dam-khong/phan_9_di_phong_van.md) — Tập 25 Chưa đi làm đã hỏi lương? · Tập 26 Tuyển nhân viên hay tuyển người làm miễn phí? · Tập 27 Công ty cần người, hay cần người biết nghe lời? *(V2)*
 
 ---
 
@@ -452,6 +455,76 @@ Lượt chơi mẫu • nhập vai An
 Tôi chọn 1.1A → 1.2B → 1.3C → 2.1A → 2.2C → 2.3B → 3.1C → 3.2A → 3.3B → 4.1C → 4.2A → 4.3C. Tôi trả 22.000đ cho rau, 20.000đ cho cà chua, từ chối nấm, còn 58.000đ. Tôi hỏi hạn banner, từ chối việc ngoài phạm vi nhưng ở lại rà một hạng mục; học bằng cách hỏi bạn, chia lại việc nhóm, giữ bản phác. Tôi ăn riêng rồi gặp bạn ở quán tráng miệng, trả 50.000đ phần mình tại quán, sau đó về lúc 21:00. Tổng L=4, Q=3, R=5 → E03. Chi phí món ăn riêng trước khi gặp lại không xác định, không tự tính thêm.
 
 Sản xuất: bản này có lời thoại, hành động và shot ID; chưa tạo hình reference thực tế, clip, prompt tiếng Anh riêng cho mỗi shot hoặc engine tương tác.
+
+## MASTER BIBLE BỔ SUNG PHẦN 7–9 (V2)
+
+**HỒ SƠ DÙNG CHUNG  /  PHẦN 7–9**
+
+MASTER BIBLE BỔ SUNG V2
+
+Giữ bộ nhận diện phần 1–6. Tài liệu này chỉ bổ sung và cập nhật asset, hành vi, cờ cho tập 19–27.
+
+**MỤC ĐÍCH**  Không thay Master Bible cũ chưa được đối chiếu đầy đủ. Khóa mã P41, tách P56, khai báo P52–P57; nếu asset đã duyệt khác kích thước đề xuất, giữ asset gốc. Các file Word phần 7–9 chứa hồ sơ chi tiết tương ứng.
+
+**Nguyễn Mai An | Nhân vật người chơi**  Nữ Việt Nam, 22 tuổi, 162 cm, sinh viên năm cuối kiêm thực tập thiết kế bán thời gian. Dáng trung bình hơi nhỏ, vai xuôi; mặt oval, má tròn nhẹ, mắt nâu đen hình hạnh nhân, lông mày ngang mềm, mũi nhỏ sống thấp, môi hồng tự nhiên, da trung bình sáng tông ấm. Tóc đen nâu ngang vai, ngôi lệch trái 6:4, một lọn kẹp sau tai trái; nốt ruồi nhỏ dưới mắt phải, kẹp đen. Hay quan sát, VO hài khô, ngại làm phiền nhưng biết rõ giới hạn. Khi ngại, ngón cái chạm ngón trỏ, hạ mắt 0,5 giây rồi nhìn lại. Giọng nữ Bắc nhẹ, rõ; không diễn quá mức. Động cơ: giữ quan hệ, tiền bạc, quyền riêng tư và thời gian học/làm.
+
+**PHẦN 7**  AN-N: áo thun cotton kem cổ tròn, cardigan sage #638C78, quần dài mặc nhà xám nhạt, dép vải kem. Tóc, kẹp, nốt ruồi và P13 giữ mẫu cũ.
+
+**PHẦN 8**  AN-H: áo polo len kem cổ mở vừa, quần jeans xanh vừa, dép vải trong nhà (sneaker trắng chỉ khi ở ngoài), túi P41; tóc, kẹp, nốt ruồi, P13 như cũ.
+
+**PHẦN 9**  AN-W: sơ mi xanh nhạt, quần âu than, loafer đen, tote đen P56; tóc, kẹp, nốt ruồi, P13 như cũ.
+
+**HÀNH VI**  NPC quá đáng hơn nhưng vẫn là người đời thường: Khoa muốn cả nhóm nghe mình, dì Lan tự ái khi bị phản đối, mẹ Hòa có thể thương con mà vẫn áp đặt, Hà coi việc làm là đòn bẩy. Phản kháng không mặc định thắng; nhẫn nhịn có chi phí thời gian hoặc ranh giới. Không tạo tiếng cười thu sẵn, không giảng bài giữa cảnh.
+
+Mã đạo cụ bổ sung / đồng bộ
+
+**P41**  TÚI CANVAS BE – mã cũ, bổ sung Master Bible: vải cotton canvas màu be, dáng chữ nhật khoảng 34 × 37 × 8 cm, quai vai mềm dài khoảng 60 cm, không logo, mặt vải nhám, miệng túi mở. Ưu tiên giữ đúng model cũ nếu đã có; kích thước là đề xuất khi chưa có model. Phần 8 treo lưng ghế trái suốt cảnh, không tự đổi sang tote đen.
+
+**P43**  Laptop cá nhân xám nhôm mờ 13 inch (30 × 21 cm); mở/đóng theo action. Màn hình có bản nháp hư cấu; UI không hiện dữ liệu thật. Được mang sang nhà bố mẹ trong đoạn cắt ngày.
+
+**P46**  Giỏ rau nhựa đan sage 32 × 24 × 12 cm, rau xanh sạch, một rổ phụ nhỏ. Rau đầy → mẹ làm hết / An làm hết / nửa giỏ theo 23A/B/C. Giữ trạng thái thực tế ở quầy, không tự đầy trở lại.
+
+**P50**  Hai bản tờ test A4: 01 poster, 03 biến thể kích thước, file chỉnh sửa; quyền sử dụng ban đầu trống. 26A ghi tối đa 2 giờ, chỉ đánh giá, không dùng thương mại, hạn 21h thứ Hai; 26B trả đề; 26C giữ bản chưa chỉnh để đọc. Không có bài đã làm.
+
+**P51**  Tờ mô tả vị trí/lịch A4 trắng, mục lương để trống lúc đầu. Tập 27 hiện hai tối cuối tuần 18–21h; chỉ END02 ghi Chủ nhật chuyển thứ Tư. Chưa phải hợp đồng.
+
+**P52**  Bộ bữa tối: bát sứ trắng 14 cm, đĩa sứ kem 19 cm, đũa gỗ 23 cm, khay gỗ 30 × 22 cm. 19A/C còn ấm, 19B nguội do làm lịch; gom lên khay ở tập 21. Không sinh thêm món.
+
+**P53**  Gương để bàn 20 × 28 cm, khung gỗ sáng, chân gập; đặt cạnh bàn, cao vừa tầm An cúi nhìn. Phản chiếu khớp mặt, không sinh người khác.
+
+**P54**  Thiết bị gọi của Khoa/Linh + đồ bàn riêng: smartphone đặt giá hoặc webcam laptop, sổ A5 và bút Khoa. Khung video/biểu tượng gọi là UI 2D; dùng footage tile toàn khung thực sự đã tính shot. Không dùng hai người nói cùng lúc.
+
+**P55**  Khăn bếp cotton xám 25 × 25 cm, đặt mép quầy; An lau tay nhánh 23B rồi đặt lại. Rổ phụ đi kèm P46; không tự xuất hiện giữa bàn.
+
+**P56**  Tote đen AN-W, vải canvas dày hoặc da mềm theo reference cũ; khoảng 35 × 28 × 10 cm, quai vai trái, không logo. Đặt cạnh chân trái ở 25–27; cuối 27 chứa CV/đề nếu đã nhận, P13.
+
+**P57**  Điện thoại của dì Lan, ốp nâu nhạt 15 × 7 cm; ảnh người quen/mai mối hư cấu chèn UI, không sinh ảnh người thật. Cầm tay phải, đặt cạnh cốc, chỉ gửi ảnh ở 24B.
+
+Điều kiện phân nhánh và kết thúc
+
+| Cờ cũ / mới | Ảnh hưởng phát thực tế |
+|---|---|
+| history[19] / net_reply | Ba HK lời Khoa ở E20. |
+| history[20] / photo_status / support_contact | E21 gọi Linh riêng hoặc nhóm; giữ ảnh đã gỡ/giữ/bỏ thẻ. |
+| history[21] / source_checked | E25 mở đầu tự xác minh hoặc hỏi lại nguồn. |
+| history[22] / family_compare | Ba lời mở đầu dì ở E24-HK04–06. |
+| history[23] / assignment_status / veg_state | Ba cảnh nối E24-HK01–03; E25 không gán bài đã nộp nếu chưa có xác nhận. |
+| history[24] / family_privacy | Tin mẹ khác nhau tại E25; không gán tình trạng yêu đương. |
+| history[25] / job_info | Ba câu hỏi quyền lợi ở E27-HK01–03. |
+| history[26] / job_test | E27B → END02/03/04; P50 đúng bản, hạn không tự đổi. |
+| history[27] / ending_id | Chọn A → END01; B → theo 26; C → END05. job_offer=false tất cả. |
+
+| KẾT THÚC | ĐIỀU KIỆN | TỔ HỢP |
+|---|---|---|
+| END01 | 27A | 6561 |
+| END02 | 27B + 26A | 2187 |
+| END03 | 27B + 26B | 2187 |
+| END04 | 27B + 26C | 2187 |
+| END05 | 27C | 6561 |
+
+**L/Q/R**  Dấu mốc lên tiếng, quan sát, giữ ranh giới; không xếp hạng, không dùng để ép kết thúc. Mỗi tập commit marker một lần. Tất cả điều kiện phát lấy từ JSON V2; số tổ hợp không phải số clip khác nhau.
+
+**CONTINUITY**  Không nhắc ký ức chưa xảy ra. Hai điểm chuyển phần là cắt thời gian có chủ đích. Người bắt đầu ở phần 8/9 độc lập không có history trước: không hiển thị hồi tưởng cũ; ở phần 9 dùng E25-HK02.
 
 ### Ghi chú lệch chuẩn
 
