@@ -3,9 +3,9 @@
 > Kịch bản sản xuất V3 · Dialogue Lock. Mỗi HK là một video hậu kỳ; các S## là clip ngắn ghép bên trong. Chỉ dựng HK có mã; giới hạn 17 HK tính cả mọi phương án, gồm cả cảnh tự động GATE. UI TEXT chỉ hiển thị, không đọc.
 
 
-**Thể loại:** Live-action 9:16 · BL công sở · tương tác 2 điểm chọn (mỗi lựa chọn 3 phương án) · 9 HK / 24 shot.
+**Thể loại:** Live-action 9:16 · BL công sở · tương tác · 9 HK / 24 shot.
 
-**Cơ chế:** Mục tiêu: Gây ấn tượng bằng năng lực, giữ bình tĩnh khi gặp sếp mới. Xung đột: Sự cố cà phê và bản brief thử sức khiến Yu-jin lo bị đánh giá sai. GATE tự động chỉ phát đúng một nhánh; UI 2–3 phương án hợp lệ.
+**Cơ chế:** Mục tiêu: Gây ấn tượng bằng năng lực, giữ bình tĩnh khi gặp sếp mới. Xung đột: Sự cố cà phê và bản brief thử sức khiến Yu-jin lo bị đánh giá sai. GATE tự động chỉ phát đúng một nhánh theo trạng thái; HK UI là phương án người chơi chọn.
 
 **Cấu trúc:** 9/17 hậu kỳ • 24 shot toàn nhánh • Tổng 2:44 • Lượt chơi thử 1:44–1:44. Nối từ tập trước: xem setup. Trang phục: W01: Seo-jun suit than chì, sơ mi đen; Yu-jin sơ mi trắng, quần be, túi kem, thẻ khách.
 

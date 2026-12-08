@@ -3,9 +3,9 @@
 > Kịch bản sản xuất V3 · Dialogue Lock. Mỗi HK là một video hậu kỳ; các S## là clip ngắn ghép bên trong. Chỉ dựng HK có mã; giới hạn 17 HK tính cả mọi phương án, gồm cả cảnh tự động GATE. UI TEXT chỉ hiển thị, không đọc.
 
 
-**Thể loại:** Live-action 9:16 · BL công sở · tương tác 2 điểm chọn (mỗi lựa chọn 3 phương án) · 15 HK / 30 shot.
+**Thể loại:** Live-action 9:16 · BL công sở · tương tác · 15 HK / 30 shot.
 
-**Cơ chế:** Mục tiêu: Ăn trưa thoải mái, tìm hiểu Seo-jun ngoài công việc. Xung đột: Yu-jin sợ lời mời mang hàm ý ưu ái; Seo-jun vụng về khi trò chuyện. GATE tự động chỉ phát đúng một nhánh; UI 2–3 phương án hợp lệ.
+**Cơ chế:** Mục tiêu: Ăn trưa thoải mái, tìm hiểu Seo-jun ngoài công việc. Xung đột: Yu-jin sợ lời mời mang hàm ý ưu ái; Seo-jun vụng về khi trò chuyện. GATE tự động chỉ phát đúng một nhánh theo trạng thái; HK UI là phương án người chơi chọn.
 
 **Cấu trúc:** 15/17 hậu kỳ • 30 shot toàn nhánh • Tổng 3:39 • Lượt chơi thử 2:07–2:07. Nối từ tập trước: xem setup. Trang phục: W02 giữ nguyên.
 

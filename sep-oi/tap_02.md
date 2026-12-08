@@ -3,9 +3,9 @@
 > Kịch bản sản xuất V3 · Dialogue Lock. Mỗi HK là một video hậu kỳ; các S## là clip ngắn ghép bên trong. Chỉ dựng HK có mã; giới hạn 17 HK tính cả mọi phương án, gồm cả cảnh tự động GATE. UI TEXT chỉ hiển thị, không đọc.
 
 
-**Thể loại:** Live-action 9:16 · BL công sở · tương tác 2 điểm chọn (mỗi lựa chọn 3 phương án) · 12 HK / 27 shot.
+**Thể loại:** Live-action 9:16 · BL công sở · tương tác · 12 HK / 27 shot.
 
-**Cơ chế:** Mục tiêu: Hoàn thành bản nháp và học cách phối hợp với Seo-jun. Xung đột: Deadline và khoảng cách gần khiến Yu-jin dễ mất tập trung; tăng ca cần tự nguyện. GATE tự động chỉ phát đúng một nhánh; UI 2–3 phương án hợp lệ.
+**Cơ chế:** Mục tiêu: Hoàn thành bản nháp và học cách phối hợp với Seo-jun. Xung đột: Deadline và khoảng cách gần khiến Yu-jin dễ mất tập trung; tăng ca cần tự nguyện. GATE tự động chỉ phát đúng một nhánh theo trạng thái; HK UI là phương án người chơi chọn.
 
 **Cấu trúc:** 12/17 hậu kỳ • 27 shot toàn nhánh • Tổng 3:09 • Lượt chơi thử 1:53–1:53. Nối từ tập trước: xem setup. Trang phục: W01 tiếp tục, vệt cà phê đã lau còn mờ; Seo-jun cởi áo suit khi tăng ca.
 

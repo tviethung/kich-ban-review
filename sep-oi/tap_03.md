@@ -3,9 +3,9 @@
 > Kịch bản sản xuất V3 · Dialogue Lock. Mỗi HK là một video hậu kỳ; các S## là clip ngắn ghép bên trong. Chỉ dựng HK có mã; giới hạn 17 HK tính cả mọi phương án, gồm cả cảnh tự động GATE. UI TEXT chỉ hiển thị, không đọc.
 
 
-**Thể loại:** Live-action 9:16 · BL công sở · tương tác 2 điểm chọn (mỗi lựa chọn 3 phương án) · 16 HK / 34 shot.
+**Thể loại:** Live-action 9:16 · BL công sở · tương tác · 16 HK / 34 shot.
 
-**Cơ chế:** Mục tiêu: Về nhà an toàn, xác định mức độ thoải mái khi nhận giúp đỡ. Xung đột: Mưa lớn và ranh giới sếp–nhân viên; không ép đi cùng. GATE tự động chỉ phát đúng một nhánh; UI 2–3 phương án hợp lệ.
+**Cơ chế:** Mục tiêu: Về nhà an toàn, xác định mức độ thoải mái khi nhận giúp đỡ. Xung đột: Mưa lớn và ranh giới sếp–nhân viên; không ép đi cùng. GATE tự động chỉ phát đúng một nhánh theo trạng thái; HK UI là phương án người chơi chọn.
 
 **Cấu trúc:** 16/17 hậu kỳ • 34 shot toàn nhánh • Tổng 3:52 • Lượt chơi thử 1:57–1:57. Nối từ tập trước: xem setup. Trang phục: W01; Seo-jun áo măng tô P05 khoác ngoài vest; Yu-jin sơ mi còn vệt cà phê, túi kem.
 

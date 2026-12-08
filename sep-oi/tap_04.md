@@ -3,9 +3,9 @@
 > Kịch bản sản xuất V3 · Dialogue Lock. Mỗi HK là một video hậu kỳ; các S## là clip ngắn ghép bên trong. Chỉ dựng HK có mã; giới hạn 17 HK tính cả mọi phương án, gồm cả cảnh tự động GATE. UI TEXT chỉ hiển thị, không đọc.
 
 
-**Thể loại:** Live-action 9:16 · BL công sở · tương tác 2 điểm chọn (mỗi lựa chọn 3 phương án) · 16 HK / 34 shot.
+**Thể loại:** Live-action 9:16 · BL công sở · tương tác · 16 HK / 34 shot.
 
-**Cơ chế:** Mục tiêu: Đáp lại sự giúp đỡ bằng cách phù hợp, không nợ tình cảm. Xung đột: Yu-jin mệt sau ngày đầu; Seo-jun bắt đầu chú ý quá mức cần thiết. GATE tự động chỉ phát đúng một nhánh; UI 2–3 phương án hợp lệ.
+**Cơ chế:** Mục tiêu: Đáp lại sự giúp đỡ bằng cách phù hợp, không nợ tình cảm. Xung đột: Yu-jin mệt sau ngày đầu; Seo-jun bắt đầu chú ý quá mức cần thiết. GATE tự động chỉ phát đúng một nhánh theo trạng thái; HK UI là phương án người chơi chọn.
 
 **Cấu trúc:** 16/17 hậu kỳ • 34 shot toàn nhánh • Tổng 3:59 • Lượt chơi thử 2:01–2:02. Nối từ tập trước: xem setup. Trang phục: Đêm W01, sáng hôm sau W02: Seo-jun suit navy sơ mi trắng; Yu-jin cardigan kem, sơ mi xanh nhạt, quần than.
 
@@ -31,6 +31,9 @@ flowchart TD
     S16["S16 · HK16 · Một lời mời ăn trưa"]
     CH1{"LỰA CHỌN 1: Cà phê hôm nay thế nào?"}
     CH2{"LỰA CHỌN 2: Nhắn lại thế nào?"}
+    START(["↪ BẮT ĐẦU TẬP 04 · 2 cửa vào theo lựa chọn tập trước"])
+    START --> S01
+    START --> S02
     S01 --> S03
     S01 --> S05
     S02 --> S04
