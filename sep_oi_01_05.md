@@ -9,7 +9,7 @@
 | Chế độ trạng thái | 3 bộ đếm: C=thiện cảm, T=tin tưởng, I=gần gũi, W=nghề, B=ranh giới; cờ theo tập: FIRST, BRIEF, OT, EDIT, THANK, RIDE, UMBRELLA, COFFEE. Giá trị 0–100, không reset giữa các tập. |
 | Cờ là gì? | Không có cờ đúng/sai. Mỗi lựa chọn cộng/ trừ điểm vào một trục; GATE tự động chọn đúng một HK theo cờ, không hỏi lại. |
 
-**Cấu trúc:** 5 tập đầu · 68 HK · 149 shot · tổng 16:53 footage (tổng 5 tập); lượt chơi thử 1:44–2:07 tùy tập. 24 tập tổng sẽ dùng chung khung này.
+**Cấu trúc:** Hook mở phim (3 giây) + 5 tập đầu · 68 HK · 149 shot · tổng 16:53 footage (tổng 5 tập); lượt chơi thử 1:44–2:07 tùy tập. 24 tập tổng sẽ dùng chung khung này.
 
 ## TỔNG QUAN 5 TẬP
 
