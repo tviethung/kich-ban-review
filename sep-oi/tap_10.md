@@ -149,8 +149,9 @@ Dùng bộ tham chiếu cố định trong 00_Ho_So_Thiet_Lap_MONO_V3.docx. Khô
 
 **Shot 3 — WS · 6 giây**
 - **START:** Seo-jun cầm P03 tay trái, cốc giấy tay phải.
-- **ACTION:** Seo-jun tới bàn Yu-jin, ghế trống. Hye-won cho biết Yu-jin đã đi ăn rồi.
+- **ACTION:** Seo-jun tới bàn Yu-jin, ghế trống. Hye-won cho biết Yu-jin đã đi ăn rồi. Seo-jun đáp gượng, hai cốc vẫn trên tay.
 - **THOẠI/VO:** L01 · 0.3–2.6s | DIALOGUE | Hye-won → Seo-jun: “Yu-jin đi ăn trưa rồi ạ.”
+L02 · 3.0–5.4s | DIALOGUE | Seo-jun → Hye-won: “Tôi chỉ đi ngang qua.”
 - **END:** Seo-jun đứng cạnh bàn trống của Yu-jin, hai cốc trên tay.
 
 **Shot 4 — CU · 7 giây**
@@ -185,7 +186,7 @@ Dùng bộ tham chiếu cố định trong 00_Ho_So_Thiet_Lap_MONO_V3.docx. Khô
 **Shot 1 — MCU/CU · 8 giây**
 - **START:** Cốc giấy trên bàn Yu-jin; Seo-jun cầm P03 đứng cạnh.
 - **ACTION:** Seo-jun nhìn ghế trống: [lời/chữ khóa bên dưới] Anh thở ra, giữ P03, không đi tìm Yu-jin.
-- **THOẠI/VO:** L01 · 0.3–3.9s | VO | Seo-jun → Bản thân: “Cậu ấy có hẹn với Min-ho. Bình thường mà.”
+- **THOẠI/VO:** L01 · 0.3–4.3s | VO | Seo-jun → Bản thân: “Hẹn với Min-ho thôi. Bình thường mà. Bình thường.”
 - **END:** Cốc giấy trên bàn Yu-jin; Seo-jun cầm P03 đứng cạnh.
 
 **Shot 2 — MS · 5 giây**
@@ -288,8 +289,8 @@ Dùng bộ tham chiếu cố định trong 00_Ho_So_Thiet_Lap_MONO_V3.docx. Khô
 
 **Shot 4 — CU · 7 giây**
 - **START:** Seo-jun đứng ngoài cửa, P03 tay trái; Yu-jin chưa thấy Seo-jun.
-- **ACTION:** Seo-jun nhìn hai người, nhận ra mình muốn được nghe Yu-jin cười như thế. Anh bước vào để lấy nước, không tỏ thái độ.
-- **THOẠI/VO:** Không. Chỉ diễn hình và âm thanh môi trường.
+- **ACTION:** Seo-jun nhìn hai người, nhận ra mình muốn được nghe Yu-jin cười như thế. Anh bước vào để lấy nước, cố tỏ ra bình thường nhưng câu mở lời hơi gượng.
+- **THOẠI/VO:** L01 · 0.8–3.6s | DIALOGUE | Seo-jun → Yu-jin: “Vui nhỉ… tôi chỉ lấy nước.”
 - **END:** Seo-jun đứng ở cửa, Yu-jin quay đầu thấy anh.
 ### S09 · HK09 — Gọi tên cảm giác
 
