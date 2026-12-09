@@ -1,16 +1,16 @@
 # KỊCH BẢN PHÂN NHÁNH — CĂN PHÒNG BÍ MẬT SAU GIỜ LÀM
 
-> Chuyển 1:1 từ `C:\Users\Administrator\phanh.kich ban fmv\Căn Phòng Bí Mật Sau Giờ Làm.txt` sang khung Mức 1. Không thêm cảnh, lựa chọn, cờ hay kết. Mục nào bản gốc chưa có ghi "(bản gốc chưa ghi)". Tiêu đề bản gốc: Căn Phòng Bí Mật Sau Giờ Làm
+> Chuyển 1:1 từ `C:\Users\Administrator\phanh.kich ban fmv\Căn Phòng Bí Mật Sau Giờ Làm.txt` sang khung Mức 1. Không thêm cảnh, lựa chọn hay kết (ngoại lệ: 1 cờ + điều kiện kết cục do biên tập bổ sung theo yêu cầu, xem Ghi chú). Mục nào bản gốc chưa có ghi "(bản gốc chưa ghi)". Tiêu đề bản gốc: Căn Phòng Bí Mật Sau Giờ Làm
 
 | Thẻ tập | |
 |---|---|
 | Thị trường | (bản gốc chưa ghi) · tên nhân vật Việt (Hà My, Minh Triết, Thư Kỳ An) |
 | Thể loại · cơ chế | (bản gốc chưa ghi thể loại) · Hà My và Minh Triết kết hôn bí mật vì hợp đồng gia đình, cô làm nhân viên quèn để hỗ trợ anh âm thầm; nhân viên mới Thư Kỳ An giả vờ ngây thơ để tiếp cận Minh Triết và chèn ép Hà My |
-| Chế độ trạng thái | `free` (bản gốc không có cờ) |
+| Chế độ trạng thái | `free` (1 cờ do biên tập bổ sung để gắn điều kiện kết cục; bản gốc không có cờ) |
 | Bối cảnh chính | A: Văn phòng Chủ tịch tầng cao (S01, S02, S03) · B: Cửa văn phòng & hành lang thang máy (S04) |
 | Nhân vật | `ha_my` Hà My (sơ mi/chân váy công sở gọn gàng, kẹp tài liệu) · `minh_triet` Minh Triết (vest tối màu, cà vạt chỉnh tề) · `thu_ky_an` Thư Kỳ An (váy công sở sáng màu, cốc cà phê, biểu cảm giả vờ yếu đuối) |
-| Cờ | Chưa có (bản gốc không có cờ) |
-| Kết cục | `END_CHINH_THAT` · `END_NGUOC_TONG_TAI` (bản gốc liệt kê hai kết kèm mô tả, chưa ghi loại và chưa ghi điều kiện/lựa chọn dẫn tới) |
+| Cờ | `ha_my_ky_lenh` = HÀ MY ĐÃ KÝ LỆNH: đặt ở lựa chọn 3A, đọc ở nút kiểm tra trước kết cục (không có cờ = đã chọn 3B). Bản gốc không có cờ; đây là điều kiện biên tập bổ sung |
+| Kết cục | `END_CHINH_THAT` · `END_NGUOC_TONG_TAI` (bản gốc liệt kê hai kết, chưa ghi loại và chưa ghi điều kiện; điều kiện đã bổ sung: 3A → `END_CHINH_THAT`, 3B → `END_NGUOC_TONG_TAI`) |
 
 ### Sơ đồ phân nhánh
 ```mermaid
@@ -22,11 +22,11 @@ flowchart TD
     C2 -->|"2A · Vạch trần bộ mặt thật của An trước sự sững sờ của nhân viên"| S03["S03 · Tuyên bố chủ quyền — Trung tâm văn phòng Chủ tịch"]
     C2 -->|"2B · Lạnh lùng tuyên bố hủy mọi ưu ái dành cho An"| S03
     S03 --> C3{"LỰA CHỌN 3: rẽ nhánh sang S04"}
-    C3 -->|"3A · Hà My tự tay ký lệnh xử lý An"| S04["S04 · Hậu quả / Chốt cảnh — Hành lang thang máy"]
+    C3 -->|"3A · Hà My tự tay ký lệnh xử lý An (đặt cờ HÀ MY ĐÃ KÝ LỆNH)"| S04["S04 · Hậu quả / Chốt cảnh — Hành lang thang máy"]
     C3 -->|"3B · Hà My đứng dậy rời đi, để Minh Triết tự giải quyết"| S04
-    S04 --> K{"Kiểm tra: bản gốc chưa ghi điều kiện"}
-    K -->|"Bản gốc chưa ghi điều kiện"| E_A(["ENDING 1 · Chính Thất"])
-    K -->|"Bản gốc chưa ghi điều kiện"| E_B(["ENDING 2 · Ngược Tổng Tài"])
+    S04 --> K{"Kiểm tra: cờ HÀ MY ĐÃ KÝ LỆNH?"}
+    K -->|"3A · có cờ"| E_A(["ENDING 1 · Chính Thất"])
+    K -->|"3B · không có cờ"| E_B(["ENDING 2 · Ngược Tổng Tài"])
     style K fill:#ddd,stroke:#888,color:#333
 ```
 
@@ -133,22 +133,22 @@ Nhân vật & tạo hình: Hà My (sơ mi/chân váy công sở gọn gàng, k�
 
 #### END_CHINH_THAT · ENDING 1 – Chính Thất *(bản gốc chưa ghi loại)*
 
-*Điều kiện:* bản gốc chưa ghi.
+*Điều kiện (biên tập bổ sung, bản gốc chưa ghi):* cờ `ha_my_ky_lenh` (đã chọn 3A).
 
 Ending: END_CHINH_THAT (Hà My ký lệnh sa thải An, Minh Triết dịu dàng lau tay cho vợ)
 
 #### END_NGUOC_TONG_TAI · ENDING 2 – Ngược Tổng Tài *(bản gốc chưa ghi loại)*
 
-*Điều kiện:* bản gốc chưa ghi.
+*Điều kiện (biên tập bổ sung, bản gốc chưa ghi):* không có cờ `ha_my_ky_lenh` (đã chọn 3B).
 
 Ending: END_NGUOC_TONG_TAI (Hà My quay lưng rời đi, Minh Triết bỏ lại tất cả chạy đuổi theo).
 
 ---
 
-### Ghi chú lệch chuẩn (giữ nguyên bản gốc, chưa sửa)
+### Ghi chú lệch chuẩn (giữ nguyên bản gốc, trừ điều kiện kết cục bổ sung)
 
-* **Hai kết cục không có điều kiện:** bản gốc chỉ liệt kê `END_CHINH_THAT` / `END_NGUOC_TONG_TAI` ở cuối `S04`, không nói lựa chọn nào dẫn tới kết nào (mô tả kết nghe khớp 3A / 3B nhưng bản gốc không nối). Sơ đồ đi qua nút "Kiểm tra: bản gốc chưa ghi điều kiện" (xám); chưa ghi loại kết, chưa có điểm chơi lại.
-* **Mọi lựa chọn đều hội tụ và không đổi gì:** 1A/1B → `S02`, 2A/2B → `S03`, 3A/3B → `S04`; cảnh sau dùng một bản thoại/shot duy nhất, không có cờ, nên các lựa chọn chỉ mang tính trang trí.
+* **Điều kiện kết cục (biên tập bổ sung theo yêu cầu của chủ bản thảo; bản gốc chưa ghi):** bản gốc chỉ liệt kê `END_CHINH_THAT` / `END_NGUOC_TONG_TAI` ở cuối `S04`. Bản này nối: `3A` → `END_CHINH_THAT` (Hà My tự tay ký lệnh sa thải An, Minh Triết dịu dàng lau tay cho vợ), `3B` → `END_NGUOC_TONG_TAI` (Hà My quay lưng rời đi, Minh Triết bỏ lại tất cả chạy đuổi theo), bằng cờ `ha_my_ky_lenh` (đặt ở 3A) và nút kiểm tra xám trước kết cục. Căn cứ: mô tả mỗi kết khớp từng phương án của lựa chọn 3: 3A "Hà My tự tay ký lệnh xử lý An" ↔ "Hà My ký lệnh sa thải An"; 3B "Hà My đứng dậy rời đi" ↔ "Hà My quay lưng rời đi". Không thêm cảnh, lựa chọn hay kết nào; thoại và shot giữ nguyên. Nếu bạn muốn ghép ngược lại, chỉ cần đổi hai cạnh của nút kiểm tra.
+* **Mọi lựa chọn đều hội tụ và không đổi gì:** 1A/1B → `S02`, 2A/2B → `S03`, 3A/3B → `S04`; cảnh sau dùng một bản thoại/shot duy nhất, không có cờ, nên các lựa chọn chỉ mang tính trang trí. Riêng lựa chọn 3 đã quyết định kết cục từ bản này (xem bullet trên); lựa chọn 1 và 2 vẫn chỉ mang tính hình thức.
 * **Cảnh sau gộp cả hai nhánh bằng "hoặc":** `S02` Shot 1 "giật điện thoại hoặc xé tờ giấy" (điện thoại chỉ có ở 1A, tờ giấy chỉ có ở 1B); `S04` Shot 1 "thu dọn đồ đạc/bị mời rời", Shot 2 "ký tên hoặc bước chân rời đi", Shot 3 "dịu dàng hoặc gấp gáp" — gộp cả hai hướng kết, bản gốc chưa chọn.
 * **Lựa chọn 2A/2B chưa có đối ứng ở cảnh sau:** `S03` không nhắc "vạch trần" hay "hủy ưu ái"; 2A nhắc "nhân viên" nhưng không có nhân viên nào trên hình ở `S01`–`S03`.
 * **Chi tiết xuất hiện chưa có chuẩn bị:** "tờ đơn ly hôn" (1B) chưa được nhắc trước đó (bản gốc nói hai người kết hôn bí mật); "điện thoại đang quay" (1A) chưa có trong bối cảnh S01; Minh Triết mặc "vest tối màu" ở tạo hình nhưng `S01` đổ cà phê lên "áo sơ mi/áo trắng".

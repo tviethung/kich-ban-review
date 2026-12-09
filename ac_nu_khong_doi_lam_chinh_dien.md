@@ -1,16 +1,16 @@
 # KỊCH BẢN PHÂN NHÁNH — ÁC NỮ KHÔNG ĐÒI LÀM CHÍNH DIỆN
 
-> Chuyển 1:1 từ `C:\Users\Administrator\phanh.kich ban fmv\Ác Nữ Không Đòi Làm Chính Diện (Phả.txt` sang khung Mức 1. Không thêm cảnh, lựa chọn, cờ hay kết. Mục nào bản gốc chưa có ghi "(bản gốc chưa ghi)". Tiêu đề bản gốc: Ác Nữ Không Đòi Làm Chính Diện (Phản diện nữ sắc sảo – Đạp lên âm mưu – Tự lập vương)
+> Chuyển 1:1 từ `C:\Users\Administrator\phanh.kich ban fmv\Ác Nữ Không Đòi Làm Chính Diện (Phả.txt` sang khung Mức 1. Không thêm cảnh, lựa chọn hay kết (ngoại lệ: 1 cờ + điều kiện kết cục do biên tập bổ sung theo yêu cầu, xem Ghi chú). Mục nào bản gốc chưa có ghi "(bản gốc chưa ghi)". Tiêu đề bản gốc: Ác Nữ Không Đòi Làm Chính Diện (Phản diện nữ sắc sảo – Đạp lên âm mưu – Tự lập vương)
 
 | Thẻ tập | |
 |---|---|
 | Thị trường | (bản gốc chưa ghi) · tên nhân vật Việt (Tịch Lan) |
 | Thể loại · cơ chế | Phản diện nữ sắc sảo – Đạp lên âm mưu – Tự lập vương · Tịch Lan bị gán mác "ác nữ" trong giới thượng lưu, dùng sự lạnh lùng và quyền lực riêng để bẻ gãy mọi âm mưu nhắm vào mình |
-| Chế độ trạng thái | `free` (bản gốc không có cờ) |
+| Chế độ trạng thái | `free` (1 cờ do biên tập bổ sung để gắn điều kiện kết cục; bản gốc không có cờ) |
 | Bối cảnh chính | A: Phòng tiệc / Sảnh lounge tối — đêm dạ tiệc (S01, S02) · B: Hành lang / Ban công tầng cao (S03) · C: Sảnh lớn / Xe sang chờ sẵn (S04) |
 | Nhân vật | `tich_lan` Tịch Lan (đầm/vest đỏ rượu hoặc đen quyền lực, trang sức tối giản sắc nét) · `ke_ham_hai` Kẻ hãm hại (trang phục sáng màu, vẻ mặt giả vờ đáng thương) · `tro_ly` Trợ lý (vest tối màu, tác phong nhanh gọn) |
-| Cờ | Chưa có (bản gốc không có cờ) |
-| Kết cục | `END_AC_NU_KHOI_DONG` · `END_KHONG_CAN_AI_THUONG` (bản gốc liệt kê hai kết, chưa ghi loại và chưa ghi điều kiện/lựa chọn dẫn tới) |
+| Cờ | `cat_dut_ke_hai_minh` = TỊCH LAN ĐÃ CẮT ĐỨT: đặt ở lựa chọn 3A, đọc ở nút kiểm tra trước kết cục (không có cờ = đã chọn 3B). Bản gốc không có cờ; đây là điều kiện biên tập bổ sung |
+| Kết cục | `END_AC_NU_KHOI_DONG` · `END_KHONG_CAN_AI_THUONG` (bản gốc liệt kê hai kết, chưa ghi loại và chưa ghi điều kiện; điều kiện đã bổ sung: 3A → `END_KHONG_CAN_AI_THUONG`, 3B → `END_AC_NU_KHOI_DONG`) |
 
 ### Sơ đồ phân nhánh
 ```mermaid
@@ -22,11 +22,11 @@ flowchart TD
     C2 -->|"2A · Đẩy kẻ hãm hại vào thế tự thân vận động"| S03["S03 · Không có chỗ cho sự nuông chiều, hành lang / ban công"]
     C2 -->|"2B · Giáng đòn phủ đầu khiến đối phương mất sạch uy tín"| S03
     S03 --> C3{"LỰA CHỌN 3: rẽ nhánh sang S04"}
-    C3 -->|"3A · Cắt đứt hoàn toàn mọi liên kết với kẻ hãm hại"| S04["S04 · Vương miện của kẻ không cần ai cứu, sảnh lớn / xe sang"]
+    C3 -->|"3A · Cắt đứt hoàn toàn mọi liên kết với kẻ hãm hại (đặt cờ TỊCH LAN ĐÃ CẮT ĐỨT)"| S04["S04 · Vương miện của kẻ không cần ai cứu, sảnh lớn / xe sang"]
     C3 -->|"3B · Để lại một lời cảnh cáo trước khi bước đi"| S04
-    S04 --> K{"Kiểm tra: bản gốc chưa ghi điều kiện"}
-    K -->|"Bản gốc chưa ghi điều kiện"| E_A(["ENDING 1 · Ác Nữ Khởi Động"])
-    K -->|"Bản gốc chưa ghi điều kiện"| E_B(["ENDING 2 · Không Cần Ai Thương"])
+    S04 --> K{"Kiểm tra: cờ TỊCH LAN ĐÃ CẮT ĐỨT?"}
+    K -->|"3B · không có cờ"| E_A(["ENDING 1 · Ác Nữ Khởi Động"])
+    K -->|"3A · có cờ"| E_B(["ENDING 2 · Không Cần Ai Thương"])
     style K fill:#ddd,stroke:#888,color:#333
 ```
 
@@ -133,22 +133,22 @@ Nhân vật & tạo hình: Tịch Lan (đầm/vest đỏ rượu hoặc đen quy
 
 #### END_AC_NU_KHOI_DONG · ENDING 1 – Ác Nữ Khởi Động *(bản gốc chưa ghi loại)*
 
-*Điều kiện:* bản gốc chưa ghi.
+*Điều kiện (biên tập bổ sung, bản gốc chưa ghi):* không có cờ `cat_dut_ke_hai_minh` (đã chọn 3B).
 
 Ending: END_AC_NU_KHOI_DONG (Tịch Lan bước lên đỉnh cao mới bằng chính thực lực của mình)
 
 #### END_KHONG_CAN_AI_THUONG · ENDING 2 – Không Cần Ai Thương *(bản gốc chưa ghi loại)*
 
-*Điều kiện:* bản gốc chưa ghi.
+*Điều kiện (biên tập bổ sung, bản gốc chưa ghi):* cờ `cat_dut_ke_hai_minh` (đã chọn 3A).
 
 Ending: END_KHONG_CAN_AI_THUONG (Lạnh lùng, tự do và bất khả xâm phạm).
 
 ---
 
-### Ghi chú lệch chuẩn (giữ nguyên bản gốc, chưa sửa)
+### Ghi chú lệch chuẩn (giữ nguyên bản gốc, trừ điều kiện kết cục bổ sung)
 
-* **Hai kết cục không có điều kiện:** bản gốc chỉ liệt kê `END_AC_NU_KHOI_DONG` / `END_KHONG_CAN_AI_THUONG` ở cuối `S04`, không nói lựa chọn nào dẫn tới kết nào. Sơ đồ đi qua nút "Kiểm tra: bản gốc chưa ghi điều kiện" (xám); chưa có điểm chơi lại và chưa ghi loại kết.
-* **Cả ba lựa chọn đều hội tụ và không đổi gì:** 1A/1B → `S02`, 2A/2B → `S03`, 3A/3B → `S04`; cảnh sau dùng một bản thoại/shot duy nhất, không có cờ, nên các lựa chọn chưa có hậu quả (chỉ mang tính hình thức).
+* **Điều kiện kết cục (biên tập bổ sung theo yêu cầu của chủ bản thảo; bản gốc chưa ghi):** bản gốc chỉ liệt kê `END_KHONG_CAN_AI_THUONG` / `END_AC_NU_KHOI_DONG` ở cuối `S04`. Bản này nối: `3A` → `END_KHONG_CAN_AI_THUONG` (Lạnh lùng, tự do và bất khả xâm phạm), `3B` → `END_AC_NU_KHOI_DONG` (Tịch Lan bước lên đỉnh cao mới bằng chính thực lực của mình), bằng cờ `cat_dut_ke_hai_minh` (đặt ở 3A) và nút kiểm tra xám trước kết cục. Căn cứ: 3A "cắt đứt hoàn toàn mọi liên kết" ↔ "lạnh lùng, tự do và bất khả xâm phạm"; 3B "để lại lời cảnh cáo rồi bước đi" ↔ "bước lên đỉnh cao mới bằng chính thực lực" (cách ghép này là suy luận từ mô tả, bản gốc không nói). Không thêm cảnh, lựa chọn hay kết nào; thoại và shot giữ nguyên. Nếu bạn muốn ghép ngược lại, chỉ cần đổi hai cạnh của nút kiểm tra.
+* **Cả ba lựa chọn đều hội tụ và không đổi gì:** 1A/1B → `S02`, 2A/2B → `S03`, 3A/3B → `S04`; cảnh sau dùng một bản thoại/shot duy nhất, không có cờ, nên các lựa chọn chưa có hậu quả (chỉ mang tính hình thức). Riêng lựa chọn 3 đã quyết định kết cục từ bản này (xem bullet đầu); lựa chọn 1 và 2 vẫn chỉ mang tính hình thức.
 * **Lựa chọn không khớp cảnh sau:** `S02` luôn có Trợ lý đưa tài liệu/bằng chứng và Kẻ hãm hại "biến sắc khi thấy bằng chứng", dù 1A chỉ là bóc trần màn kịch (không nhắc bằng chứng); `S03` luôn có cảnh Kẻ hãm hại níu kéo dù 2B làm đối phương "mất sạch uy tín"; 3A (cắt đứt) và 3B (để lại lời cảnh cáo) đi tới cùng một `S04`, không có thoại cảnh cáo nào trên hình.
 * **Chi tiết xuất hiện chưa có thiết lập:** "bằng chứng" ở `S02` chưa được nói là gì hay Tịch Lan có từ đâu; Trợ lý chỉ xuất hiện đầu tiên ở `S02`; `S03` và `S04` không có thoại, chỉ có dòng shot.
 * **Bản gốc không ghi câu hỏi cho từng lựa chọn:** tiêu đề `[LỰA CHỌN n: luồng rẽ nhánh sang …]` lấy từ dòng "→ S0x" sau mỗi khối lựa chọn; bản gốc dùng "Lựa chọn: 1A (…) / 1B (…) → S02" trên một dòng, tách thành từng gạch đầu dòng. Bản gốc không có dòng phản ứng dưới mỗi lựa chọn.
