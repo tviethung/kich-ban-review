@@ -9,7 +9,7 @@
 | Chế độ trạng thái | `free` (2 cờ) |
 | Bối cảnh chính | A: Phòng VIP câu lạc bộ ngầm, bàn rượu tối (S01, S02_A, S02_B) · B: Hành lang ngầm & trung tâm không gian ngầm (S03_A – S07_C). Kho bến 7 chỉ xuất hiện qua màn hình camera trên máy tính bảng của Báo (chèn màn hình, không dựng bối cảnh) |
 | Nhân vật | `khai_phong` Khải Phong (trùm ngầm; sơ mi đen/vest tối màu, đồng hồ kim loại, ly rượu whiskey) · `tuan` Tuấn (cánh tay phải; vest xám, nụ cười giả tạo, cổ tay để trần không đeo đồng hồ) · `bao` Báo (đàn em thân tín, người thi hành; áo khoác tối, thần thái cảnh giác, đồng hồ đeo mặt quay vào trong cổ tay, luôn cầm máy tính bảng nối camera kho bến 7) · `quach_thien` Quách Thiên (kẻ thù ở cảng; chỉ có giọng và tin nhắn ký "Q.T.") |
-| Cờ | `mat_lenh_quach=true` · **ĐÃ NGHE MẬT LỆNH QUÁCH THIÊN**: Phong đã đọc/nghe chính lời Quách Thiên rằng người của hắn đang đứng cạnh Phong — đặt ở 1B, 3A hoặc 4A, đọc ở 5A — gợi ý khóa: "Chưa nghe được lời của kẻ đứng sau" / "You have not heard the man behind it" <br> `dau_vet_ket=true` · **ĐÃ THẤY DẤU VẾT KẺ MỞ KÉT**: Phong đã thấy dấu vết cho biết kẻ mở két lúc chín giờ không phải Tuấn (bàn tay đeo găng có đồng hồ quay mặt vào trong, thẻ kho bến 7 biến khỏi chùm chìa của Tuấn từ chiều) — đặt ở 1A, 3B hoặc 4B, đọc ở 5A — gợi ý khóa: "Chưa biết ai thật sự mở két lúc chín giờ" / "You don't know who really opened the safe at nine" |
+| Cờ | `mat_lenh_quach=true` · **ĐÃ NGHE MẬT LỆNH QUÁCH THIÊN**: Phong đã đọc/nghe chính lời Quách Thiên rằng người của hắn đang đứng cạnh Phong — đặt ở 1B, 3A hoặc 4A, đọc ở 5A — gợi ý khóa: "Chưa nghe được lời của kẻ đứng sau" / "You have not heard the man behind it" <br> `dau_vet_ket=true` · **ĐÃ THẤY DẤU VẾT KẺ MỞ KÉT**: Phong đã thấy dấu vết chỉ vào kẻ thật sự mở két lúc chín giờ — một người trong nhà, không phải Tuấn (bàn tay đeo găng có đồng hồ quay mặt vào trong, thẻ kho bến 7 biến khỏi chùm chìa của Tuấn từ chiều) — đặt ở 1A, 3B hoặc 4B, đọc ở 5A — gợi ý khóa: "Chưa biết ai thật sự mở két lúc chín giờ" / "You don't know who really opened the safe at nine" |
 | Cờ là gì? | ĐÃ NGHE MẬT LỆNH QUÁCH THIÊN = Phong có lời của chính Quách: "người của tao đứng cạnh Phong". ĐÃ THẤY DẤU VẾT KẺ MỞ KÉT = Phong có dấu vết chứng minh bàn tay mở két không phải của Tuấn. Một mình mỗi cờ chỉ là nghi ngờ; đủ cả hai, Phong mới biết kẻ đứng cạnh mình là ai |
 | Kết cục | `END_ONG_TRUM` (True, cần cả hai cờ, chọn 5A) · `END_VAN_NO_MAU` (Bittersweet, chọn 5B) · `END_KET_SAT_RONG` (Bad, chọn 5C) |
 
@@ -35,9 +35,9 @@ flowchart TD
     S04_D --> S05
     S05 --> S06["S06 · B: Tuấn lật bài, chín giờ hắn ngồi ở đây, vậy ai mở két?"]
     S06 --> C5{"LỰA CHỌN 5: trả giá bằng gì?"}
-    C5 -->|"5A · Tha mạng Tuấn, quay sang kẻ đứng cạnh mình rồi đổi mã két (cần cờ ĐÃ NGHE MẬT LỆNH QUÁCH THIÊN: đi 1B, 3A hoặc 4A; và cờ ĐÃ THẤY DẤU VẾT KẺ MỞ KÉT: đi 1A, 3B hoặc 4B)"| S07_A["S07_A · B: Mặt đồng hồ quay vào trong, két báo sai mã, xe đen rút đi"]
+    C5 -->|"5A · Tha mạng Tuấn, đổi mã két và gọi tên kẻ mở két lúc chín giờ (cần cờ ĐÃ NGHE MẬT LỆNH QUÁCH THIÊN: đi 1B, 3A hoặc 4A; và cờ ĐÃ THẤY DẤU VẾT KẺ MỞ KÉT: đi 1A, 3B hoặc 4B)"| S07_A["S07_A · B: Mặt đồng hồ quay vào trong, đổi mã mà máy không rung, két báo sai mã"]
     C5 -->|"5B · Xử Tuấn theo luật ngầm, bỏ lô hàng để giữ câu lạc bộ"| S07_B["S07_B · B: Tuấn bị lôi vào bóng tối, Báo trở lại đứng cạnh Phong"]
-    C5 -->|"5C · Cho Tuấn một đường sống, cùng Báo ra bến 7 giữ két chuộc tội"| S07_C["S07_C · B: Camera kho, Báo tự mở két và quay mặt đồng hồ ra ngoài"]
+    C5 -->|"5C · Đổi mã, chỉ đọc mã mới cho Báo, cho Tuấn theo Báo ra bến 7 chuộc tội"| S07_C["S07_C · B: Báo mở két bằng mã mới, quay mặt đồng hồ ra ngoài, câu lạc bộ bốc khói"]
     S07_A -->|"kết True"| END_ONG_TRUM(["ENDING 1 · Ông Trùm"])
     S07_B -->|"kết Bittersweet"| END_VAN_NO_MAU(["ENDING 2 · Vẫn Nợ Máu"])
     S07_C -->|"kết Bad"| END_KET_SAT_RONG(["ENDING 3 · Két Sắt Rỗng"])
@@ -50,6 +50,8 @@ Khải Phong là trùm ngầm giao toàn bộ lô hàng và mật mã két sắt
 Lô hàng cập bến 7 lúc hai giờ sáng; chìa container nằm trong két điện tử ở kho bến 7, mã sáu số chỉ Phong và Tuấn biết. Lúc chín giờ tối, có người nhập đúng mã rồi đóng két lại. Tuấn đã bán mã cho Quách Thiên — kẻ thù đang chờ ở cảng — và dẫn hai "vị khách" của Quách tới câu lạc bộ để giữ chân Phong.
 
 **Twist cốt lõi:** Tuấn chỉ là kẻ bán mã. Kẻ cầm mã ra bến 7 lúc chín giờ, kẻ báo tin cho Quách từ bên trong và kẻ sẽ mở két đêm nay là **Báo** — đàn em thân tín nhất, người Phong giao mọi mệnh lệnh suốt đêm. Lúc chín giờ Tuấn đang ngồi rót rượu cho Phong, còn Báo "ra bến canh cả tối"; bàn tay đeo găng trong clip két đeo đồng hồ quay mặt vào trong, đúng kiểu Báo đeo. Báo tự đưa clip cho Phong để đổ hết lên Tuấn rồi xin "xử theo luật" cho mất người làm chứng, tin rằng găng tay đã che được mình.
+
+**Cơ chế (để twist không có lỗ):** Quách mua mã từ Tuấn; chiều nay Báo mượn thẻ kho trong chùm chìa của Tuấn, lúc chín giờ tự ra bến thử mã cho Quách ("Mã đúng"), rồi đóng két chờ hai giờ. Két tự gửi bản sao nhật ký về điện thoại Phong, nên Báo không giấu được — hắn chỉ có thể tới trước, cầm clip đổ cho Tuấn. Cả đêm Báo đứng cạnh Phong và báo cho Quách từng cử động của Phong, kể cả lúc ngón tay Phong chạm vào nút đổi mã.
 
 ### Tuyến nhân vật
 
@@ -72,7 +74,7 @@ Lô hàng cập bến 7 lúc hai giờ sáng; chìa container nằm trong két �
 
 **BÁO:** "Hai giờ lô hàng cập bến 7. Chìa container nằm trong két. Sáu số đó, chỉ anh với Tuấn biết."
 
-**Shot 3 (6s · Cận cảnh & thoại):** Ly rượu đặt xuống bàn, ngón tay Phong gõ nhịp đều.
+**Shot 3 (6s · Cận cảnh & thoại):** Ly rượu đặt xuống bàn, ngón tay Phong gõ nhịp đều; cạnh ly, điện thoại của Phong hiện thông báo chưa đọc từ 21:00: "KÉT BẾN 7 · MỞ".
 
 **BÁO:** "Chiều nay người của Quách Thiên hỏi giờ tàu cập. Em ra bến canh cả tối, không thấy ai lạ."
 
@@ -304,9 +306,9 @@ Lô hàng cập bến 7 lúc hai giờ sáng; chìa container nằm trong két �
 
 **Shot 3 (7s · Cận cảnh màn hình):** Camera cửa câu lạc bộ: hai xe đen đỗ chặn lối ra. Camera kho bến 7: ba gã áo tối đứng quanh két, chưa chạm vào. Góc màn hình: 01:40.
 
-**Shot 4 (8s · Cận cảnh điện thoại):** Điện thoại của Phong rung. Tin nhắn: "Mày giữ Tuấn, tao giữ cửa. Đổi một số của két, câu lạc bộ cháy. Hai giờ két phải mở. — Q.T."
+**Shot 4 (8s · Cận cảnh điện thoại):** Phong mở ứng dụng két; ngón cái vừa chạm nút đổi mã thì máy rung. Bên phải khung hình, ngón tay Báo vừa rời màn hình máy tính bảng. Tin nhắn: "Mày giữ Tuấn, tao giữ cửa. Đổi một số của két, câu lạc bộ cháy. Hai giờ két phải mở. — Q.T."
 
-**Shot 5 (7s · Cận cảnh):** Phong giữ biểu cảm lạnh tanh, không dao động; ngón cái dừng trên nút đổi mã két, không bấm. Quách biết Tuấn đang bị giữ — mắt Phong lướt chậm qua những người đứng quanh mình.
+**Shot 5 (7s · Cận cảnh):** Phong giữ biểu cảm lạnh tanh, không dao động; ngón cái rời nút đổi mã, không bấm. Tin tới đúng giây hắn định bấm: có kẻ trong phòng này đang nhìn tay hắn — mắt Phong lướt chậm qua những người đứng quanh mình.
 
 ### S06 · Ai mở két? — Trung tâm không gian ngầm (≈35s) · CAO TRÀO 2: LẬT BÀI
 
@@ -336,9 +338,9 @@ Lô hàng cập bến 7 lúc hai giờ sáng; chìa container nằm trong két �
 
 **[LỰA CHỌN 5: trả giá bằng gì?]**
 
-* **5A** · Tha mạng Tuấn, quay sang kẻ đứng cạnh mình rồi đổi mã két → `S07_A` *(cần cờ ĐÃ NGHE MẬT LỆNH QUÁCH THIÊN: đi 1B, 3A hoặc 4A; và cờ ĐÃ THẤY DẤU VẾT KẺ MỞ KÉT: đi 1A, 3B hoặc 4B; locked: "Chưa đủ lời và dấu vết để biết ai thật sự mở két" / "Not enough words and traces to know who really opened the safe")* — cái giá: mất người anh em mười năm, và phải tha kẻ đã bán mình.
+* **5A** · Tha mạng Tuấn, đổi mã két và gọi tên kẻ mở két lúc chín giờ → `S07_A` *(cần cờ ĐÃ NGHE MẬT LỆNH QUÁCH THIÊN: đi 1B, 3A hoặc 4A; và cờ ĐÃ THẤY DẤU VẾT KẺ MỞ KÉT: đi 1A, 3B hoặc 4B; locked: "Chưa đủ lời và dấu vết để biết ai thật sự mở két" / "Not enough words and traces to know who really opened the safe")* — cái giá: mất cả hai cánh tay trong một đêm: người anh em mười năm và kẻ đã bán mình nhưng phải tha.
 * **5B** · Xử Tuấn theo luật ngầm, bỏ lô hàng để giữ câu lạc bộ → `S07_B` — cái giá: mất lô hàng.
-* **5C** · Cho Tuấn một đường sống, cùng Báo ra bến 7 giữ két chuộc tội → `S07_C` — cái giá: đặt cược tất cả vào lòng tin.
+* **5C** · Đổi mã, chỉ đọc mã mới cho Báo, cho Tuấn theo Báo ra bến 7 chuộc tội → `S07_C` — cái giá: trái lệnh Quách (câu lạc bộ thành con tin) và đặt cả lô hàng vào tay một người.
 
 ### S07_A · ÔNG TRÙM — Trung tâm không gian ngầm (≈40s)
 
@@ -354,9 +356,9 @@ Lô hàng cập bến 7 lúc hai giờ sáng; chìa container nằm trong két �
 
 **PHONG:** "Cả tối mày ở bến. Cả đêm mày đứng cạnh tao. Quách nói đúng một câu."
 
-**Shot 3 (7s · Trung cảnh):** Hai đàn em ghìm Báo xuống cạnh Tuấn; Phong rút thẻ kho bến 7 từ túi áo khoác của Báo, rồi bấm đổi mã két ngay trên điện thoại: "MÃ MỚI ĐÃ LƯU".
+**Shot 3 (7s · Trung cảnh):** Hai đàn em ghìm Báo xuống cạnh Tuấn; Phong rút thẻ kho bến 7 từ túi áo khoác của Báo, rồi bấm đổi mã két ngay trên điện thoại: "MÃ MỚI ĐÃ LƯU" — lần này máy không rung.
 
-**Shot 4 (6s · Cận cảnh màn hình):** Phong gõ từ điện thoại của Báo: "Tuấn xong rồi. Phong không đổi mã. Rút xe kẻo lộ." — hai xe đen ngoài cửa nổ máy bỏ đi. 02:00, camera kho: gã áo tối nhập mã cũ, két kêu "SAI MÃ".
+**Shot 4 (8s · Cận cảnh màn hình):** Phong ấn ngón cái Báo mở khóa điện thoại của hắn, gõ: "Tuấn xong rồi. Phong không đổi mã. Rút xe kẻo lộ." — hai xe đen ngoài cửa nổ máy bỏ đi. 02:00, camera kho: gã áo tối nhập mã cũ, két kêu "SAI MÃ".
 
 **Shot 5 (7s · Cận mặt & thoại):**
 
@@ -364,7 +366,7 @@ Lô hàng cập bến 7 lúc hai giờ sáng; chìa container nằm trong két �
 
 **PHONG:** "Đồng hồ của mày quay vào trong, Báo. Hóa ra lòng mày cũng vậy."
 
-**Shot 6 (6s · Góc máy thấp & thoại):** Phong quay sang Tuấn; đàn em hai bên cúi đầu.
+**Shot 6 (7s · Góc máy thấp & thoại):** Phong quay sang Tuấn; đàn em hai bên cúi đầu. Tuấn đi khuất, hai bên Phong — chỗ của Tuấn và chỗ của Báo — giờ đều trống.
 
 **PHONG:** "Mày muốn một đường sống. Đi đi, và đừng bao giờ quay đầu."
 
@@ -392,31 +394,33 @@ Lô hàng cập bến 7 lúc hai giờ sáng; chìa container nằm trong két �
 
 **Shot 5 (7s · Toàn cảnh chậm):** Phong quay lưng bước đi, khép lại cảnh.
 
-### S07_C · KÉT SẮT RỖNG — Trung tâm không gian ngầm (≈35s)
+### S07_C · KÉT SẮT RỖNG — Trung tâm không gian ngầm (≈42s)
 
-**Bối cảnh & neo không gian:** Trung tâm không gian ngầm; máy tính bảng dựng trên bàn chiếu camera kho bến 7, đàn em đứng quanh Phong.
+**Bối cảnh & neo không gian:** Trung tâm không gian ngầm; máy tính bảng dựng trên bàn chiếu camera kho bến 7 và camera cửa, đàn em đứng quanh Phong.
 
-**Ánh sáng & màu sắc:** Đèn đỏ trầm; ánh màn hình xanh lạnh dần trên mặt Phong.
+**Ánh sáng & màu sắc:** Đèn đỏ trầm; ánh màn hình xanh lạnh dần trên mặt Phong, cuối cảnh khói xám lẫn vào ánh đỏ.
 
 **Shot & góc quay:**
 
-**Shot 1 (7s · Trung cảnh):** Phong kéo Tuấn đứng dậy, đẩy hắn về phía Báo; hai người ra cửa sau, Báo cầm theo máy tính bảng thứ hai.
+**Shot 1 (7s · Cận cảnh):** Phong bấm đổi mã két: "MÃ MỚI ĐÃ LƯU". Hắn kéo Báo cúi xuống, ghé tai đọc sáu số mới — đúng như Báo ghé tai hắn đầu đêm.
 
-**Shot 2 (7s · Cận cảnh màn hình):** 02:00, camera kho: Báo tự tay bấm sáu số, két mở; anh đưa chìa container cho ba gã áo tối.
+**Shot 2 (7s · Trung cảnh):** Phong kéo Tuấn đứng dậy, đẩy hắn về phía Báo; hai người ra cửa sau, tránh hai xe đen chặn cửa trước.
 
-**Shot 3 (7s · Cận cảnh màn hình):** Báo đẩy Tuấn quỳ trước két rỗng, rồi xoay mặt đồng hồ ra ngoài, nhìn thẳng vào camera.
+**Shot 3 (7s · Cận cảnh màn hình):** 02:10, camera kho: Báo tự tay bấm sáu số mới, két mở; anh đưa chìa container cho ba gã áo tối.
 
-**Shot 4 (7s · Cận màn hình & thoại):**
+**Shot 4 (7s · Cận màn hình & thoại):** Báo đẩy Tuấn quỳ trước két rỗng, rồi xoay mặt đồng hồ ra ngoài, nhìn thẳng vào camera.
 
 **BÁO:** "Anh lo nhìn kẻ bán mã. Còn kẻ mở két, anh để đứng sau lưng mười năm."
 
-**Shot 5 (7s · Trung cảnh):** Đàn em quanh Phong nhìn nhau, không ai lên tiếng. Phong bóp ly whiskey đến nứt trong tay.
+**Shot 5 (7s · Cận cảnh điện thoại):** Điện thoại của Phong rung: "Mày đổi một số. Tao giữ lời. — Q.T." Camera cửa: hai xe đen vẫn đỗ; khói luồn qua khe cửa thép, chuông báo cháy rú.
+
+**Shot 6 (7s · Trung cảnh):** Đàn em quanh Phong nhìn nhau, không ai lên tiếng. Phong bóp ly whiskey đến nứt trong tay.
 
 ### CÁC KẾT CỤC
 
 #### END_ONG_TRUM · ENDING 1 – Ông Trùm *(True)*
 
-*Cách đạt:* `S06` → chọn 5A, cần cờ ĐÃ NGHE MẬT LỆNH QUÁCH THIÊN (đi 1B, 3A hoặc 4A) và cờ ĐÃ THẤY DẤU VẾT KẺ MỞ KÉT (đi 1A, 3B hoặc 4B) → `S07_A`. Giữ thế thượng phong giữa đàn em: twist lộ (Báo là nội gián), két đổi mã kịp, lô hàng giữ được, Quách rút xe. Cái giá: Phong mất người anh em mười năm và tha kẻ đã bán mình. *Gợi ý chơi lại:* ở lựa chọn 3 hoặc 4, nhặt lá cờ mà lựa chọn 1 chưa cho.
+*Cách đạt:* `S06` → chọn 5A, cần cờ ĐÃ NGHE MẬT LỆNH QUÁCH THIÊN (đi 1B, 3A hoặc 4A) và cờ ĐÃ THẤY DẤU VẾT KẺ MỞ KÉT (đi 1A, 3B hoặc 4B) → `S07_A`. Giữ thế thượng phong giữa đàn em: twist lộ (Báo là nội gián; lần đổi mã này máy không rung vì tai mắt của Quách đã bị ghìm), két đổi mã kịp, lô hàng giữ được, Quách rút xe. Cái giá: Phong mất cả hai cánh tay trong một đêm — người anh em mười năm và kẻ bán mình được tha nhưng phải đi. *Gợi ý chơi lại:* ở lựa chọn 3 hoặc 4, nhặt lá cờ mà lựa chọn 1 chưa cho.
 
 **Lời dẫn (VO / Dòng kết):** "Kẻ phản bội ồn ào nhất thường chỉ là tấm bình phong cho kẻ im lặng nhất."
 
@@ -428,9 +432,9 @@ Lô hàng cập bến 7 lúc hai giờ sáng; chìa container nằm trong két �
 
 #### END_KET_SAT_RONG · ENDING 3 – Két Sắt Rỗng *(Bad)*
 
-*Cách đạt:* `S06` → chọn 5C (mở với mọi tổ hợp cờ) → `S07_C`. Phong bị lật ngược: két bị chính Báo mở, chìa container về tay Quách, Tuấn bị bỏ lại làm kẻ thế mạng, và đàn em tận mắt thấy ông trùm bị qua mặt. *Gợi ý chơi lại:* từ `S06`, chọn 5A (nếu đủ cờ) hoặc 5B.
+*Cách đạt:* `S06` → chọn 5C (mở với mọi tổ hợp cờ) → `S07_C`. Phong đổi mã và chỉ đọc mã mới cho Báo: chính Báo mở két, chìa container về tay Quách, Tuấn bị bỏ lại làm kẻ thế mạng, Quách vẫn đốt câu lạc bộ vì Phong đã đổi một số, và đàn em tận mắt thấy ông trùm bị qua mặt — mất cả hai, đúng như Phong tự đọc giá ở `S06`. *Gợi ý chơi lại:* từ `S06`, chọn 5A (nếu đủ cờ) hoặc 5B.
 
-**Lời dẫn (VO / Dòng kết):** "Hắn cho kẻ bán mã một đường sống — và tự tay mở đường cho kẻ mở két."
+**Lời dẫn (VO / Dòng kết):** "Đêm đó hắn đổi mã két, và chỉ đọc mã mới cho đúng một người — kẻ đã mở nó lúc chín giờ."
 
 ---
 
@@ -459,6 +463,16 @@ Lô hàng cập bến 7 lúc hai giờ sáng; chìa container nằm trong két �
 * `S07_A` Shot 4: tin nhắn giả "Két mở xong" gửi trước 02:00 thiếu lý → "Tuấn xong rồi. Phong không đổi mã. Rút xe kẻo lộ." (Quách rút xe vì tin nội gián, 02:00 mới phát hiện SAI MÃ).
 * Tóm tắt: thêm động cơ Báo tự đưa clip cho Phong (đổ tội cho Tuấn, xin xử để diệt người làm chứng).
 
+**Hoàn thiện lần cuối:**
+
+* Kiểm bằng script `enum_93.py` (parse file): 20 tuyến, mọi nút tới được, không ngõ cụt; tổ hợp cờ thực tế M, D, MD (không có ∅ vì lựa chọn 1 luôn đặt một cờ); mọi lựa chọn mở ≥ 2 phương án ở mọi tổ hợp (5A khóa khi thiếu cờ → còn 5B/5C); mỗi cờ đặt trên 3 lựa chọn, đọc ở 5A; `END_ONG_TRUM` 4 tuyến, `END_VAN_NO_MAU` 8, `END_KET_SAT_RONG` 8; không lựa chọn nào trùng đích + trùng cờ.
+* `S05` Shot 4–5 (lỗ logic): suy luận "Quách biết Tuấn đang bị giữ → có tai mắt bên trong" sai trên tuyến 3A (Tuấn tự báo Quách qua cuộc gọi ở `S04_A`). Nay tin nhắn Quách tới đúng giây ngón cái Phong chạm nút đổi mã, Báo vừa rời tay khỏi máy tính bảng — suy luận đúng trên cả 4 tuyến vào `S05`. Trả ở `S07_A` Shot 3: đổi mã khi Báo đã bị ghìm, "lần này máy không rung".
+* Lựa chọn 5 (spoil): nhãn 5A "quay sang kẻ đứng cạnh mình" chỉ thẳng vào Báo kể cả khi khóa → "Tha mạng Tuấn, đổi mã két và gọi tên kẻ mở két lúc chín giờ" (câu hỏi đã được Tuấn đặt ra ở `S06`, không lộ tên). Mermaid cập nhật theo.
+* `S07_C` + 5C (lỗ logic): người của Quách đã có mã, Báo không có lý do tự mở két → 5C nay là "Đổi mã, chỉ đọc mã mới cho Báo, cho Tuấn theo Báo ra bến 7 chuộc tội": Báo cần đúng mã mới Phong vừa ghé tai đọc (đảo lại cảnh Báo ghé tai Phong ở `S01`), 02:10 tự mở két. Thêm Shot 5: Quách giữ lời "đổi một số, câu lạc bộ cháy" → Bad mất cả lô hàng lẫn câu lạc bộ, đúng câu Phong tự đọc giá. VO kết Bad viết lại cho khớp.
+* Cơ chế twist: thêm đoạn "Cơ chế" ở Tóm tắt (Báo mượn thẻ của Tuấn chiều nay, thử mã lúc chín giờ cho Quách, két tự gửi nhật ký về máy Phong nên Báo phải tới trước đổ tội) + `S01` Shot 3 hình ảnh thông báo chưa đọc "KÉT BẾN 7 · MỞ" trên điện thoại Phong — trả lời câu hỏi "sao nội gián lại tự mang clip tới?".
+* `S07_A`: Shot 4 thêm cách mở khóa điện thoại Báo (ấn ngón cái, như `S04_C`), 6s → 8s; Shot 6 thêm cái giá hiện hình: hai bên Phong đều trống (6s → 7s). Cái giá 5A ghi lại: mất cả hai cánh tay.
+* Cờ `dau_vet_ket` (thẻ tập): "kẻ mở két không phải Tuấn" thừa (Phong ngồi với Tuấn từ tám giờ) → "chỉ vào kẻ thật sự mở két — một người trong nhà".
+
 **(b) Cờ — đặt / đọc / bảng chân trị:**
 
 | Cờ | Đặt ở | Cảnh cho thấy | Đọc ở |
@@ -477,11 +491,11 @@ Cờ chỉ xóa ở `S01`. Kết: `END_ONG_TRUM` = 5A ∧ hai cờ; `END_VAN_NO_
 | không | có | 5B, 5C |
 | không | không | (không đạt được: 1A hoặc 1B luôn đặt một cờ) — nếu có thì 5B, 5C |
 
-**(d) Thời lượng theo đường:** mọi đường qua 7 cảnh: S01 40 + S02 35 + S03 35 + S04 35 + S05 35 + S06 35 = 215s, cộng cảnh kết (5A 40s, 5B 35s, 5C 35s): ngắn nhất ≈ 250s (5B/5C), trung vị ≈ 250s, dài nhất ≈ 255s (5A).
+**(d) Thời lượng theo đường:** mọi đường qua 7 cảnh: S01 40 + S02 35 + S03 35 + S04 35 + S05 35 + S06 35 = 215s, cộng cảnh kết (5A 43s, 5B 35s, 5C 42s): ngắn nhất ≈ 250s (5B), trung vị ≈ 257s, dài nhất ≈ 258s (5A).
 
 **Hậu kỳ:** 14 cảnh `S..` + 3 kết `END_` = 17 hậu kỳ (≤ 20).
 
-**(e) Lựa chọn yếu nhất:** LỰA CHỌN 2 — tự nó không đặt cờ; nó chỉ quyết định người chơi gặp LỰA CHỌN 3 hay 4 (hai bộ phương án đối xứng, mỗi bên một cờ). Rủi ro: người chơi chọn 1A rồi 3B/4B (cùng cờ) sẽ khóa kết True mà không thấy lý do ngay; gợi ý chơi lại ở các kết đã nói rõ.
+**(e) Lựa chọn yếu nhất:** LỰA CHỌN 2 — tự nó không đặt cờ; nó chỉ quyết định người chơi gặp LỰA CHỌN 3 hay 4 (hai bộ phương án đối xứng, mỗi bên một cờ). Rủi ro: người chơi chọn 1A rồi 3B/4B (cùng cờ) sẽ khóa kết True mà không thấy lý do ngay; gợi ý chơi lại ở các kết đã nói rõ. Lựa chọn 2 vẫn không đổi cờ (giữ đúng 2 cờ), nhưng đổi cảnh và bộ manh mối: 2A cho Tuấn khai tên Quách, 2B giao Tuấn cho Báo và lộ con dao Báo nóng lòng dùng (`S03_B`, `S04_D`).
 
 **(f) Giữ nguyên nguyên văn:** tóm tắt mở đầu; toàn bộ thoại gốc ("Mật mã đó, mày đưa cho ai?", "Sao lại là bọn tao bị vây?!", "Tao chỉ muốn một đường sống!", "Trong giới này không có chữ nếu."); 6 nhãn lựa chọn gốc 1A/1B/2A/2B/3A/3B; mô tả kết "Giữ thế thượng phong giữa đàn em" / "Cái kết dứt khoát khép lại sự phản bội"; bối cảnh/ánh sáng và các shot gốc của S01–S04 (S02 Shot 3 thêm chữ "vùng ra", S03 Shot 2 ghi rõ "điện thoại của Tuấn"). Thoại gốc S03 Shot 3 (một dòng có "—") tách thành hai dòng thoại.
 

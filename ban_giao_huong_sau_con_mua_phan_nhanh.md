@@ -9,9 +9,9 @@
 | Chế độ trạng thái | `free` (2 cờ) |
 | Bối cảnh chính | A: Văn phòng Chủ tịch — 21:45, đêm mưa (S01, S02_A, S02_B, S02_C) · B: Căn hộ penthouse — 23:10 (S03, S04_A, S04_B, S04_C) · C: Khách sạn tối hôm sau — sảnh tiệc, phòng nghỉ, phòng họp (S05_A, S05_B, S06, S07_A, S07_C) · Kết cục: ban công nhà vườn / văn phòng đêm / phòng họp đêm muộn |
 | Nhân vật | `tran_minh` Trần Minh (POV, 32t, Chủ tịch; chỉ có giọng và đôi tay trong khung) · `lam_ha` Lâm Hạ (30t, người vợ, nhà thiết kế; luôn có quyển sổ phác thảo) · `bach_tra` Bạch Trà (24t, thư ký mới; là người giữ chiếc khóa dữ liệu của Chủ tịch hằng ngày) |
-| Cờ | `nam_bang_chung=true` · **CÓ ĐOẠN QUAY ĐÊM MƯA**: Trần Minh lưu trong điện thoại một đoạn quay Bạch Trà đêm mưa (1A: camera văn phòng lúc cô ngã vào anh; 1C: qua vách kính, cô ấn vân tay hỏng mấy lần lên máy tính bảng) — lúc lưu, anh tưởng chỉ để phòng tin đồn — đặt ở 1A hoặc 1C, đọc ở 5A và 6A — gợi ý khóa: "Anh không giữ lại đoạn quay nào từ đêm mưa" / "You kept no footage from the rainy night" <br> `ha_van_tin=true` · **LÂM HẠ VẪN TIN ANH**: Lâm Hạ đã nghe anh nói thật và cho anh xem tin nhắn lạ lúc 21:46 — đặt ở 2A hoặc 3A, đọc ở 4A, 5A và 6A — gợi ý khóa: "Lâm Hạ chưa đủ tin để đi cùng anh" / "Lam Ha doesn't trust you enough to go with you" |
-| Cờ là gì? | CÓ ĐOẠN QUAY ĐÊM MƯA = anh đã lưu một đoạn quay Bạch Trà đêm mưa; lúc đó nó trông như bằng chứng chống tin đồn ngoại tình, chỉ sau cú lật bài mới thành bằng chứng chép trộm dữ liệu. LÂM HẠ VẪN TIN ANH = vợ còn đứng về phía anh và đã đưa anh xem tin nhắn lạ cũng gửi lúc 21:46. Chỉ khi ghép đoạn quay của anh với bức ảnh 21:46 trong máy vợ, anh mới chứng minh được Bạch Trà thật ra muốn gì |
-| Kết cục | `END_BINH_MINH_SAU_CON_MUA` (True, cần cả hai cờ, chọn 5A hoặc 6A) · `END_CHIEC_GHE_TRONG` (Bittersweet, chọn 4B, 5B hoặc 6C) · `END_VAN_CO_LAT_NGUOC` (Bad, chọn 5C hoặc 6B) |
+| Cờ | `nam_bang_chung=true` · **CÓ ĐOẠN QUAY ĐÊM MƯA**: Trần Minh lưu trong điện thoại một đoạn quay Bạch Trà đêm mưa (1A: camera văn phòng lúc cô ngã vào anh; 1C: qua vách kính, cô ấn vân tay hỏng mấy lần lên máy tính bảng) — lúc lưu, anh tưởng chỉ để phòng tin đồn — đặt ở 1A hoặc 1C, đọc ở 6A (một mình đủ mở kết True qua phòng họp) — gợi ý khóa: "Anh không giữ lại đoạn quay nào từ đêm mưa" / "You kept no footage from the rainy night" <br> `ha_van_tin=true` · **LÂM HẠ VẪN TIN ANH**: Lâm Hạ đã nghe anh nói thật và cho anh xem tin nhắn lạ lúc 21:46 — đặt ở 2A hoặc 3A, đọc ở 4A (một mình đủ mở kết True qua phòng nghỉ) — gợi ý khóa: "Lâm Hạ chưa đủ tin để đi cùng anh" / "Lam Ha doesn't trust you enough to go with you" |
+| Cờ là gì? | CÓ ĐOẠN QUAY ĐÊM MƯA = anh đã lưu một đoạn quay Bạch Trà đêm mưa; lúc đó nó trông như bằng chứng chống tin đồn ngoại tình, chỉ sau cú lật bài mới thành bằng chứng chép trộm dữ liệu. LÂM HẠ VẪN TIN ANH = vợ còn đứng về phía anh và đã đưa anh xem tin nhắn lạ cũng gửi lúc 21:46. Bằng chứng nằm ở hai chiếc điện thoại: ảnh 21:46 trong máy vợ (chỉ dùng được ở phòng nghỉ, khi vợ còn tin mà đi cùng anh) và đoạn quay trong máy anh (dùng ở phòng họp, đủ để khỏi chạm vân tay; gửi cho vợ, nó còn xóa luôn nghi ngờ ngoại tình — đúng công dụng anh tưởng lúc lưu). Có một trong hai, đi đúng phòng, là đủ |
+| Kết cục | `END_BINH_MINH_SAU_CON_MUA` (True: 5A ở phòng nghỉ — vào được nhờ cờ LÂM HẠ VẪN TIN ANH; hoặc 6A ở phòng họp — cần cờ CÓ ĐOẠN QUAY ĐÊM MƯA) · `END_CHIEC_GHE_TRONG` (Bittersweet, chọn 4B, 5B hoặc 6C) · `END_VAN_CO_LAT_NGUOC` (Bad, chọn 5C hoặc 6B) |
 
 ### Sơ đồ phân nhánh
 ```mermaid
@@ -39,11 +39,11 @@ flowchart TD
     C4 -->|"4B · Ở lại dỗ dành Bạch Trà để tránh ồn ào trước báo giới"| END_CHIEC_GHE_TRONG(["ENDING 2 · Chiếc Ghế Trống"])
     C4 -->|"4C · Lạnh mặt đưa Bạch Trà vào thế bị động, kiểm tra sơ hở"| S07_C["S07_C · C: Phòng họp, Bạch Trà đẩy máy tính bảng chờ vân tay"]
     S07_A --> C5{"LỰA CHỌN 5: trả giá bằng gì?"}
-    C5 -->|"5A · Ghép đoạn quay đêm mưa với ảnh 21:46, công bố, hoãn ký sáp nhập (cần cờ CÓ ĐOẠN QUAY ĐÊM MƯA: đi 1A hoặc 1C; và cờ LÂM HẠ VẪN TIN ANH: đi 2A hoặc 3A)"| END_BINH_MINH_SAU_CON_MUA(["ENDING 1 · Bình Minh Sau Cơn Mưa"])
+    C5 -->|"5A · Xin ảnh 21:46 gửi ban kiểm soát, cho thu máy tính bảng của Trà, hoãn ký sáp nhập"| END_BINH_MINH_SAU_CON_MUA(["ENDING 1 · Bình Minh Sau Cơn Mưa"])
     C5 -->|"5B · Để vợ lại phòng nghỉ, ra sảnh dàn xếp với báo giới"| END_CHIEC_GHE_TRONG
     C5 -->|"5C · Gọi Bạch Trà vào, tự mở máy tính bảng của cô ta để kiểm tra"| END_VAN_CO_LAT_NGUOC(["ENDING 3 · Ván Cờ Lật Ngược"])
     S07_C --> C6{"LỰA CHỌN 6: máy tính bảng của Trà?"}
-    C6 -->|"6A · Xin Lâm Hạ ảnh 21:46, ghép với đoạn quay đêm mưa, gọi bảo vệ (cần cờ CÓ ĐOẠN QUAY ĐÊM MƯA: đi 1A hoặc 1C; và cờ LÂM HẠ VẪN TIN ANH: đi 2A hoặc 3A)"| END_BINH_MINH_SAU_CON_MUA
+    C6 -->|"6A · Không mở, gửi đoạn quay đêm mưa cho ban kiểm soát và cho vợ, gọi bảo vệ (cần cờ CÓ ĐOẠN QUAY ĐÊM MƯA: đi 1A hoặc 1C)"| END_BINH_MINH_SAU_CON_MUA
     C6 -->|"6B · Chạm vân tay mở máy tính bảng để tự kiểm tra"| END_VAN_CO_LAT_NGUOC
     C6 -->|"6C · Đẩy máy trả Bạch Trà, quay ra sảnh ký cho kịp giờ"| END_CHIEC_GHE_TRONG
 ```
@@ -364,7 +364,7 @@ Góc quay chủ đạo: POV (Góc nhìn thứ nhất của nhân vật Trần Mi
 
 **[LỰA CHỌN 5 – 6 GIÂY]** *(nhịp 3 — TRẢ GIÁ: lựa chọn nào cũng mất một thứ)*
 
-* **5A** · Ghép đoạn quay đêm mưa với ảnh 21:46, công bố bằng chứng ngay, chấp nhận hoãn ký sáp nhập: "Hoãn lễ ký. Gửi cả hai cho ban kiểm soát." → `END_BINH_MINH_SAU_CON_MUA` *(mất: thương vụ đêm nay; cần cờ CÓ ĐOẠN QUAY ĐÊM MƯA: đi 1A hoặc 1C; và cờ LÂM HẠ VẪN TIN ANH: đi 2A hoặc 3A; locked: "Anh không giữ lại đoạn quay nào từ đêm mưa" / "You kept no footage from the rainy night")*
+* **5A** · Xin ảnh 21:46 của vợ gửi ban kiểm soát, cho bảo vệ thu máy tính bảng của Bạch Trà, chấp nhận hoãn ký sáp nhập: "Gửi ảnh đó cho anh. Hoãn lễ ký, thu máy của cô ta." → `END_BINH_MINH_SAU_CON_MUA` *(mất: thương vụ đêm nay; mở với mọi tổ hợp cờ — vào được phòng nghỉ đã nghĩa là vợ còn tin; ảnh 21:46 chụp từ đúng bàn Chủ tịch, giờ đó chỉ Bạch Trà ở đó, cộng chiếc máy bị thu là đủ để ban kiểm soát điều tra mà không ai phải chạm vân tay)*
 * **5B** · Để vợ lại phòng nghỉ, ra sảnh dàn xếp với báo giới để kịp ký: "Em ngồi đây, anh ra lo cho xong đã." → `END_CHIEC_GHE_TRONG` *(mất: Lâm Hạ)*
 * **5C** · Gọi Bạch Trà vào, tự mở máy tính bảng của cô ta để kiểm tra: "Anh cần bằng chứng. Gọi cô ta vào đây." → `END_VAN_CO_LAT_NGUOC` *(mất: tập đoàn)*
 
@@ -398,8 +398,17 @@ Góc quay chủ đạo: POV (Góc nhìn thứ nhất của nhân vật Trần Mi
 
 **[LỰA CHỌN 6 – 6 GIÂY]** *(nhịp 3 — TRẢ GIÁ: lựa chọn nào cũng mất một thứ)*
 
-* **6A** · Xin Lâm Hạ ảnh 21:46, ghép với đoạn quay đêm mưa, gọi bảo vệ giữ Bạch Trà cùng chiếc máy: "Tôi không cần mở. Đoạn quay đêm qua, cộng ảnh 21:46 vợ tôi giữ, là đủ. Bảo vệ!"
-  (Bạn nhắn Lâm Hạ một dòng; ảnh 21:46 gửi về ngay, kèm chữ: "Anh đúng về cô ta. Em cần anh đúng về em cơ, Minh." Hai bảo vệ giữ tay Bạch Trà, chiếc máy vào túi niêm phong, màn hình vẫn nháy biểu tượng vân tay; cô ngoái lại: "Anh giữ được chìa khóa rồi, Chủ tịch. Về nhà xem còn cửa nào mở không." -> Chuyển cảnh) → `END_BINH_MINH_SAU_CON_MUA` *(mất: lễ ký đêm nay — phải hoãn để điều tra — và đêm của Lâm Hạ: cô tự về một mình trong chiếc váy ướt; cần cờ CÓ ĐOẠN QUAY ĐÊM MƯA: đi 1A hoặc 1C; và cờ LÂM HẠ VẪN TIN ANH: đi 2A hoặc 3A; locked: "Thiếu đoạn quay đêm mưa, hoặc Lâm Hạ không còn muốn gửi ảnh cho anh" / "Missing the rainy-night footage, or Lam Ha won't send you her photo")*
+* **6A** · Không chạm vào máy; gửi đoạn quay đêm mưa cho ban kiểm soát và cho Lâm Hạ, gọi bảo vệ giữ Bạch Trà cùng chiếc máy: "Tôi không cần mở. Đoạn quay đêm qua, cộng cái tệp 21:46 trong máy cô, là đủ. Bảo vệ!" → `END_BINH_MINH_SAU_CON_MUA` *(mất: lễ ký đêm nay — phải hoãn để điều tra — và đêm của Lâm Hạ: cô tự về một mình trong chiếc váy ướt; cần cờ CÓ ĐOẠN QUAY ĐÊM MƯA: đi 1A hoặc 1C; locked: "Anh không giữ lại đoạn quay nào từ đêm mưa" / "You kept no footage from the rainy night")*
+
+  *Phản ứng 6A (3 shot, ≈20s, trước khi vào kết):*
+
+  **Shot 1 (7s · Cận tay – POV):** Bạn gửi đoạn quay cho ban kiểm soát, rồi gửi luôn cho Lâm Hạ — đoạn phim cho thấy đêm mưa anh không đón lấy Bạch Trà. Hai bảo vệ bước vào giữ tay cô; chiếc máy vào túi niêm phong, màn hình vẫn nháy biểu tượng vân tay.
+
+  **Shot 2 (7s · Cận mặt & thoại):**
+
+  **BẠCH TRÀ:** *(ngoái lại)* Anh giữ được chìa khóa rồi, Chủ tịch. Về nhà xem còn cửa nào mở không.
+
+  **Shot 3 (6s · Cận tay – POV):** Điện thoại sáng lên tin trả lời của Lâm Hạ: "Anh đúng về cô ta. Em cần anh đúng về em cơ, Minh." Bạn bấm gọi lại.
 * **6B** · Chạm vân tay mở máy tính bảng để tự kiểm tra: "Được. Để tôi xem cô giấu gì." → `END_VAN_CO_LAT_NGUOC` *(mất: tập đoàn)*
 * **6C** · Đẩy máy trả Bạch Trà, quay ra sảnh ký cho kịp giờ: "Không có tay tôi, cái máy đó là cục gạch. Ký xong tôi xử lý cô." → `END_CHIEC_GHE_TRONG` *(mất: Lâm Hạ — anh chọn lễ ký, không đuổi theo vợ — và để Bạch Trà mang bản sao đi)*
 
@@ -407,11 +416,11 @@ Góc quay chủ đạo: POV (Góc nhìn thứ nhất của nhân vật Trần Mi
 
 #### END_BINH_MINH_SAU_CON_MUA · ENDING 1 – Bình Minh Sau Cơn Mưa *(True)*
 
-*Cách đạt:* `S07_A` → chọn 5A, hoặc `S07_C` → chọn 6A; cả hai cần cờ CÓ ĐOẠN QUAY ĐÊM MƯA (đi 1A hoặc 1C) và cờ LÂM HẠ VẪN TIN ANH (đi 2A hoặc 3A). Twist lộ trọn: đoạn quay đêm mưa của anh khớp với bức ảnh 21:46 trong máy vợ, Bạch Trà bị bảo vệ giữ trước khi kịp có vân tay; lễ ký sáp nhập hoãn, nhưng anh giữ được vợ và sự thật. Đường 5A: anh chọn vợ ngay lúc nước đổ. Đường 6A: anh đi với Bạch Trà, vợ phải tự về trong chiếc váy ướt — nhưng vì cô còn tin, chỉ cô có thứ ghép đủ bằng chứng; đêm ấy là cái giá, câu chốt "vẫn kịp" nhắc lại nó. *Gợi ý chơi lại:* cờ đoạn quay ở 1A/1C, cờ niềm tin ở 2A/3A.
+*Cách đạt:* `S07_A` → chọn 5A (vào phòng nghỉ cần cờ LÂM HẠ VẪN TIN ANH: đi 2A hoặc 3A), hoặc `S07_C` → chọn 6A (cần cờ CÓ ĐOẠN QUAY ĐÊM MƯA: đi 1A hoặc 1C). Mỗi cờ là một mảnh bằng chứng nằm ở một chiếc điện thoại, và mỗi mảnh chỉ dùng được ở một phòng: ảnh 21:46 trong máy vợ (phòng nghỉ, vợ ngồi cạnh) / đoạn quay trong máy anh (phòng họp, trước mặt Bạch Trà). Twist lộ trọn: bằng chứng mốc 21:46 tới ban kiểm soát, Bạch Trà bị giữ trước khi kịp có vân tay; lễ ký sáp nhập hoãn, nhưng anh giữ được vợ và sự thật. Đường 5A: anh chọn vợ ngay lúc nước đổ, cái giá chỉ là lễ ký. Đường 6A: anh đi với Bạch Trà, vợ tự về trong chiếc váy ướt; chính đoạn quay anh lưu "phòng tin đồn" — cho thấy đêm mưa anh không đón lấy cô ta — là thứ kéo vợ quay lại; đêm ấy là cái giá, câu chốt "vẫn kịp" nhắc lại nó. *Gợi ý chơi lại:* cờ niềm tin ở 2A/3A rồi chọn 4A, hoặc cờ đoạn quay ở 1A/1C rồi chọn 4C và đừng chạm vào máy.
 
 **Bối cảnh & Tạo hình:** Ban công đầy nắng sớm tại nhà vườn ngập cây xanh, trên bàn có hai ly cà phê và bản vẽ thiết kế mới. Trần Minh mặc sơ mi trắng xắn tay áo, thư thái; Lâm Hạ mặc đầm linen vàng nhạt, tóc buộc thấp, rạng rỡ.
 
-**Shot 0 (7s · Cận tay, cùng đêm – thêm):** Màn hình điện thoại của bạn: đoạn quay đêm mưa ghép cạnh ảnh "21:46" từ máy Lâm Hạ; ngón cái bạn — thứ Bạch Trà cần — chỉ chạm vào nút gửi cho ban kiểm soát.
+**Shot 0 (7s · Cận tay, cùng đêm – thêm):** Màn hình điện thoại của bạn: một tệp mang mốc "21:46", dòng "Đã gửi — Ban kiểm soát"; ngón cái bạn — thứ Bạch Trà cần — vừa rời nút gửi, không chạm vào thứ gì khác.
 
 **Shot 1 (6s · Wide / Slow Push-in):** Ánh nắng mai phủ đầy ban công xanh mát, máy tiến chậm lại bàn cà phê và bản vẽ; dưới bản vẽ là tờ báo sáng gập đôi, tít nhỏ "Sáp nhập tạm hoãn — thư ký bị bắt vì chép trộm dữ liệu".
 
@@ -431,7 +440,7 @@ Góc quay chủ đạo: POV (Góc nhìn thứ nhất của nhân vật Trần Mi
 
 #### END_CHIEC_GHE_TRONG · ENDING 2 – Chiếc Ghế Trống *(Bittersweet)*
 
-*Cách đạt:* chọn 4B ở `S06`, 5B ở `S07_A`, hoặc 6C ở `S07_C` (mở với mọi tổ hợp cờ). Trên mọi đường, đúng lúc vợ cần, anh đã chọn lễ ký và thể diện trước báo giới: thương vụ được ký, bản sao vẫn khóa vì không ai chạm vân tay, Lâm Hạ ra đi. *Gợi ý chơi lại:* giữ niềm tin của vợ (2A/3A) và chọn 4A.
+*Cách đạt:* chọn 4B ở `S06`, 5B ở `S07_A`, hoặc 6C ở `S07_C` (mở với mọi tổ hợp cờ). Trên mọi đường, đúng lúc vợ cần, anh đã chọn lễ ký và thể diện trước báo giới: thương vụ được ký, bản sao vẫn khóa vì không ai chạm vân tay, Lâm Hạ ra đi. *Gợi ý chơi lại:* giữ niềm tin của vợ (2A/3A) và chọn 4A, hoặc giữ đoạn quay đêm mưa (1A/1C) và ở phòng họp đừng chạm vào máy cô ta.
 
 **Bối cảnh & Tạo hình:** Văn phòng Chủ tịch rộng lớn về đêm, kính nhìn xuống thành phố rực đèn; trên bàn có hồ sơ ký kết thành công, chiếc nhẫn cưới và tờ đơn ly hôn đã ký. Trần Minh mặc vest đen chỉnh tề nhưng cô độc; qua cảnh flashback ngắn, Lâm Hạ khoác áo măng tô be kéo vali bước qua sảnh sân bay lúc rạng sáng.
 
@@ -455,7 +464,7 @@ Góc quay chủ đạo: POV (Góc nhìn thứ nhất của nhân vật Trần Mi
 
 #### END_VAN_CO_LAT_NGUOC · ENDING 3 – Ván Cờ Lật Ngược *(Bad)*
 
-*Cách đạt:* chọn 5C ở `S07_A` hoặc 6B ở `S07_C` (mở với mọi tổ hợp cờ). Muốn tự tìm bằng chứng, anh chạm vân tay mở máy của Bạch Trà — chính là thứ cô cần để mở bản sao 21:46. Twist lộ theo cách tệ nhất: lựa chọn "cứng rắn" của anh là chiếc chìa khóa cuối cùng. *Gợi ý chơi lại:* giữ đoạn quay đêm mưa (1A/1C) và niềm tin của vợ (2A/3A) để ghép đủ bằng chứng mà không cần chạm vào máy cô ta.
+*Cách đạt:* chọn 5C ở `S07_A` hoặc 6B ở `S07_C` (mở với mọi tổ hợp cờ). Muốn tự tìm bằng chứng, anh chạm vân tay mở máy của Bạch Trà — chính là thứ cô cần để mở bản sao 21:46. Twist lộ theo cách tệ nhất: lựa chọn "cứng rắn" của anh là chiếc chìa khóa cuối cùng. *Gợi ý chơi lại:* giữ niềm tin của vợ (2A/3A) để có ảnh 21:46 ở phòng nghỉ, hoặc giữ đoạn quay đêm mưa (1A/1C) để ở phòng họp không cần chạm vào máy cô ta.
 
 **Bối cảnh & Tạo hình:** Phòng họp trống trơn vào đêm muộn, màn hình tivi lớn đang phát bản tin biến động cổ phiếu và bê bối rò rỉ dữ liệu của tập đoàn. Trần Minh áo sơ mi xộc xệch, cà vạt nới lỏng, gương mặt bàng hoàng; Bạch Trà lột xác sang chảnh với tóc chải gọn, đầm ánh kim xẻ sâu, cầm ly rượu vang bước vào.
 
@@ -492,15 +501,15 @@ Góc quay chủ đạo: POV (Góc nhìn thứ nhất của nhân vật Trần Mi
 
 | Cờ | Đặt ở | Đọc ở |
 |---|---|---|
-| `nam_bang_chung` CÓ ĐOẠN QUAY ĐÊM MƯA | 1A (`S02_A` chụp nhật ký) · 1C (`S02_C` quay đoạn phim) | 5A, 6A |
-| `ha_van_tin` LÂM HẠ VẪN TIN ANH | 2A (`S04_A`) · 3A (`S04_B`) | 4A, 5A, 6A |
+| `nam_bang_chung` CÓ ĐOẠN QUAY ĐÊM MƯA | 1A (`S02_A` lưu đoạn camera) · 1C (`S02_C` quay qua vách kính) | 6A (mở kết True ở phòng họp) |
+| `ha_van_tin` LÂM HẠ VẪN TIN ANH | 2A (`S04_A`) · 3A (`S04_B`) | 4A (mở phòng nghỉ `S07_A` → 5A kết True) |
 
 | Bằng chứng | Vợ tin | Kết đạt được |
 |---|---|---|
 | không | không | Chiếc Ghế Trống (4B, 6C) · Ván Cờ Lật Ngược (6B) |
-| có | không | Chiếc Ghế Trống (4B, 6C) · Ván Cờ Lật Ngược (6B) — đoạn quay một mình chưa đủ, thiếu ảnh 21:46 trong máy vợ |
-| không | có | Chiếc Ghế Trống (4B, 5B, 6C) · Ván Cờ Lật Ngược (5C, 6B) |
-| có | có | Bình Minh Sau Cơn Mưa (5A, 6A) · Chiếc Ghế Trống (4B, 5B, 6C) · Ván Cờ Lật Ngược (5C, 6B) |
+| có | không | Bình Minh Sau Cơn Mưa (4C → 6A) · Chiếc Ghế Trống (4B, 6C) · Ván Cờ Lật Ngược (6B) |
+| không | có | Bình Minh Sau Cơn Mưa (4A → 5A) · Chiếc Ghế Trống (4B, 5B, 6C) · Ván Cờ Lật Ngược (5C, 6B) |
+| có | có | Bình Minh Sau Cơn Mưa (5A hoặc 6A) · Chiếc Ghế Trống (4B, 5B, 6C) · Ván Cờ Lật Ngược (5C, 6B) |
 
 Luật ngầm của Bạch Trà (giữ mọi kết nhất quán): cô chỉ tung dữ liệu khi có được vân tay Chủ tịch (5C, 6B); nếu không ai chạm vào máy cô, bản sao vẫn khóa — bị thu giữ (Kết 1, qua 5A hoặc 6A) hoặc theo cô ra khỏi phòng nhưng vô dụng (Kết 2).
 
@@ -510,20 +519,19 @@ Luật ngầm của Bạch Trà (giữ mọi kết nhất quán): cô chỉ tung
 |---|---|---|
 | LỰA CHỌN 4 | vợ không tin | 4B, 4C |
 | LỰA CHỌN 4 | vợ tin | 4A, 4B, 4C |
-| LỰA CHỌN 5 (chỉ vào khi vợ tin) | không bằng chứng | 5B, 5C |
-| LỰA CHỌN 5 | có bằng chứng | 5A, 5B, 5C |
-| LỰA CHỌN 6 | thiếu một trong hai cờ | 6B, 6C |
-| LỰA CHỌN 6 | đủ cả hai cờ | 6A, 6B, 6C |
+| LỰA CHỌN 5 (chỉ vào khi vợ tin) | mọi tổ hợp | 5A, 5B, 5C |
+| LỰA CHỌN 6 | không có đoạn quay | 6B, 6C |
+| LỰA CHỌN 6 | có đoạn quay | 6A, 6B, 6C |
 
 Mọi tổ hợp cờ có ít nhất 2 phương án mở. LỰA CHỌN 1, 2, 3 không khóa.
 
-**(d) Thời lượng theo đường (cộng số giây từng shot):** 7 cảnh trước kết + 1 kết, hoặc 8 cảnh qua `S07_A`/`S07_C`. Máy đếm lại sau khi rút còn 3 kết, trên 56 tổ hợp đường × cờ: ngắn nhất ≈ 239s (đi thẳng 4B → Kết 2), trung vị ≈ 271s, dài nhất ≈ 278s (qua `S07_A`/`S07_C` → Kết 2). Mỗi cảnh 32–39s, 5–7 shot.
+**(d) Thời lượng theo đường (cộng số giây từng shot):** 7 cảnh trước kết + 1 kết, hoặc 8 cảnh qua `S07_A`/`S07_C` (đường 6A thêm 3 shot phản ứng ≈20s). Máy đếm lại ở vòng hoàn thiện cuối, trên 62 tổ hợp đường × cờ: ngắn nhất ≈ 239s (đi thẳng 4B → Kết 2), trung vị ≈ 274s, dài nhất ≈ 295s (qua `S07_C` → 6A → Kết 1). Mỗi cảnh 32–38s, 5–7 shot.
 
 **Quy tắc shot ≤ 8s:** mọi shot trong file dài 4–8s (máy đếm: dài nhất 8s); không có ngoại lệ > 8s. Các shot gốc chứa cả hành động lẫn thoại được tách thành shot hành động + shot thoại nối đúng tư thế/cú máy (`S01` Shot 2→3, `S03` Shot 3→4, `S06` Shot 2→3). Hai câu thoại gốc dài hơn 8s được chia theo nhịp câu sang hai shot liên tiếp, giữ nguyên chữ và thứ tự: Lâm Hạ ở Kết 1 (Shot 3 + Shot 4), VO Lâm Hạ ở Kết 2 (Shot 3 + Shot 4, cắt ở dấu "...").
 
 **Hậu kỳ:** 13 cảnh + 3 kết = 16 hậu kỳ (≤ 20).
 
-**(e) Lựa chọn yếu nhất:** LỰA CHỌN 1 — 1A và 1C cùng đặt một cờ (đoạn quay), chỉ khác cảnh hệ quả và loại đoạn quay (camera lúc ngã vào / vân tay hỏng qua kính); hậu quả về sau như nhau. (Sau khi rút còn 3 kết, 6A đi tới kết True qua nhịp riêng — xin ảnh vợ, bắt Bạch Trà — còn 6C tới Chiếc Ghế Trống.) Điểm yếu mới: cờ đoạn quay một mình (không có niềm tin của vợ) không còn đổi kết nào. LỰA CHỌN 1 không có lối gỡ cờ bằng chứng nếu đã chọn 1B (có chủ ý: ân cần với Bạch Trà thì không thấy cô ta làm gì).
+**(e) Lựa chọn yếu nhất:** LỰA CHỌN 1 — 1A và 1C cùng đặt một cờ (đoạn quay), chỉ khác cảnh hệ quả và nội dung đoạn quay (camera lúc cô ngã vào và bị anh bảo về / vân tay hỏng qua vách kính); về sau cả hai mở cùng lối 6A. Đã giảm nhẹ ở vòng cuối: 1B nay có hậu quả riêng (đóng lối phòng họp, chỉ còn đường niềm tin), còn 1A/1C giữ cả hai lối tới kết True. LỰA CHỌN 1 không có lối gỡ cờ bằng chứng nếu đã chọn 1B (có chủ ý: ân cần với Bạch Trà thì không thấy cô ta làm gì).
 
 **(f) Giữ nguyên văn:** toàn bộ thoại gốc (Bạch Trà ở `S01`, `S06`, Kết 3; Lâm Hạ ở `S03`, Kết 1, VO Kết 2), nhãn và câu phản ứng của 1A–1C, 2A–2C, nhãn và thoại của 3A–3C (nay 4A–4C), các shot gốc của S01/S02/S03 (nay `S01`/`S03`/`S06`) và của 3 kết, khối Tạo hình nhân vật & bối cảnh, mã kết cục.
 
@@ -577,3 +585,14 @@ Mọi tổ hợp cờ có ít nhất 2 phương án mở. LỰA CHỌN 1, 2, 3 k
 * **Giá công bằng giữ nguyên:** người có cả hai cờ chọn 4C không bị buộc vào ly hôn (6A vẫn tới True), nhưng trả giá: lễ ký hoãn và đêm Lâm Hạ tự về trong chiếc váy ướt. Kết 1 sửa cho đúng cả hai đường: Shot 0 thành màn hình điện thoại ghép đoạn quay + ảnh 21:46 (bỏ bàn trang điểm và tay Lâm Hạ — chỉ có ở 5A); câu chốt "May mà anh đã nhìn em" → "May mà anh vẫn kịp nhìn về em" (đúng cả khi anh quay về phía vợ muộn ở 6A). Gợi ý chơi lại Kết 3 nay nhắc cả hai cờ.
 * **Không đổi:** che twist (`S01`, `S02_*`, nhãn khóa không lộ "bản sao"), 5 manh mối, cao trào 3 nhịp, mọi thoại 1:1, id cảnh và kết gốc, mã lựa chọn. Thẻ tập (Cờ, Kết cục, Bối cảnh chính), sơ đồ, bảng cờ (b), bảng (c), thời lượng (d), Hậu kỳ, (e) đã cập nhật.
 * **Mô phỏng bằng code (sau rút gọn):** 56 đường × tổ hợp cờ; mọi nút có khóa còn ≥ 2 phương án mở (LỰA CHỌN 4: 2–3, 5: 2–3, 6: 2–3); cả 3 kết đạt được; Kết 1 chỉ khi đủ 2 cờ. Shot dài nhất 8s; 13 cảnh + 3 kết = 16 hậu kỳ; checker: 22 nodes, 30 edges, 3 endings, 0 lỗi.
+
+**Hoàn thiện lần cuối:** *(thay thế mọi mô tả "Kết 1 cần cả hai cờ" / "5A, 6A đọc cả hai cờ" ở các mục cũ phía trên; id cảnh, id kết, mã lựa chọn, số cảnh, cạnh sơ đồ không đổi)*
+
+* **Mỗi cờ một mình đổi kết (sửa điểm yếu "cờ đoạn quay một mình không đổi kết nào"):** bằng chứng tách thành hai mảnh ở hai chiếc điện thoại, mỗi mảnh dùng ở một phòng. `S07_A` (vào bằng 4A, cần LÂM HẠ VẪN TIN ANH): 5A bỏ khóa cờ đoạn quay — ảnh 21:46 của vợ (chụp từ đúng bàn Chủ tịch, giờ đó chỉ Bạch Trà ở đó) + thu máy tính bảng là đủ cho ban kiểm soát. `S07_C` (vào bằng 4C, mọi tổ hợp): 6A bỏ khóa cờ niềm tin — đoạn quay đêm mưa + tệp "21:46 · chờ vân tay" vừa lộ trên máy cô là đủ, không cần ảnh của vợ. Nhãn khóa 6A đổi về "Anh không giữ lại đoạn quay nào từ đêm mưa" (bỏ nhãn kép).
+* **Đoạn quay trả công hai lần (nâng twist):** 6A gửi đoạn quay cho cả Lâm Hạ — thứ anh lưu "phòng tin đồn" đúng là xóa được nghi ngờ ngoại tình (cho thấy đêm mưa anh không đón lấy Bạch Trà), nên kết True đúng cả khi vợ chưa tin (đường 2C/3B → 4C → 6A). Câu tin nhắn của Lâm Hạ giữ nguyên, nay là trả lời đoạn quay chứ không kèm ảnh.
+* **4A vs 4C (điểm yếu "cả hai tới True khi đủ cờ"):** nay là hai cách thắng khác nhau, không còn cùng một cơ chế: 4A dùng mảnh của vợ, giá chỉ là lễ ký; 4C dùng mảnh của anh, giá thêm đêm của Lâm Hạ trong chiếc váy ướt. Người có cả hai cờ chọn đường nào cũng tới True nhưng trả giá khác nhau (giữ — đây là lựa chọn thật, không phải trùng nghĩa).
+* **Phản ứng 6A > 8s (sửa):** khối ngoặc đơn dài dưới 6A tách thành "Phản ứng 6A" 3 shot (7s/7s/6s): gửi đoạn quay + bảo vệ niêm phong máy · Bạch Trà ngoái lại · tin trả lời của Lâm Hạ.
+* **Kết 1 đúng cho mọi đường vào:** "Cách đạt" viết lại theo hai mảnh bằng chứng; Shot 0 bỏ "đoạn quay ghép ảnh vợ" (sai trên đường chỉ có một mảnh) → tệp mốc "21:46", dòng "Đã gửi — Ban kiểm soát", ngón cái chỉ chạm nút gửi. 5A đổi thoại thành "Gửi ảnh đó cho anh. Hoãn lễ ký, thu máy của cô ta." để ngón cái gửi ở Shot 0 đúng cả đường 5A.
+* **Gợi ý chơi lại** Kết 1, 2, 3 và thẻ tập (Cờ, Cờ là gì?, Kết cục), sơ đồ (nhãn 5A, 6A), bảng (b), (c), (d), (e) cập nhật.
+* **1A vs 1C (còn yếu, có chủ ý):** vẫn cùng một cờ; khác cảnh hệ quả và nội dung đoạn quay. Nay 1B có hậu quả hạ nguồn rõ (đóng lối phòng họp), nên LỰA CHỌN 1 không còn chỉ là "có/không cờ" vô hình.
+* **Mô phỏng bằng code (`enum89.py`):** 62 đường × tổ hợp cờ; không nút treo, không cụt; mọi nút có khóa ≥ 2 phương án mở (LỰA CHỌN 4: 2–3, 5: 3, 6: 2–3); kết đạt theo tổ hợp cờ — không cờ: Kết 2, 3 · chỉ đoạn quay: Kết 1 (qua 6A), 2, 3 · chỉ niềm tin: Kết 1 (qua 5A), 2, 3 · cả hai: cả 3; số đường tới Kết 1/2/3 = 14/30/18. Mọi lựa chọn 1–3 đổi tập kết đạt được hoặc cờ. Shot dài nhất 8s (88 shot); 13 cảnh + 3 kết = 16; checker: 22 nodes, 30 edges, 3 endings, 0 lỗi.

@@ -9,7 +9,7 @@
 | Chế độ trạng thái | `free` (2 cờ) |
 | Bối cảnh chính | A: Hầm rượu ngầm (S01, S02_A, S02_C) · B: Phòng làm việc riêng (S02_B, S03, S04_A, S04_B, S04_C) · C: Bến cảng đêm (S05, S06_A–S06_C, END_VIEN_DAN_CUOI_CUNG) · Ngoại lệ của kết theo bản gốc: sảnh dinh thự (END_NGAI_VANG_BAT_BAI), phòng họp tòa nhà chọc trời (END_BONG_TOI_NUOT_CHUNG) |
 | Nhân vật | `kael` Kael (POV, 34t, thủ lĩnh gia tộc Vespera; tóc vuốt ngược, sẹo mảnh ở đuôi lông mày trái, sơ mi đen, áo khoác da/vest đen, nhẫn bạc đen) · `elena` Elena (31t, vợ Kael, phu nhân gia tộc / cố vấn ngầm; tóc đen dài búi thấp, đầm đen tuyền hoặc đỏ đô, găng tay da mảnh có khuy bạc hình vương miện) · `seraphina` Seraphina (25t, người liên lạc; tóc bob nâu khói/bạch kim, đầm lụa xẻ tà xanh rêu hoặc trench coat dài tối màu, mặt dây chuyền bạc hình vương miện) |
-| Cờ | `da_kiem_the_nho=true` · **ĐÃ KIỂM THẺ NHỚ**: Kael đã mở thẻ nhớ của Seraphina, biết bằng chứng là đồ giả của nhà Draven và biết sáu vị trí tay súng ở Bến số 7 — đặt ở 1B, đọc ở 3A — gợi ý khóa: "Anh chưa từng mở thẻ nhớ của Seraphina" / "You never checked Seraphina's memory card" <br> `elena_nam_ke_hoach=true` · **ELENA NẮM KẾ HOẠCH**: Kael tin Elena, đưa cô sơ đồ Bến số 7; người của Elena vào vị trí chờ hiệu tay của anh và Kael đeo tai nghe nối với cô — đặt ở 2A, đọc ở 3A — gợi ý khóa: "Elena chưa nắm kế hoạch của anh" / "Elena isn't in on your plan" |
+| Cờ | `da_kiem_the_nho=true` · **ĐÃ KIỂM THẺ NHỚ**: Kael đã mở thẻ nhớ của Seraphina, biết bằng chứng là đồ giả của nhà Draven và biết sáu vị trí tay súng ở Bến số 7 — đặt ở 1B, đọc ở 3A (khóa) và ở biến thể `S04_A`, `S05`, `S06_B`, `S06_C` — gợi ý khóa: "Anh chưa từng mở thẻ nhớ của Seraphina" / "You never checked Seraphina's memory card" <br> `elena_nam_ke_hoach=true` · **ELENA NẮM KẾ HOẠCH**: Kael tin Elena, đưa cô sơ đồ Bến số 7; người của Elena vào vị trí chờ hiệu tay của anh và Kael đeo tai nghe nối với cô — đặt ở 2A, đọc ở 3A (khóa) và ở biến thể `S05`, `S06_B`, `S06_C`, hai kết Bad — gợi ý khóa: "Elena chưa nắm kế hoạch của anh" / "Elena isn't in on your plan" |
 | Cờ là gì? | ĐÃ KIỂM THẺ NHỚ = Kael biết "bằng chứng phản bội" là giả và biết sáu tay súng nhà Draven đứng ở đâu. ELENA NẮM KẾ HOẠCH = Elena biết giờ, nơi và chờ hiệu tay của Kael, có tai nghe nối thẳng với anh. Siết vòng vây không đổ máu cần cả hai: biết kẻ địch đứng đâu và có người đứng sau lưng để ra tay |
 | Kết cục | `END_NGAI_VANG_BAT_BAI` (True, cần cả hai cờ, chọn 3A — giữ ngai, mất tuyến cảng) · `END_VIEN_DAN_CUOI_CUNG` (Bad, chọn 3B — mất mạng, Seraphina bị nhà Draven bắt làm con tin) · `END_BONG_TOI_NUOT_CHUNG` (Bad, chọn 3C — mất ghế và mất vợ) |
 
@@ -207,7 +207,9 @@ Góc quay chủ đạo: POV (Góc nhìn thứ nhất của nhân vật Kael – 
 
 **ELENA:** Tai nghe này nối thẳng với em. Anh nói, em nghe. Anh im lặng, em cũng nghe.
 
-**Shot 4 (7s · POV):** Kael gài tai nghe vào túi áo ngực, cầm khẩu súng ngắn trên bàn giắt vào áo khoác.
+**Shot 4 (7s · POV):** Kael gài tai nghe vào túi áo ngực, cầm khẩu súng ngắn trên bàn giắt vào áo khoác. Nếu đã mở thẻ ở 1B, tay anh gõ lên sáu chấm đỏ trên màn hình máy tính còn mở; Elena chỉ liếc qua, không hỏi anh lấy sơ đồ từ đâu.
+
+**KAEL:** *(chỉ khi đi 1B)* Họ có sáu người. Tới bến, anh đọc vị trí cho em.
 
 **Shot 5 (7s · Close-up – Elena):** Elena khẽ mỉm cười, tay đặt lên công tắc đèn bàn.
 
@@ -267,11 +269,13 @@ Góc quay chủ đạo: POV (Góc nhìn thứ nhất của nhân vật Kael – 
 
 **Bối cảnh:** Bến cảng vắng người về đêm (Bến số 7, đúng giờ hẹn trên bản chuyển giao), container xếp chồng cao, đèn pha chiếu sáng từng vệt trắng xanh trên mặt nước đen sẫm. Tiếng sóng vỗ, gió biển, tiếng bước chân dồn dập và tiếng lên đạn vang lên trong đêm. Khẩu súng ngắn giắt trong áo khoác Kael trên mọi tuyến. Người của Elena có mặt trên mọi tuyến (2A: theo kế hoạch, chờ hiệu tay của Kael; 2B: đội tinh nhuệ chỉ nhận lệnh Elena; 2C: Elena tự tới như đã nói). Kael chỉ biết sáu tay súng đứng đâu nếu đã mở thẻ (1B).
 
-**Shot 1 (7s · Wide / Tracking):** Máy bám theo bước chân Kael tiến ra khu container, đèn pha quét ngang qua màn đêm và làn sương mỏng.
+**Shot 1 (7s · Wide / Tracking):** Máy bám theo bước chân Kael tiến ra khu container, đèn pha quét ngang qua màn đêm và làn sương mỏng. Nếu đi 2A, tai nghe Elena trao đã nằm trong tai Kael; giọng cô rè lên.
+
+**ELENA:** *(qua tai nghe, chỉ khi đi 2A)* Em ở sau dãy phía đông. Tay anh chưa giơ, không ai bước ra.
 
 **Shot 2 (8s · Pan – Medium Wide):** Máy lia ngang từ bục container nơi Seraphina đứng cùng nhóm tay súng lạ mặt sang phía đối diện nơi Elena xuất hiện cùng lực lượng tinh nhuệ của gia tộc. Tay súng bên Seraphina đeo băng tay xám; Seraphina giơ tập bản chuyển giao, mặt dây chuyền bạc trên cổ, và liếc sang Elena đúng một nhịp trước khi nhìn lại ống kính.
 
-**Shot 3 (6s · POV – nhìn xuống ngực):** Sáu chấm laser đỏ lần lượt trượt lên ngực áo Kael; tiếng lên đạn dồn từ nóc container.
+**Shot 3 (6s · POV – nhìn xuống ngực):** Sáu chấm laser đỏ lần lượt trượt lên ngực áo Kael; tiếng lên đạn dồn từ nóc container. Nếu đã mở thẻ ở 1B, mắt Kael lướt đúng sáu điểm trên sơ đồ đêm qua, khớp từng chấm; nếu không, laser đến từ bóng tối, anh không biết nòng nào ở đâu.
 
 **Shot 4 (7s · Medium Shot – Seraphina):** Seraphina dang tay giữa luồng đèn pha.
 
@@ -325,7 +329,9 @@ Góc quay chủ đạo: POV (Góc nhìn thứ nhất của nhân vật Kael – 
 
 **SERAPHINA:** Anh lao vào vì dữ liệu, Kael. Chưa bao giờ nhìn ra em đứng về phía ai.
 
-**Shot 3 (6s · Wide):** Trên nóc container sau lưng cô, một tay súng băng tay xám nâng nòng; bên kia bến, Elena vẫn đứng yên, tay buông thõng — anh lao lên một mình, không gọi cô.
+**Shot 3 (6s · Wide):** Trên nóc container sau lưng cô, một tay súng băng tay xám nâng nòng; bên kia bến, Elena vẫn đứng yên, tay buông thõng — anh lao lên một mình, không gọi cô. Nếu đã mở thẻ ở 1B, mắt Kael bắt đúng chấm đỏ anh từng thấy trên sơ đồ: biết nó ở đó, vẫn không giơ tay gọi ai.
+
+**ELENA:** *(qua tai nghe, chỉ khi đi 2A)* Tay anh đâu, Kael?
 
 **Shot 4 (6s · POV / Tilted):** Tiếng súng; khung hình giật mạnh, chao nghiêng về phía thùng container; tay Kael ôm lấy vạt áo khoác đang thấm vết sẫm.
 
@@ -341,7 +347,9 @@ Góc quay chủ đạo: POV (Góc nhìn thứ nhất của nhân vật Kael – 
 
 **Shot 1 (6s · POV):** Kael bước ra giữa vệt đèn pha, lên bục; Seraphina chìa tập bản chuyển giao và cây bút.
 
-**Shot 2 (6s · Insert):** Tay Kael ký lên trang cuối; dưới chữ ký, dòng chữ nhỏ: "kèm quyền chủ tọa gia tộc Vespera".
+**SERAPHINA:** *(chỉ khi đi 1B)* Anh biết thẻ là đồ giả mà vẫn cầm bút?
+
+**Shot 2 (6s · Insert):** Tay Kael ký lên trang cuối; dưới chữ ký, dòng chữ nhỏ: "kèm quyền chủ tọa gia tộc Vespera". Nếu đi 2A, tai nghe vẫn mở: tiếng ngòi bút sột soạt đi thẳng vào tai Elena bên kia bến.
 
 **Shot 3 (7s · Close-up – Seraphina):** Seraphina gập tập giấy, nhìn thẳng vào ống kính.
 
@@ -383,7 +391,7 @@ Góc quay chủ đạo: POV (Góc nhìn thứ nhất của nhân vật Kael – 
 
 #### END_VIEN_DAN_CUOI_CUNG · ENDING 2 – Viên Đạn Cuối Cùng *(Bad)*
 
-*Cách đạt:* `S05` → chọn 3B (mở với mọi tổ hợp cờ) → `S06_B`. Loại theo bản gốc: Tragic Ending. Elena đứng yên vì Kael lao lên một mình, không gọi cô. Cái giá: mạng sống, và Seraphina — nhà Draven lôi cô đi làm con tin cùng bản gốc trong dây chuyền; vết twist ở shot cuối (khuy găng vương miện của Elena sát ảnh mặt dây chuyền vương miện). *Gợi ý chơi lại:* đừng lao lên một mình; mở thẻ nhớ ở 1B để biết tay súng đứng đâu.
+*Cách đạt:* `S05` → chọn 3B (mở với mọi tổ hợp cờ) → `S06_B`. Loại theo bản gốc: Tragic Ending. Elena đứng yên vì Kael lao lên một mình, không gọi cô. Tông: tang thương — Elena tới bên anh khi đã muộn (khác kết 3 lạnh lùng: sống mà mất hết). Cái giá: mạng sống, và Seraphina — nhà Draven lôi cô đi làm con tin cùng bản gốc trong dây chuyền; vết twist ở shot cuối (khuy găng vương miện của Elena sát ảnh mặt dây chuyền vương miện). *Gợi ý chơi lại:* đừng lao lên một mình; mở thẻ nhớ ở 1B để biết tay súng đứng đâu.
 
 **Bối cảnh & Tạo hình:** Bến cảng chìm trong làn sương lạnh và ánh đèn nhấp nháy đỏ xanh từ xa. Kael dựa lưng vào thùng container, áo khoác dính vết sẫm màu; ở phía xa, Elena đứng lặng lẽ nhìn lại. Sau tiếng súng, người của Elena khép kín bến; tay súng nhà Draven tháo chạy, lôi Seraphina theo làm con tin.
 
@@ -395,9 +403,11 @@ Góc quay chủ đạo: POV (Góc nhìn thứ nhất của nhân vật Kael – 
 
 **SERAPHINA (VOICEOVER):** Anh luôn muốn nắm tất cả trong tay... nhưng quên mất rằng có những thứ càng siết chặt càng dễ vỡ.
 
-**Shot 4 (7s · Màn hình đen – chỉ có tiếng):** Tiếng gót giày trên nền bê tông ướt tiến lại gần, dừng sát ống kính.
+**Shot 4 (8s · Màn hình đen – chỉ có tiếng):** Tiếng gót giày chạy trên nền bê tông ướt, tiếng vải đầm quỳ xuống vũng nước sát ống kính; hơi thở Elena lần đầu run.
 
-**ELENA:** *(Giọng sát tai, trong bóng tối)* Em đứng đó cả đêm, Kael. Anh chưa một lần quay lại tìm em.
+**ELENA:** *(Thì thầm sát tai, giọng vỡ)* Em ở ngay đây, Kael. Chỉ cần anh gọi em một tiếng.
+
+**ELENA:** *(chỉ khi đi 2A)* Tai nghe vẫn mở. Em nghe anh chạy... chỉ không nghe anh gọi.
 
 **Shot 5 (6s · Insert):** Một vệt đèn pha quét qua bóng tối: điện thoại trong bàn tay đeo găng của Elena sáng lên — tấm ảnh mặt dây chuyền vương miện của Seraphina đặt trên nền vải xám, không kèm chữ; khuy bạc vương miện trên cổ găng nằm sát màn hình. Đèn tắt hẳn.
 
@@ -414,6 +424,8 @@ Góc quay chủ đạo: POV (Góc nhìn thứ nhất của nhân vật Kael – 
 **SERAPHINA:** Không ai thực sự làm chủ bóng tối cả, Kael. Chúng ta chỉ đang thay phiên nhau giữ lấy nó thôi.
 
 **Shot 3 (7s · Medium Shot):** Cửa phòng họp mở; Elena bước vào, đứng sau ghế chủ tọa, đặt bàn tay đeo găng lên vai Seraphina — khuy bạc vương miện nằm sát mặt dây chuyền vương miện trên cổ cô.
+
+**ELENA:** *(chỉ khi đi 2A)* Lúc anh ký, tai nghe vẫn mở. Em nghe rõ từng nét.
 
 **Shot 4 (8s · Close-up – Elena):** Elena nhìn thẳng vào ống kính, không cười.
 
@@ -436,7 +448,7 @@ Góc quay chủ đạo: POV (Góc nhìn thứ nhất của nhân vật Kael – 
 * **Twist:** Seraphina là người của Elena cài vào nhà Draven; sơ đồ sáu tay súng trong thẻ là quà Seraphina gài cho Kael; cả đêm là bài thử của Elena. Đảo ngược hai niềm tin: Seraphina (kẻ phản bội → đồng minh của vợ anh) và Elena (người vợ bị động → người đặt bàn cờ). Đảo luôn ý nghĩa lựa chọn: 2A "Anh tin em" chính là câu trả lời bài thử cần; 1B "kiểm tra" chính là thứ món quà chờ. Lộ trọn ở `S06_A` + `END_NGAI_VANG_BAT_BAI`, chỉ khi người chơi tự nhặt đủ hai cờ; lộ phần lớn ở `S06_C` + `END_BONG_TOI_NUOT_CHUNG` (Bad), để lại hình ảnh ở `END_VIEN_DAN_CUOI_CUNG` (khuy găng vương miện của Elena sát ảnh mặt dây chuyền vương miện). Không thêm nhân vật.
 * **Manh mối gài (S01–S03, có trên mọi tuyến):** (1) hình ảnh — mặt dây chuyền bạc hình vương miện của Seraphina (`S01` Shot 2) trùng mẫu khuy găng bạc vương miện năm răng của Elena (`S03` Shot 2); (2) câu nghe vô hại — Elena biết chính xác "Seraphina vừa rời khỏi khu vực phía nam" (`S03`, thoại gốc) vì Seraphina báo cho cô; (3) "em muốn một chỗ đứng thật sự" (`S01`, thoại gốc) = chỗ Elena hứa, trả bằng tuyến cảng ở `S06_A`; (4) "người đàn bà ngồi trên ngai vàng... chưa chắc đã giữ được vị trí đó đến sáng mai" (`S01`, thoại gốc) = Elena đặt cược ghế của mình vào bài thử. Manh mối theo tuyến: 1A — "Câu trả lời vừa rồi... sẽ có người rất muốn được nghe" (`S02_A`); 1B — Kael tự nói "Kẻ làm giả cẩu thả thật. Để lại cả chỗ người của mình sẽ đứng" (`S02_B`); 1C — cận cảnh vương miện năm răng trên dây chuyền ngay trước khi gặp khuy găng ở `S03`, và "anh nhìn kỹ người đứng sau anh" (`S02_C`); 2B/2C — Elena biết giờ hẹn 22:40 dù Kael chưa nói (`S04_B`, `S04_C`); `S05` Shot 2 — Seraphina liếc sang Elena một nhịp (mọi tuyến).
 * **Cao trào 3 nhịp:** bị dồn = `S05` (sáu chấm laser trên ngực Kael, "Sáu khẩu súng, một cây bút") → lật bài = nửa đầu `S06_x` (3A: sáu vị trí bị rọi, dây chuyền trùng khuy găng; 3B: "Chưa bao giờ nhìn ra em đứng về phía ai"; 3C: trang cuối trao ghế chủ tọa, Seraphina đi sang phía Elena) → trả giá = shot cuối `S06_x` + kết. **Lựa chọn cuối đều mất một thứ cụ thể:** 3A mất tuyến cảng (Kael ký sang tên Seraphina) và bản gốc (về cổ Elena); 3B mất mạng và mất Seraphina (bị nhà Draven lôi đi làm con tin cùng bản gốc); 3C mất ghế chủ tọa và mất Elena.
-* **Hậu vị của kết:** True — thắng nhưng hiểu ra mình được thử và đã trả bằng tuyến cảng ("Biết đâu lại là quà của em"); Bad 2 — chết một mình trong tầm với của vợ và kéo theo người của cô ("Anh chưa một lần quay lại tìm em"); Bad 3 — tự tay hạ mình ("Trang cuối chỉ đổi tên người bị hạ").
+* **Hậu vị của kết:** True — thắng nhưng hiểu ra mình được thử và đã trả bằng tuyến cảng ("Biết đâu lại là quà của em"); Bad 2 — tang thương: chết trong tầm với của vợ, cô tới khi đã muộn ("Chỉ cần anh gọi em một tiếng"); Bad 3 — lạnh: sống, tự tay hạ mình ("Trang cuối chỉ đổi tên người bị hạ").
 * Đặt trước khi dùng: tập bản chuyển giao + dòng "Bến số 7 – 22:40 tối mai" (`S01`), mặt dây chuyền bạc (`S01`, `S02_A`, `S02_C`), khuy găng vương miện (`S03`), thư mục giả và sơ đồ sáu tay súng băng tay xám (`S02_B`), tai nghe nối với Elena (`S04_A`), khẩu súng ngắn giắt vào áo khoác (`S04_A`/`S04_B`/`S04_C`), khung ảnh cưới (`S03`, úp xuống ở `S04_C`), trang cuối "kèm quyền chủ tọa" (`S06_C` thấy, `S06_A` bị xé).
 * **Shot ngắn:** mọi shot ≤ 8 giây, ghi số giây trong ngoặc; các shot gốc giữ mô tả, chỉ thêm số giây; thoại dài chia theo câu sang shot liền kề (S01 lời Seraphina; S03 lời Elena; END_1 lời Elena). **Không có ngoại lệ > 8s.** Các shot dưới 6s là cú cắt/insert chốt cảnh: `S05` Shot 6 (4s · Cut on Action, giữ như bản gốc), `S04_A` Shot 6 (4s, đèn tắt), `END_BONG_TOI_NUOT_CHUNG` Shot 5 (5s).
 * Gán nhãn kết: bản gốc Good/Power → *(True)*, Tragic → *(Bad)*, Twist/Dark → *(Bad)*; loại gốc ghi trong dòng *Cách đạt*. "Nhà Draven" là tên gia tộc, tay súng không tên, không thoại.
@@ -480,12 +492,22 @@ Góc quay chủ đạo: POV (Góc nhìn thứ nhất của nhân vật Kael – 
 * Gợi ý thẻ nhớ chưa mở dồn vào nhãn khóa 3A: "Anh chưa mở thẻ nhớ để biết kẻ địch đứng đâu, hoặc Elena chưa nắm kế hoạch" (không lộ twist).
 * Cập nhật: thẻ tập (bối cảnh, cờ, kết cục), mermaid (bỏ cạnh 3D và nút `S06_D`/`END_LA_BAI_CHUA_LAT`), Cấu trúc, Twist, danh sách LỰA CHỌN 3, gợi ý chơi lại của `END_BONG_TOI_NUOT_CHUNG`, bảng (b)–(e). Hậu kỳ 17 → 15. Không đụng `S02_C`, giờ 22:40, giá tuyến cảng ở 3A và các manh mối.
 
+**Hoàn thiện lần cuối:**
+
+* Kiểm bằng script (`cache/scratch/vm_final.py`): 19 đường × 4 tổ hợp cờ; mọi nút đạt được, không ngõ cụt; LỰA CHỌN 3 luôn ≥ 2 phương án mở; True chỉ ở (1B, 2A, 3A) — 1 đường, cố ý (mỗi cờ chỉ một mã đặt, nới thêm mã đặt sẽ làm 1C/2C mất nghĩa); 9 đường mỗi kết Bad.
+* Thoại 1:1: 4 câu gốc chia sang shot liền nhau (`S01` ×2, `S03` 3 mảnh, `END_NGAI_VANG_BAT_BAI`) — script nối lại đúng từng chữ bản gốc; không thiếu câu nào.
+* Cờ ELENA NẮM KẾ HOẠCH đứng riêng nay đổi nội dung: `S05` Shot 1 giọng Elena qua tai nghe ("Tay anh chưa giơ, không ai bước ra"); `S06_B` Shot 3 "Tay anh đâu, Kael?"; `S06_C` Shot 2 tiếng ngòi bút đi vào tai Elena; `END_VIEN_DAN_CUOI_CUNG` Shot 4 "Em nghe anh chạy... chỉ không nghe anh gọi"; `END_BONG_TOI_NUOT_CHUNG` Shot 3 "Em nghe rõ từng nét". Tai nghe trả giá ở mọi kết.
+* Cờ ĐÃ KIỂM THẺ NHỚ đứng riêng nay đổi nội dung: `S05` Shot 3 Kael khớp sáu chấm laser với sơ đồ; `S06_B` Shot 3 biết tay súng ở đâu mà vẫn không gọi ai; `S06_C` Shot 1 Seraphina: "Anh biết thẻ là đồ giả mà vẫn cầm bút?".
+* `S04_A` Shot 4 (đi 1B + 2A): Kael báo "Họ có sáu người. Tới bến, anh đọc vị trí cho em" — lấp lỗ "vì sao không nói với Elena", nối thẳng tới lời gọi vị trí ở `S06_A` Shot 1; thêm manh mối: Elena không hỏi sơ đồ từ đâu ra.
+* Hai kết Bad tách tông: `END_VIEN_DAN_CUOI_CUNG` Shot 4 (7s → 8s) bỏ câu trách "Anh chưa một lần quay lại tìm em", thay bằng Elena quỳ xuống, giọng vỡ: "Em ở ngay đây, Kael. Chỉ cần anh gọi em một tiếng." (tang thương); `END_BONG_TOI_NUOT_CHUNG` giữ lạnh ("Trang cuối chỉ đổi tên người bị hạ"). Không thêm kết Bittersweet (giữ 3 kết của tác giả).
+* Không đổi id nút, cạnh, cờ, mã lựa chọn, id kết; vẫn 15 hậu kỳ.
+
 **(b) Bảng cờ:**
 
 | Cờ | Đặt ở | Cảnh cho thấy | Đọc ở |
 |---|---|---|---|
-| `da_kiem_the_nho` · ĐÃ KIỂM THẺ NHỚ | 1B | `S02_B` | 3A |
-| `elena_nam_ke_hoach` · ELENA NẮM KẾ HOẠCH | 2A | `S04_A` | 3A |
+| `da_kiem_the_nho` · ĐÃ KIỂM THẺ NHỚ | 1B | `S02_B` | 3A (khóa); biến thể `S04_A` Shot 4, `S05` Shot 3, `S06_B` Shot 3, `S06_C` Shot 1 |
+| `elena_nam_ke_hoach` · ELENA NẮM KẾ HOẠCH | 2A | `S04_A` | 3A (khóa); biến thể `S05` Shot 1, `S06_B` Shot 3, `S06_C` Shot 2, `END_VIEN_DAN_CUOI_CUNG` Shot 4, `END_BONG_TOI_NUOT_CHUNG` Shot 3 |
 
 | ĐÃ KIỂM THẺ NHỚ | ELENA NẮM KẾ HOẠCH | Kết đạt được |
 |---|---|---|
@@ -496,9 +518,9 @@ Góc quay chủ đạo: POV (Góc nhìn thứ nhất của nhân vật Kael – 
 
 **(c) Phương án mở ở LỰA CHỌN 3 theo tổ hợp cờ:** (0,0) → 3B, 3C · (1,0) → 3B, 3C · (0,1) → 3B, 3C · (1,1) → 3A, 3B, 3C. Mọi tổ hợp có ≥ 2 phương án mở. Cả 4 tổ hợp đều đạt được (1B hoặc 1A/1C × 2A hoặc 2B/2C).
 
-**(d) Thời lượng theo đường (cộng số giây các shot, chưa tính thời gian chọn; tính bằng code):** mọi đường đi qua 7 cảnh. 19 đường hợp lệ: ngắn nhất 246s, trung vị 251s, dài nhất 260s (cộng 17s thời gian chọn 5+6+6). **Hậu kỳ:** 12 cảnh `S..` + 3 kết = 15 hậu kỳ (≤ 20).
+**(d) Thời lượng theo đường (cộng số giây các shot, chưa tính thời gian chọn; tính bằng code):** mọi đường đi qua 7 cảnh. 19 đường hợp lệ: ngắn nhất 246s, trung vị 252s, dài nhất 260s (cộng 17s thời gian chọn 5+6+6). **Hậu kỳ:** 12 cảnh `S..` + 3 kết = 15 hậu kỳ (≤ 20).
 
-**(e) Lựa chọn yếu nhất:** 1B hoặc 2A khi đi một mình — từ khi bỏ 3D, mỗi cờ đứng riêng không mở thêm phương án nào ở LỰA CHỌN 3 (chỉ có cảnh riêng `S02_B` / `S04_A` và gợi ý khóa của 3A). Giữ vậy để True cần đủ hai nửa: biết kẻ địch và tin người đứng sau.
+**(e) Lựa chọn yếu nhất:** 1B hoặc 2A khi đi một mình — mỗi cờ đứng riêng vẫn không mở thêm phương án nào ở LỰA CHỌN 3 (True cần đủ hai nửa: biết kẻ địch và tin người đứng sau), nhưng nay đổi lời thoại/hình ở `S05`, `S06_B`, `S06_C` và hai kết Bad (xem bảng b).
 
 **(f) Giữ nguyên văn:** toàn bộ thoại và nội dung lựa chọn của bản gốc (S01, phòng làm việc, bến cảng, 3 kết), các dòng Bối cảnh, mô tả shot và Tạo hình nhân vật. Chỉ thêm câu vào dòng Bối cảnh/Shot (bản chuyển giao, dây chuyền, khuy găng, khung ảnh cưới, băng tay xám, chấm laser). Thoại dài của Seraphina (`S01`) và Elena (`S03`, `END_NGAI_VANG_BAT_BAI`) được chia theo câu sang các shot liền nhau, không đổi chữ. Một sửa câu: `S05` Shot 5 "đẩy cao trào trước thời gian đếm ngược" → "trước khi hiện lựa chọn" (quy tắc cấm đồng hồ đếm ngược; thời gian chọn 5/6/6 giây vẫn giữ). Nhãn sơ đồ 1A–3C giữ đúng nhãn ngắn của bản 1:1, chỉ thêm phần ghi cờ.
 
@@ -517,4 +539,4 @@ Góc quay chủ đạo: POV (Góc nhìn thứ nhất của nhân vật Kael – 
 * *Twist ENDING 3 không có chuẩn bị:* `S06_C` cho thấy dòng chữ nhỏ "kèm quyền chủ tọa gia tộc Vespera" dưới chữ ký.
 * *Đếm ngược ở bến cảng:* bỏ (xem f).
 
-**Chưa chắc / điểm lệch:** 3B và 3C mở với mọi tổ hợp cờ (chỉ 3A đọc cờ). Mỗi cờ chỉ có một mã đặt (1B, 2A) theo yêu cầu, nên kết True cần đúng tổ hợp 1B + 2A + 3A; hệ quả riêng của 1A/1C/2B/2C chỉ sống trong cảnh của chúng, không đổi kết (giới hạn 2 cờ). Thị trường/tiền tệ là đề xuất.
+**Chưa chắc / điểm lệch:** 3B và 3C mở với mọi tổ hợp cờ (chỉ 3A khóa bằng cờ; hai cờ còn đổi nội dung bằng biến thể). Mỗi cờ chỉ có một mã đặt (1B, 2A) theo yêu cầu, nên kết True cần đúng tổ hợp 1B + 2A + 3A; hệ quả riêng của 1A/1C/2B/2C chỉ sống trong cảnh của chúng, không đổi kết (giới hạn 2 cờ). Thị trường/tiền tệ là đề xuất.

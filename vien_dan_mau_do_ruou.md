@@ -68,7 +68,7 @@ Góc quay chủ đạo: POV (Góc nhìn thứ nhất của nhân vật Dante –
 
 **Đạo cụ xuyên suốt (thêm khi sửa lỗi):** chiếc bật lửa bạc khắc nửa ký hiệu lạ có vết khía đạn (`S01` thoáng thấy, `S03` soi rõ) · mặt dây chuyền bạc Vesper luôn đeo, khắc nửa ký hiệu còn lại (`S01` chạm khẽ, `S02` trượt khỏi cổ áo, `S03` lật) · khẩu súng ngắn trong bao da của Dante (`S01`) · thiệp mời "Tiệc kỷ niệm Valkyrie · 23:00" (`S01`) · hộ chiếu mang tên khác có dấu nhập cảnh Vienna (`S01`) · tai nghe siêu nhỏ màu đỏ rượu của Vesper (`S01`, cờ) · khẩu súng ngắn bỏ túi trên dây đeo đùi Vesper (`S02`) · ví cầm tay có đầu đọc chip, giải mã xong lúc 01:20 (`S02`) · chiếc vali kim loại bạc của Marcus (`S02` cờ, `S03` sau thùng thiết bị số 3).
 
-### S01 · Phòng Gym & Phòng Thay Đồ Riêng Tầng Penthouse — 21:30 (58s + 5s chọn)
+### S01 · Phòng Gym & Phòng Thay Đồ Riêng Tầng Penthouse — 21:30 (59s + 5s chọn)
 
 *Tiêu đề bản gốc:* CẢNH 1: PHÒNG THAY ĐỒ PENTHOUSE – 21:30 (bối cảnh: xem mục II.2 "Cảnh 1" ở Tuyến nhân vật)
 
@@ -76,7 +76,9 @@ Góc quay chủ đạo: POV (Góc nhìn thứ nhất của nhân vật Dante –
 
 **Shot 1 (7s · Wide / Slow Push-in – POV qua gương):** Máy ngang tầm mắt đẩy chậm qua tấm gương lớn phản chiếu Dante vừa tập luyện xong — cơ thể săn chắc, cơ bụng 6 múi lấm tấm mồ hôi, anh cầm khăn lau cổ và khoác hờ chiếc áo sơ mi đen chưa cài cúc; trên bàn là chiếc bật lửa bạc cũ.
 
-**Shot 2 (5s · Cận cảnh – chi tiết gài, thêm):** Máy hạ xuống mặt bàn: cạnh chiếc bật lửa bạc nằm nghiêng — trên vỏ chỉ lộ một góc ký hiệu lạ như bị cắt đôi, một vết khía mảnh chạy chéo qua — và ly whisky là bao da với khẩu súng ngắn của anh, tấm thiệp mạ vàng "Tiệc kỷ niệm Valkyrie · 23:00 · Sảnh tiệc tầng cao khách sạn"; dưới tấm thiệp lộ một góc hộ chiếu mang tên khác, trang trong có dấu nhập cảnh Vienna.
+**Shot 2 (6s · Cận cảnh – chi tiết gài, thêm):** Máy hạ xuống mặt bàn: cạnh chiếc bật lửa bạc nằm nghiêng — trên vỏ chỉ lộ một góc ký hiệu lạ như bị cắt đôi, một vết khía mảnh chạy chéo qua — và ly whisky là bao da với khẩu súng ngắn của anh, tấm thiệp mạ vàng "Tiệc kỷ niệm Valkyrie · 23:00 · Sảnh tiệc tầng cao khách sạn"; dưới tấm thiệp lộ một góc hộ chiếu mang tên khác, trang trong có dấu nhập cảnh Vienna.
+
+**DANTE (POV, thầm):** "Viên đạn Vienna dừng lại ở cái vỏ bạc này. Còn cô ấy thì đi mất."
 
 **Shot 3 (6s · Medium Shot – POV):** Bóng người lướt qua cửa kính; Vesper ngồi vắt chân trên thành ghế sofa, tay xoay nhẹ con dao găm sáng loáng, ánh mắt ngông cuồng quét qua cơ thể săn chắc của Dante rồi dừng lại ở chiếc bật lửa bạc trên bàn.
 
@@ -148,9 +150,9 @@ Góc quay chủ đạo: POV (Góc nhìn thứ nhất của nhân vật Dante –
 
 **Shot & góc quay:**
 
-**Shot 1 (7s · Medium Shot – POV):** Máy đứng ở góc ban công kính lộng gió tách biệt với sảnh tiệc; Vesper trong bộ đầm lụa đỏ xẻ cao quyến rũ bước tới, đưa ly champagne cho Dante, tà váy khẽ bay theo gió đêm.
+**Shot 1 (7s · Medium Shot – POV):** Máy đứng ở góc ban công kính lộng gió tách biệt với sảnh tiệc; Vesper trong bộ đầm lụa đỏ xẻ cao quyến rũ bước tới, đưa ly champagne cho Dante, tà váy khẽ bay theo gió đêm. *Theo lựa chọn 1 (thêm):* đi 1A — cô bước thẳng vào sát người anh như thể tay anh vẫn còn khóa ở eo cô; đi 1B — cô đặt ly vào đúng bàn tay đã nâng cằm cô, ngón tay nán lại một nhịp; đi 1C — cô dừng cách anh một sải tay, chìa ly ra, mắt dò xét.
 
-**Shot 2 (8s · POV qua kính – sảnh tiệc, thêm):** Qua lớp kính, Marcus nâng ly bên micro giữa sảnh; ở mỗi cửa ra vào là một gã vest xám đeo tai nghe đứng im, không ai cầm ly.
+**Shot 2 (8s · POV qua kính – sảnh tiệc, thêm):** Qua lớp kính, Marcus nâng ly bên micro giữa sảnh; ở sáu cửa ra vào, mỗi cửa một gã vest xám đeo tai nghe đứng im, không ai cầm ly.
 
 **MARCUS:** *(Qua micro, điềm đạm)* Đêm nay an ninh cả tòa nhà do đội riêng của tôi lo. Quý vị cứ yên tâm tận hưởng.
 
@@ -160,7 +162,7 @@ Góc quay chủ đạo: POV (Góc nhìn thứ nhất của nhân vật Dante –
 
 **VESPER:** *(Giọng hạ thấp, vừa nóng bỏng vừa nghiêm túc)* Cứ đứng gần em thế này đi, Marcus đang nhìn đấy. Hắn thuê anh khử em vì trong con chip này có bằng chứng chính hắn đã bán đứng Valkyrie. Nếu anh giao nộp em... hắn sẽ xóa sổ cả người đàn ông duy nhất em từng để tâm.
 
-**Shot 5 (7s · Cận mặt – thoại nối, thêm):** Vesper nói tiếp sát tai anh (cắt ở dấu "..."); gió hất tà váy xẻ, một thoáng lộ dây đeo đùi với con dao găm và một khẩu súng ngắn bỏ túi; mặt dây chuyền bạc trượt khỏi cổ áo một nhịp, cô nhét lại ngay.
+**Shot 5 (7s · Cận mặt – thoại nối, thêm):** Vesper nói tiếp sát tai anh (cắt ở dấu "..."); gió hất tà váy xẻ, một thoáng lộ dây đeo đùi với con dao găm và một khẩu súng ngắn bỏ túi; mặt dây chuyền bạc trượt khỏi cổ áo một nhịp, để lộ thoáng một vệt sẹo tròn nhạt sát xương quai xanh, cô nhét lại ngay.
 
 **Shot 6 (5s · Cận tay – chi tiết gài, thêm):** Cô lật chiếc ví cầm tay: con chip cắm trong một đầu đọc nhỏ, màn hình hiện "Giải mã: còn 02:05:00 · Mở lúc 01:20 · Cần tín hiệu vệ tinh — sân đáp áp mái".
 
@@ -220,31 +222,31 @@ Góc quay chủ đạo: POV (Góc nhìn thứ nhất của nhân vật Dante –
 
 *Tiêu đề bản gốc:* CẢNH 3: SÂN ĐÁP TRỰC THĂNG TẦNG ÁP MÁI – 01:20 (CAO TRÀO & TWIST) (bối cảnh: xem mục II.2 "Cảnh 3" ở Tuyến nhân vật)
 
-*Neo mọi đường (thêm):* trên mọi đường, Vesper lên trước dựng đầu đọc chip chờ mốc giải mã 01:20 (`S02` Shot 6); Dante bước ra sân đáp sau cô, chiếc bật lửa bạc trong túi áo vest.
+*Neo mọi đường (thêm):* dù rời sảnh thế nào (2A cùng nhau, 2B anh đi trước che cô, 2C mỗi người một lối), hai người tách nhau ở chân cầu thang bộ để đội của Marcus không thấy họ đi cùng: Vesper lên trước dựng đầu đọc chip chờ mốc giải mã 01:20 (`S02` Shot 6); Dante bước ra sân đáp sau cô, chiếc bật lửa bạc trong túi áo vest, tai nghe đỏ rượu trong tai nếu có cờ CHUNG MỘT KÊNH VỚI VESPER. Sân đáp có hai đầu: một đầu là cửa thang máy dịch vụ cạnh cửa thoát hiểm (lối chiếc vali đã lên, cũng là lối lính Marcus sẽ lên), đầu kia là thang máy riêng xuống thẳng gara (lối thoát ở 3B).
 
 **Shot & góc quay:**
 
 **Shot 1 (6s · Wide / Tracking):** Máy di chuyển nhanh theo bước chân Dante bước ra sân đáp trực thăng lộng gió, đèn tín hiệu đỏ nhấp nháy chiếu sáng Vesper đang đứng bên thùng thiết bị kỹ thuật.
 
-**Shot 2 (6s · Medium Close-up – POV, dồn góc, thêm):** Vesper quay phắt lại: mũi con dao găm chạm ngay ngực áo anh, ép anh lùi sát vào thùng thiết bị; sau lưng cô, đầu đọc chip đếm nốt 40 giây tới mốc 01:20. Dante không rút súng. Anh rút chiếc bật lửa bạc khỏi túi áo vest và bật lửa giữa hai người.
+**Shot 2 (6s · Medium Close-up – POV, dồn góc, thêm):** Vesper quay phắt lại: mũi con dao găm chạm ngay ngực áo anh, ép anh lùi sát vào thùng thiết bị; sau lưng cô, đầu đọc chip đếm nốt 18 giây tới mốc 01:20. Dante không rút súng. Anh rút chiếc bật lửa bạc khỏi túi áo vest và bật lửa giữa hai người.
 
-**Shot 3 (7s · Cận tay – POV, twist nhịp 1, thêm):** Ngọn lửa soi trọn ký hiệu lạ trên vỏ bạc. Vesper sững lại; tay kia kéo từ cổ áo mặt dây chuyền bạc cô vẫn đeo, áp vào cạnh bật lửa: hai nửa ký hiệu khớp thành một, một vết khía đạn chạy liền qua cả hai, đáy rãnh còn ám màu đỏ rượu.
+**Shot 3 (7s · Cận tay – POV, twist nhịp 1, thêm):** Ngọn lửa soi trọn ký hiệu lạ trên vỏ bạc. Vesper sững lại; tay kia kéo từ cổ áo mặt dây chuyền bạc cô vẫn đeo, áp vào cạnh bật lửa: hai nửa ký hiệu khớp thành một, một vết khía đạn chạy liền qua cả hai, đáy rãnh còn ám màu đỏ rượu. Mặt dây chuyền rời cổ áo để lộ trọn vết sẹo đạn tròn sát xương quai xanh của cô — đúng vệt sẹo thoáng thấy ở ban công: viên đạn anh tưởng chiếc vỏ bạc đã chặn ba năm trước đã đi xuyên qua cô trước.
 
 **VESPER:** *(Khẽ, giọng vỡ ra)* Ở Vienna, viên đạn ấy đi qua em trước khi chạm tới anh... Đêm nay em lên trước, để tìm viên thứ hai.
 
 **Shot 4 (5s · Medium Shot – POV, thoại nối, thêm):** Vesper nói nốt câu (cắt ở dấu "..."); mũi dao rời ngực anh, cô cắm dao lại vào dây đeo đùi và xoay lưng về phía anh, mắt dán vào cửa thang máy.
 
-**Shot 5 (6s · Cận – màn hình, twist nhịp 2, thêm):** Đồng hồ trên đầu đọc nhảy sang 01:20; Vesper cắm con chip vào thiết bị trên thùng kỹ thuật và kích hoạt. Tệp đầu tiên mở ra: "Hợp đồng truy sát Nữ Hoàng Đỏ" — bên dưới là sơ đồ chính sân đáp này, một chấm đỏ "Kích nổ từ xa", người ủy quyền: Marcus. Vài giây sau, đường truyền trực tiếp của Marcus chen vào màn hình.
+**Shot 5 (6s · Cận – màn hình, twist nhịp 2, thêm):** Đồng hồ trên đầu đọc nhảy sang 01:20; Vesper cắm con chip vào thiết bị trên thùng kỹ thuật và kích hoạt. Tệp đầu tiên mở ra: "Hợp đồng truy sát Nữ Hoàng Đỏ" — bên dưới là sơ đồ chính sân đáp này, cả sân khoanh đỏ "Vùng nổ — kích từ xa" nhưng không ghi bom đặt ở đâu, người ủy quyền: Marcus; cạnh đó là thư mục "Danh sách điệp viên ngầm". Lệnh mở chip báo vị trí về máy chủ Valkyrie: vài giây sau, đường truyền trực tiếp của Marcus chen vào màn hình.
 
-**Shot 6 (6s · Pan – Medium Wide):** Máy lia ngang khi màn hình thiết bị của Vesper bật sáng, phát trực tiếp tín hiệu từ Marcus: "Kích hoạt chế độ tự hủy khu vực áp mái trong 60 giây. Cả Bóng Ma Đen lẫn Nữ Hoàng Đỏ đều phải biến mất đêm nay."
+**Shot 6 (6s · Pan – Medium Wide):** Máy lia ngang khi màn hình thiết bị của Vesper bật sáng, phát trực tiếp tín hiệu từ Marcus: "Kích hoạt chế độ tự hủy khu vực áp mái trong 60 giây. Cả Bóng Ma Đen lẫn Nữ Hoàng Đỏ đều phải biến mất đêm nay." Góc màn hình hiện đồng hồ 01:00 bắt đầu chạy *(thêm: từ đây đồng hồ chạy đúng theo thời gian màn hình, kể cả 6 giây chọn; hiện lựa chọn lúc còn 00:36)*.
 
 **VESPER:** *(Cười ngông cuồng giữa tiếng gió, rút súng quay lưng tựa chặt vào ngực Dante, ánh mắt rực lửa nhìn anh)* Thấy chưa, Tổng tài? Ngay từ đầu bọn chúng đã muốn chôn vùi cả hai ta! Nhóm lính đánh thuê của Marcus đang lên tới cửa thang máy — anh định bóp cò để hoàn thành hợp đồng, hay cùng em sống sót qua đêm nay?
 
-**Shot 7 (6s · Medium Shot – POV, thoại nối, thêm):** Vesper nói tiếp, lưng tựa sát ngực anh; khẩu súng ngắn bỏ túi rút từ dây đeo đùi (gài ở `S02` Shot 5) đã chĩa về phía cửa thang máy, tay kia vẫn nắm chặt mặt dây chuyền.
+**Shot 7 (6s · Medium Shot – POV, thoại nối, thêm):** Vesper nói tiếp, lưng tựa sát ngực anh; khẩu súng ngắn bỏ túi rút từ dây đeo đùi (gài ở `S02` Shot 5) đã chĩa về phía cửa thang máy dịch vụ, tay kia vẫn nắm chặt mặt dây chuyền.
 
-**Shot 8 (5s · POV – dãy thùng thiết bị, phản ứng theo cờ, thêm):** *Có cờ ĐÃ THẤY CHIẾC VALI CỦA MARCUS:* ngọn lửa trong tay anh lướt qua dãy thùng và dừng ở góc chiếc vali kim loại bạc lấp ló sau thùng số 3 — đúng chiếc vali ở hành lang. *Có cờ CHUNG MỘT KÊNH VỚI VESPER:* tai nghe rè lên giữa tiếng gió — **VESPER (qua tai nghe):** Sáu gã, như ở sảnh. *Không có cờ nào:* ngọn lửa lướt qua dãy thùng không dừng; chiếc vali vẫn ở đó, chìm trong bóng tối.
+**Shot 8 (5s · POV – dãy thùng thiết bị, phản ứng theo cờ, thêm):** *Có cờ ĐÃ THẤY CHIẾC VALI CỦA MARCUS:* ngọn lửa trong tay anh lướt qua dãy thùng và dừng ở góc chiếc vali kim loại bạc lấp ló sau thùng số 3 — đúng chiếc vali ở hành lang. *Có cờ CHUNG MỘT KÊNH VỚI VESPER:* tai nghe rè lên giữa tiếng gió — **VESPER (qua tai nghe):** Sáu gã, đúng đám canh cửa sảnh. *Không có cờ nào:* ngọn lửa lướt qua dãy thùng không dừng; chiếc vali vẫn ở đó, chìm trong bóng tối.
 
-**Shot 9 (5s · Medium Close-up / Dynamic Push):** Máy đẩy nhanh về phía Vesper khi ánh đèn đỏ hắt rực lên gương mặt quyến rũ đầy máu lửa và si tình của cô, tiếng bước chân dồn dập từ cửa thoát hiểm vang lên sát nút.
+**Shot 9 (5s · Medium Close-up / Dynamic Push):** Máy đẩy nhanh về phía Vesper khi ánh đèn đỏ hắt rực lên gương mặt quyến rũ đầy máu lửa và si tình của cô, tiếng bước chân dồn dập từ cửa thoát hiểm vang lên sát nút. *Theo lựa chọn 2 (thêm), cô nói với anh trong ánh đèn đỏ:* đi 2A — **VESPER:** Anh nói không ai chạm được vào em. Giữ lời đi, Dante. · đi 2B — **VESPER:** Lần này em không bỏ anh lại. Đến lượt anh chọn. · đi 2C — **VESPER:** Anh hỏi em quay lại vì gì. Giờ thì anh biết rồi.
 
 **Shot 10 (2s · Cut on Action):** Cắt ngay khoảnh khắc hành động của Dante theo lựa chọn để nối mượt sang từng kết cục.
 
@@ -256,7 +258,11 @@ Góc quay chủ đạo: POV (Góc nhìn thứ nhất của nhân vật Dante –
 
   **Hành động (Shot 11 · nhánh 3A — 8s · Cut on Action):** Dante ôm gọn eo Vesper tránh làn đạn, cả hai phối hợp ăn ý hạ gục nhóm tay súng của Marcus và vô hiệu hóa thiết bị kích nổ ngay trước giây cuối.
 
-  **Shot 12 · nhánh 3A (7s · Cận tay – POV, thêm):** Qua tai nghe, Vesper đếm từng gã ló ra ở cửa thang máy; tay anh giật tung dây kíp trong chiếc vali bạc sau thùng số 3. Đồng hồ dừng ở 00:01. Cùng lúc, một viên đạn lạc găm vào đầu đọc trên thùng kỹ thuật: con chip vỡ vụn, bằng chứng chống Marcus mất theo.
+  **Shot 12 · nhánh 3A (7s · Medium – POV, thêm):** Qua tai nghe, Vesper đếm từng gã ló ra ở cửa thang máy dịch vụ; gã thứ năm gục, cô hất đầu về phía thùng số 3. Anh buông cô, lao đi. Đồng hồ: 00:15.
+
+  **Shot 13 · nhánh 3A (7s · Cận tay – POV, thêm):** Anh lôi chiếc vali bạc ra khỏi bóng tối sau thùng số 3, bật nắp: kíp nổ chớp đỏ, ba sợi dây. Ngọn bật lửa soi vào; trong tai nghe, Vesper nín thở. Đồng hồ: 00:08.
+
+  **Shot 14 · nhánh 3A (7s · Cận tay – POV, thêm):** Tay anh giật tung dây kíp. Đồng hồ dừng ở 00:01. Sau lưng, Vesper hạ gã thứ sáu, nhưng phát đạn cuối của hắn găm vào đầu đọc trên thùng kỹ thuật: con chip vỡ vụn, bằng chứng chống Marcus mất theo.
 
   ➜ Đi tới: [ENDING 1: ĐÊM KHÔNG CÒN CÔ ĐỘC]
 
@@ -266,11 +272,11 @@ Góc quay chủ đạo: POV (Góc nhìn thứ nhất của nhân vật Dante –
 
   **Hành động (Shot 11 · nhánh 3B — 8s · Cut on Action):** Dante đẩy Vesper vào khoang thang máy an toàn, khóa cửa từ bên ngoài và một mình đối đầu vòng vây để giữ mạng cho cô.
 
-  **Shot 12 · nhánh 3B (6s · Cận tay – POV, thêm):** Qua khe cửa thang máy đang khép, anh ấn chiếc bật lửa bạc vào lòng bàn tay cô, ngay cạnh mặt dây chuyền. Cửa đóng; đồng hồ trên màn hình còn 00:12.
+  **Shot 12 · nhánh 3B (6s · Cận tay – POV, thêm):** Qua khe cửa thang máy đang khép, anh ấn chiếc bật lửa bạc vào lòng bàn tay cô, ngay cạnh mặt dây chuyền. Cửa thang máy riêng đóng; đồng hồ trên màn hình còn 00:16. Con chip vẫn cắm trên đầu đọc ở thùng kỹ thuật, ở lại với sân đáp.
 
-  **Shot 13 · nhánh 3B, phản ứng theo cờ (6s · POV, thêm):** *Có cờ ĐÃ THẤY CHIẾC VALI CỦA MARCUS:* anh lôi chiếc vali bạc từ sau thùng số 3 ra tận mép sân đáp, xa trục thang máy đang chở cô xuống; cái giá: cửa thoát hiểm bị bỏ lại sau lưng, lối ra duy nhất là thang bảo trì ngoài mép. *Không có cờ này:* anh không biết kíp nổ ở đâu, chỉ còn cách đứng chắn trước cửa thang máy tới giây cuối rồi mới lao ra mép; cái giá: lửa nổ liếm cháy mu bàn tay anh.
+  **Shot 13 · nhánh 3B, phản ứng theo cờ (6s · POV, thêm):** *Có cờ ĐÃ THẤY CHIẾC VALI CỦA MARCUS:* anh lôi chiếc vali bạc từ sau thùng số 3 ra tận mép sân đáp đầu bên kia, xa trục thang máy riêng đang chở cô xuống; cái giá: anh ở lại giữa quả bom và đám lính tràn ra từ cửa thoát hiểm, lối ra duy nhất là thang bảo trì ngoài mép. *Không có cờ này:* anh không biết kíp nổ ở đâu, chỉ còn cách đứng chắn trước cửa thang máy riêng tới giây cuối rồi mới lao ra mép; cái giá: lửa nổ liếm cháy mu bàn tay anh. Đồng hồ: 00:10.
 
-  **Shot 14 · nhánh 3B, phản ứng theo cờ (4s · Cận – POV, thêm):** *Có cờ CHUNG MỘT KÊNH VỚI VESPER:* **DANTE (qua tai nghe):** "Giữ lấy nó. Lần này, viên đạn là của tôi." Rồi anh bóp vụn tai nghe; điều cuối cùng cô nghe là tiếng nổ, rồi im lặng. *Không có cờ này:* anh không kịp nói gì; cô chỉ còn chiếc bật lửa ấm trong tay.
+  **Shot 14 · nhánh 3B, phản ứng theo cờ (4s · Cận – POV, thêm):** *Có cờ CHUNG MỘT KÊNH VỚI VESPER:* **DANTE (qua tai nghe):** "Giữ lấy nó. Lần này, viên đạn là của tôi." Rồi anh bóp vụn tai nghe; trong khoang thang, cô chỉ còn tiếng rè, rồi im lặng. *Không có cờ này:* anh không kịp nói gì; cô chỉ còn chiếc bật lửa ấm trong tay. Cả hai biến thể cắt sang kết lúc đồng hồ còn 00:06; tiếng nổ đến ở ENDING 2 Shot 0.
 
   ➜ Đi tới: [ENDING 2: KỶ VẬT CÒN SÓT LẠI]
 
@@ -280,7 +286,7 @@ Góc quay chủ đạo: POV (Góc nhìn thứ nhất của nhân vật Dante –
 
   **Hành động (Shot 11 · nhánh 3C — 8s · Cut on Action):** Dante nắm chặt tay Vesper ấn nút phát tán toàn bộ dữ liệu trong con chip, biến cả hai thành kẻ thống trị mới của đêm tối.
 
-  **Shot 12 · nhánh 3C (6s · Cận – màn hình, thêm):** Thanh phát tán chạy tới 100%: "Bằng chứng Marcus · Hồ sơ hội đồng · Danh sách điệp viên ngầm". Dòng "Quyền điều khiển của Marcus: thu hồi" hiện lên, đồng hồ tự hủy đứng ở 00:07.
+  **Shot 12 · nhánh 3C (6s · Cận – màn hình, thêm):** Thanh phát tán chạy tới 100%: "Bằng chứng Marcus · Hồ sơ hội đồng · Danh sách điệp viên ngầm". Chip giữ khóa gốc của mạng an ninh Valkyrie, phát tán nó là thu hồi mọi quyền của hội đồng: dòng "Quyền điều khiển của Marcus: thu hồi" hiện lên, đồng hồ tự hủy đứng ở 00:16; ở cửa thang máy dịch vụ, đám lính khựng lại khi tai nghe của chúng cùng báo người trả tiền đã mất quyền.
 
   ➜ Đi tới: [ENDING 3: NỮ HOÀNG VÀ BÓNG MA]
 
@@ -312,7 +318,7 @@ Góc quay chủ đạo: POV (Góc nhìn thứ nhất của nhân vật Dante –
 
 **Bối cảnh & Tạo hình:** Quán cà phê nhỏ yên tĩnh tại Vienna vào một buổi chiều mưa nhẹ, trên bàn gỗ đặt chiếc bật lửa bạc và một bông hồng đỏ thẫm. Vesper mặc áo măng tô đen thanh lịch, tháo bỏ vẻ ngông cuồng thường ngày, ánh mắt trầm buồn nhìn ra khung cửa kính nơi bóng dáng Dante (hoặc người giống anh) thoáng qua giữa phố đông.
 
-**Shot 0 (6s · POV – cùng đêm, thêm):** Quả cầu lửa nuốt sân đáp phía trên đầu; bàn tay anh bám chặt thang bảo trì ngoài mép tòa nhà (đường không có cờ ĐÃ THẤY CHIẾC VALI: mu bàn tay cháy xém), khói cuộn qua ống kính. Điện thoại vỡ màn hình trong túi áo sáng lên tin "Bóng Ma Đen tử nạn".
+**Shot 0 (6s · POV – cùng đêm, thêm):** Sáu giây cuối của đồng hồ: anh vắt người qua mép, tụt xuống thang bảo trì; ở 00:00, quả cầu lửa nuốt sân đáp phía trên đầu; bàn tay anh bám chặt thang bảo trì ngoài mép tòa nhà (đường không có cờ ĐÃ THẤY CHIẾC VALI: mu bàn tay cháy xém), khói cuộn qua ống kính. Điện thoại vỡ màn hình trong túi áo sáng lên tin "Bóng Ma Đen tử nạn".
 
 **Shot 1 (6s · Medium Close-up – POV / Vesper; máy là mắt Dante nhìn qua kính quán từ bên kia phố):** Máy dừng lại ở chiếc bật lửa bạc trên bàn khi bàn tay Vesper khẽ chạm vào nó.
 
@@ -320,7 +326,7 @@ Góc quay chủ đạo: POV (Góc nhìn thứ nhất của nhân vật Dante –
 
 **VESPER (VOICEOVER):** *(Giọng nghẹn nhẹ, sâu lắng)* Anh luôn biết cách bảo vệ em, Dante... nhưng lại quên mất rằng nếu không có anh, em sống sót cũng chẳng còn ý nghĩa gì.
 
-**Shot 3 (6s · POV – giữa phố, thêm):** Cô đi ngang qua anh giữa dòng ô đen, không nhận ra. Trong túi áo măng tô, tay anh siết cuốn hộ chiếu mang tên khác. Anh để cô đi.
+**Shot 3 (6s · POV – giữa phố, thêm):** Cô đi ngang qua anh giữa dòng ô đen, không nhận ra. Trong túi áo khoác của mình, tay anh siết cuốn hộ chiếu mang tên khác. Anh để cô đi.
 
 **Shot 4 (6s · POV – bàn tay, câu chốt, thêm):** Anh buông cuốn hộ chiếu, rút tay khỏi túi và mở ra: lòng bàn tay trống, đúng chỗ chiếc bật lửa đã nằm suốt 3 năm. Mưa rơi vào đó.
 
@@ -340,7 +346,7 @@ Góc quay chủ đạo: POV (Góc nhìn thứ nhất của nhân vật Dante –
 
 **VESPER:** *(Giọng trầm, đầy sức hút)* Ban ngày anh là vị Tổng tài khiến cả thành phố ngưỡng mộ, ban đêm anh chỉ là người đàn ông của riêng em. Nào Dante... đêm nay chúng ta bắt đầu từ đâu?
 
-**Shot 3 (6s · Cận mặt – thoại nối, thêm):** Vesper nói nốt câu (cắt ở dấu "..."); sau lưng cô, màn hình dữ liệu còn chạy dòng "Danh sách điệp viên ngầm — đã phát tán".
+**Shot 3 (6s · Cận mặt – thoại nối, thêm):** Vesper nói nốt câu (cắt ở dấu "..."); sau lưng cô, màn hình dữ liệu còn chạy dòng "Danh sách điệp viên ngầm — đã phát tán". Trên mặt bàn họp, chiếc bật lửa bạc nằm khít bên mặt dây chuyền của cô, vết khía đạn liền một đường.
 
 **Shot 4 (6s · POV – bàn tay, câu chốt, thêm):** Bàn tay anh hạ xuống lưng ghế Chủ tịch, đúng chỗ dấu triện hội đồng khắc chìm trong gỗ; ngoài vách kính, tin tức đầu tiên về một điệp viên bị lộ mặt chạy qua màn hình lớn của thành phố.
 
@@ -389,4 +395,17 @@ Góc quay chủ đạo: POV (Góc nhìn thứ nhất của nhân vật Dante –
 * **Cờ và điều kiện mới:** `kenh_rieng` nay nhận được ở 3 cách: 1A, 1B, hoặc 1C rồi 2A (`S02` Shot 11 nhánh 2A, chỉ khi chưa có cờ: Vesper tự gài tai nghe cho anh, thoại mới). `thay_vali` vẫn ở 2A hoặc 2B. Sơ đồ, thẻ tập, nhãn khóa 3A và điều kiện ENDING 1 cập nhật theo. Mô phỏng 9 đường bằng code: 1A·2A, 1A·2B, 1B·2A, 1B·2B, 1C·2A → mở 3A, 3B, 3C; 1A·2C, 1B·2C, 1C·2B, 1C·2C → mở 3B, 3C. True mở ở 5/9 đường (trước 4/9); mọi tổ hợp có ≥ 2 phương án mở.
 * **3B có giá khác nhau theo cờ:** thêm Shot 13 (có `thay_vali`: anh lôi vali ra mép sân đáp xa trục thang máy, mất lối về cửa thoát hiểm; không có: chỉ biết đứng chắn cửa thang máy tới giây cuối, cháy mu bàn tay) và Shot 14 (có `kenh_rieng`: câu cuối qua tai nghe rồi anh bóp vụn nó, Vesper chỉ nghe tiếng nổ rồi im lặng, thoại mới; không có: anh không kịp nói gì). Đồng hồ ở Shot 12 đổi 00:05 → 00:12 cho đủ chỗ hành động. ENDING 2 Shot 0 thêm vết cháy cho đường không có `thay_vali`; phần còn lại của ENDING 2 đúng với mọi tổ hợp cờ.
 * **Mỗi kết mất một thứ cụ thể + câu chốt mới (thoại gốc giữ nguyên):** ENDING 1 mất con chip (3A Shot 12: đạn lạc phá đầu đọc, bằng chứng chống Marcus mất, hắn còn ở ngoài kia); thêm Shot 4: mặt dây chuyền khít vào bật lửa cạnh mảnh chip vỡ + câu chốt của Dante. ENDING 2 mất cái tên Dante, chiếc bật lửa và Vesper; thêm Shot 4: lòng bàn tay trống dưới mưa + câu chốt nối tên phim "Viên đạn năm đó em đỡ cho tôi...". ENDING 3 mất danh sách điệp viên ngầm và chính mình (thành hội đồng) + câu chốt "Từ sáng mai, hội đồng là ta."
-* **Thời lượng sau vòng 2 (máy đếm):** 64 shot, dài nhất 8s, không ngoại lệ. `S02` 60–66s (đường 1C·2A thêm 5s), `S03` 54s chung + nhánh 14–24s; kết 24s / 31s / 24s. Một lượt chơi ≈ 210–233s + 17s chọn. Thời gian màn hình từ tín hiệu 60 giây tới hết 3A ≈ 44s, nhỏ hơn 60s, nên mốc "00:01" là thời gian truyện bị nén khi dựng.
+* **Thời lượng sau vòng 2 (máy đếm):** 64 shot, dài nhất 8s, không ngoại lệ. `S02` 60–66s (đường 1C·2A thêm 5s), `S03` 54s chung + nhánh 14–24s; kết 24s / 31s / 24s. Một lượt chơi ≈ 210–233s + 17s chọn. Thời gian màn hình từ tín hiệu 60 giây tới hết 3A ≈ 44s, nhỏ hơn 60s, nên mốc "00:01" là thời gian truyện bị nén khi dựng. *(Đã thay ở vòng cuối: đồng hồ nay khớp thời gian màn hình — xem bên dưới.)*
+
+**Hoàn thiện lần cuối (Sửa logic và nâng twist — vòng kiểm tra):**
+
+* **Kiểm bằng code** (`enum_vdmdr.py` trong thư mục scratch `chk_vdmdr_final`): 9 đường 1x·2y. 1A·2A, 1A·2B, 1B·2A, 1B·2B, 1C·2A → mở 3A, 3B, 3C; 1A·2C, 1B·2C, 1C·2B, 1C·2C → mở 3B, 3C. Ít nhất 2 phương án mở ở mọi tổ hợp; True qua 5 đường, ENDING 2 và 3 qua 9 đường; mỗi cờ đặt trên ≥ 3 đường và được đọc ở `S02` Shot 3, `S03` Shot 8, 3A, 3B Shot 13–14. 66 shot, dài nhất 8s. Không đổi id cảnh, cờ, kết, cạnh sơ đồ.
+* **Đồng hồ 60 giây khớp thời gian màn hình (`S03` Shot 6 → nhánh):** đồng hồ 01:00 chạy từ Shot 6, kể cả 6 giây chọn (hiện lựa chọn lúc 00:36, hết giờ chọn còn 00:30). 3A tách thành Shot 12 (00:15) · Shot 13 mới, mở vali (00:08) · Shot 14 mới, giật dây kíp, dừng ở 00:01 (8+7+7+7 = 29s). 3B: cửa thang máy riêng đóng lúc 00:16 (trước là 00:12), Shot 13 còn 00:10, cắt sang kết lúc 00:06; ENDING 2 Shot 0 là 6 giây cuối, nổ ở 00:00 (trước Shot 14 cho cô "nghe tiếng nổ" dù anh đã bóp vụn tai nghe, nay đổi thành tiếng rè rồi im lặng). 3C: đồng hồ đứng ở 00:16 (trước là 00:07). `S03` Shot 2: "đếm nốt 40 giây" sai, nay là 18 giây (Shot 2+3+4 = 18s tới mốc 01:20).
+* **Cú lật bật lửa nay đảo một niềm tin có thật:** `S01` Shot 2 thêm câu thầm của Dante "Viên đạn Vienna dừng lại ở cái vỏ bạc này. Còn cô ấy thì đi mất." (niềm tin người chơi giữ: chiếc bật lửa cứu anh, cô bỏ đi). `S02` Shot 5 gài thêm vệt sẹo tròn nhạt dưới mặt dây chuyền. `S03` Shot 3 lộ trọn vết sẹo đạn: viên đạn đã xuyên qua cô trước, cô không bỏ đi mà trúng đạn thay anh. Câu `S01` của Vesper vẫn nhắc bật lửa (giữ nguyên chữ), nhưng cú lật nay nằm ở *ai đỡ viên đạn*, không ở chuyện anh còn giữ kỷ vật. Manh mối trên mọi đường: hình (nửa ký hiệu + vết khía `S01` Shot 2, Vesper chạm dây chuyền `S01` Shot 4, sẹo `S02` Shot 5) + câu vô hại ("món nợ cảm xúc anh còn thiếu em từ 3 năm trước", câu gốc `S01`).
+* **Cờ ĐÃ THẤY CHIẾC VALI không còn bị sơ đồ chip làm thừa:** `S03` Shot 5 trước có "một chấm đỏ Kích nổ từ xa" trên sơ đồ, tức ai cũng biết bom ở đâu; nay cả sân khoanh đỏ "Vùng nổ — kích từ xa", không ghi vị trí. Thêm cơ chế: lệnh mở chip báo vị trí về máy chủ Valkyrie, nên Marcus biết họ đang ở sân đáp.
+* **Giá của 3C thấy được trước khi chọn:** `S03` Shot 5 hiện thư mục "Danh sách điệp viên ngầm" ngay trong chip, nên người chơi biết phát tán toàn bộ là làm lộ họ; 3C Shot 12 giải thích vì sao phát tán thu hồi được kíp nổ (chip giữ khóa gốc mạng an ninh Valkyrie) và đám lính khựng lại vì người trả tiền mất quyền. Nhãn Twist của ENDING 3 đứng được: thắng trọn, nhưng trả bằng danh sách điệp viên và thành chính hội đồng.
+* **Giữ đồ vật trên mọi đường:** neo `S03` ghi lý do hai người tách nhau ở cầu thang bộ (trước đó "Vesper lên trước" trái với 2A, nơi hai người đi cùng), tai nghe trong tai Dante chỉ khi có cờ; sân đáp có cửa thang máy dịch vụ cạnh cửa thoát hiểm (lối lính và vali) và thang máy riêng (lối thoát 3B), nên câu gốc "lên tới cửa thang máy" và "cửa thoát hiểm" không còn đá nhau với việc đẩy Vesper vào thang máy. Chip ở 3B ở lại trên thùng kỹ thuật, cháy cùng sân đáp. Câu tai nghe `S03` Shot 8 đổi "như ở sảnh" → "đúng đám canh cửa sảnh" (đường 1C·2A chưa nghe câu "Sáu gã" ở `S02`); `S02` Shot 2 ghi rõ sáu cửa. ENDING 2 Shot 3 đổi "túi áo măng tô" (áo của Vesper) → túi áo khoác của Dante.
+* **Không còn lựa chọn trang trí:** 1A và 1B cùng đặt cờ nên thêm biến thể hình ở `S02` Shot 1 (1A bước sát vào người anh / 1B đặt ly vào bàn tay đã nâng cằm cô / 1C dừng cách một sải tay); 2A, 2B, 2C mỗi nhánh có một câu mới của Vesper ở `S03` Shot 9 gọi lại đúng khoảnh khắc ở lựa chọn 2 (2A lời hứa của Dante, 2B lời hứa của Vesper, 2C câu hỏi của Dante).
+* **Dấu twist ở mọi kết:** ENDING 3 Shot 3 thêm chiếc bật lửa nằm khít bên mặt dây chuyền trên bàn họp (ENDING 1 và 2 đã có).
+* **Thời lượng:** `S01` 59s (Shot 2: 5s → 6s), `S02` 60–66s, `S03` 54s chung + nhánh 3A 29s / 3B 24s / 3C 14s; kết 24s / 31s / 24s.
+* **Còn yếu:** 3A vẫn cần cả hai cờ (5/9 đường), 3B, 3C luôn mở; Dante đã biết Vesper là người ở Vienna nên cú lật là *đỡ đạn thay*, không phải *nhận ra nhau*; Marcus chỉ có 1 câu thoại trực tiếp.
