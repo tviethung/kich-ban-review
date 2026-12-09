@@ -8,6 +8,23 @@
 
 ---
 
+### HOOK MỞ PHIM 3 GIÂY (GM45-HK01)
+
+Hook chạy trước `S01` ở lượt chơi mới; không nằm trong graph của Phần 1. Cắt 3.000 ms liên tục từ `S01_E` (9s), dừng frame cuối và hiện 3 lựa chọn; timer 10s, mặc định 1A. Chọn xong chỉ lưu pending; tới C1 cuối `S01_B` mới gọi handler gốc. Không thêm shot/node, không đổi cờ/lịch sử/thời lượng main.
+
+| Timecode | Hình ảnh | Âm thanh |
+|---|---|---|
+| 00:00–00:01 | Yến nằm ngửa giữa nét máu trên sàn gỗ, trong vòng tròn; mắt mở nhìn trần. | Mưa/room tone source; không nhạc mới. |
+| 00:01–00:02 | Giữ khung/điểm nhìn; gương mặt bình yên bất thường; không cắt giữa câu VO. | Giữ nền mưa. |
+| 00:02–00:03 | Nụ cười nhẹ, bất động; dừng frame cuối. | Kết thúc sạch; không lời tiết lộ. |
+
+**[LỰA CHỌN 1: Yến nằm giữa vòng tròn. An sẽ làm gì?]**
+- **1A** — Kiểm tra mạch, hơi thở của Yến và hấp thụ ký ức cuối của cô → S02_1
+- **1B** — Hỏi thẳng: "Ai cầm dao bạc?" → S02_2
+- **1C** — Bỏ qua thi thể, chạy đi tìm Khôi → S02_3
+
+---
+
 ### Sơ đồ phân nhánh PHẦN 1
 ```mermaid
 flowchart TD
