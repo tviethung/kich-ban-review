@@ -1,5 +1,7 @@
 # Mẹ chồng cay nghiệt trọng sinh thành nàng tiên cá — HOOK MỞ PHIM · 3 giây (GM88 · S07_S4)
 
+> **Cập nhật 2026-12-09 — đã thêm vào GM88:** hook là shot `S01_S6` (shot ĐẦU của node `S01`, 4 s = mức tối thiểu Seedance; hook dừng ở 3.000 ms theo contract), nội dung = tableau `S07_S4`. Chưa có UI 3 lựa chọn/pending trong engine nên hiện là pre-roll tuyến tính; `S07` vẫn hiện LC3 như cũ. Cần render keyframe+clip `S01_S6` (≈0,156 USD).
+
 > Hook chèn **trước GM88 `S01`** (Phần 1). Phát một lần ở mỗi lượt chơi mới toàn bộ; không sửa kịch bản, không thêm node/shot/kết. Bản V1.1 đã **khóa nguồn vào game GM88–GM91 đã compile** (`kich-ban-game/88…91_me_chong_tien_ca_*`). Tên trong game: Ariel → **Nerine**, Vua Biển → **Vua Thalor**, Ursula → **mụ Morgra**. Chi tiết thiết kế đầy đủ: `hook_mo_phim.md` trong thư mục nguồn `kich_ban_ai_ma`.
 
 **Thể loại:** 2.5D semi-real romance game CG 9:16 · xuyên không nàng tiên cá · hook mở phim tương tác (3 giây + 3 lựa chọn) · cắt từ shot đã có mã `S07_S4` của GM88, không dựng cảnh mới.

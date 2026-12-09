@@ -2,8 +2,6 @@
 
 > Bản kịch bản game `GM45` (`kich-ban-game/45_nha_cua_nhung_ke_khong_the_chet`), sinh tự động từ `scenes.json`. Mỗi đoạn **`<shot>` (Ns)** là một shot: hình ảnh mong đợi + câu thoại/độc thoại. Tổng thời lượng phần: 409s.
 
-**Hook:** GM45-HK01 chỉ chạy trước Phần 1; Phần 2 nối từ C1/1B, không lặp lại hook và không pending của hook.
-
 **Thể loại:** Fantasy đô thị – Thriller siêu nhiên – Drama tâm lý · live-action 9:16 · Sài Gòn
 
 **Cơ chế:** kịch bản game GM45 (free mode, 1 cờ `tang_hinh` = TÀNG HÌNH: đặt ở 6B, đọc ở 7B) · mỗi node 28–40s, kết 29–30s
